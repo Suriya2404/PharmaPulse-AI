@@ -2344,10 +2344,25 @@ elif page == "Sales Forecasting":
             fig = style_chart(fig, 480)
 
             fig.update_layout(
-                title="Actual revenue vs projected revenue",
+                title=dict(
+                    text="Actual Revenue vs Projected Revenue",
+                    x=0.02,
+                    y=0.98,
+                    xanchor="left",
+                    yanchor="top"
+                ),
                 xaxis_title="Month",
                 yaxis_title="Revenue (INR)",
-                hovermode="x unified"
+                hovermode="x unified",
+                legend=dict(
+                    orientation="h",
+                    yanchor="bottom",
+                    y=1.12,
+                    xanchor="center",
+                    x=0.5
+                ),
+                margin=dict(t=125, b=60),
+                height=540
             )
 
             st.plotly_chart(fig, use_container_width=True)
