@@ -1,0 +1,6 @@
+brand_id,brand_name,therapeutic_area,price_per_unit_inr
+B001,Cardiozen,Cardiology,120
+B002,Glycora,Endocrinology,85
+B003,Neurovia,Neurology,150
+B004,Oncora,Oncology,450
+B005,Respira,Respiratory,95

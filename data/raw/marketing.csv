@@ -1,0 +1,4801 @@
+market,brand_id,month,channel,spend_inr
+Bengaluru,B001,2024-01-01,Digital,15235
+Bengaluru,B001,2024-01-01,Field Sales,8075
+Bengaluru,B001,2024-01-01,Email,6059
+Bengaluru,B001,2024-01-01,Conferences,17094
+Bengaluru,B001,2024-02-01,Digital,17711
+Bengaluru,B001,2024-02-01,Field Sales,6587
+Bengaluru,B001,2024-02-01,Email,6397
+Bengaluru,B001,2024-02-01,Conferences,14217
+Bengaluru,B001,2024-03-01,Digital,5430
+Bengaluru,B001,2024-03-01,Field Sales,16193
+Bengaluru,B001,2024-03-01,Email,18735
+Bengaluru,B001,2024-03-01,Conferences,16266
+Bengaluru,B001,2024-04-01,Digital,8460
+Bengaluru,B001,2024-04-01,Field Sales,7851
+Bengaluru,B001,2024-04-01,Email,15209
+Bengaluru,B001,2024-04-01,Conferences,5924
+Bengaluru,B001,2024-05-01,Digital,13066
+Bengaluru,B001,2024-05-01,Field Sales,11732
+Bengaluru,B001,2024-05-01,Email,16169
+Bengaluru,B001,2024-05-01,Conferences,8037
+Bengaluru,B001,2024-06-01,Digital,16435
+Bengaluru,B001,2024-06-01,Field Sales,15489
+Bengaluru,B001,2024-06-01,Email,8580
+Bengaluru,B001,2024-06-01,Conferences,10350
+Bengaluru,B001,2024-07-01,Digital,5990
+Bengaluru,B001,2024-07-01,Field Sales,11740
+Bengaluru,B001,2024-07-01,Email,8909
+Bengaluru,B001,2024-07-01,Conferences,6702
+Bengaluru,B001,2024-08-01,Digital,13399
+Bengaluru,B001,2024-08-01,Field Sales,13513
+Bengaluru,B001,2024-08-01,Email,6289
+Bengaluru,B001,2024-08-01,Conferences,7783
+Bengaluru,B001,2024-09-01,Digital,6239
+Bengaluru,B001,2024-09-01,Field Sales,15185
+Bengaluru,B001,2024-09-01,Email,10070
+Bengaluru,B001,2024-09-01,Conferences,6067
+Bengaluru,B001,2024-10-01,Digital,7873
+Bengaluru,B001,2024-10-01,Field Sales,19639
+Bengaluru,B001,2024-10-01,Email,8836
+Bengaluru,B001,2024-10-01,Conferences,15268
+Bengaluru,B001,2024-11-01,Digital,12027
+Bengaluru,B001,2024-11-01,Field Sales,7726
+Bengaluru,B001,2024-11-01,Email,9611
+Bengaluru,B001,2024-11-01,Conferences,5211
+Bengaluru,B001,2024-12-01,Digital,16205
+Bengaluru,B001,2024-12-01,Field Sales,10017
+Bengaluru,B001,2024-12-01,Email,12489
+Bengaluru,B001,2024-12-01,Conferences,7292
+Bengaluru,B001,2025-01-01,Digital,17364
+Bengaluru,B001,2025-01-01,Field Sales,8276
+Bengaluru,B001,2025-01-01,Email,13494
+Bengaluru,B001,2025-01-01,Conferences,18092
+Bengaluru,B001,2025-02-01,Digital,15698
+Bengaluru,B001,2025-02-01,Field Sales,14048
+Bengaluru,B001,2025-02-01,Email,18321
+Bengaluru,B001,2025-02-01,Conferences,7647
+Bengaluru,B001,2025-03-01,Digital,19454
+Bengaluru,B001,2025-03-01,Field Sales,13350
+Bengaluru,B001,2025-03-01,Email,11148
+Bengaluru,B001,2025-03-01,Conferences,8836
+Bengaluru,B001,2025-04-01,Digital,16174
+Bengaluru,B001,2025-04-01,Field Sales,19643
+Bengaluru,B001,2025-04-01,Email,15352
+Bengaluru,B001,2025-04-01,Conferences,5491
+Bengaluru,B001,2025-05-01,Digital,12036
+Bengaluru,B001,2025-05-01,Field Sales,15985
+Bengaluru,B001,2025-05-01,Email,10961
+Bengaluru,B001,2025-05-01,Conferences,16595
+Bengaluru,B001,2025-06-01,Digital,15610
+Bengaluru,B001,2025-06-01,Field Sales,6007
+Bengaluru,B001,2025-06-01,Email,13370
+Bengaluru,B001,2025-06-01,Conferences,7578
+Bengaluru,B001,2025-07-01,Digital,12298
+Bengaluru,B001,2025-07-01,Field Sales,10764
+Bengaluru,B001,2025-07-01,Email,17104
+Bengaluru,B001,2025-07-01,Conferences,18023
+Bengaluru,B001,2025-08-01,Digital,11922
+Bengaluru,B001,2025-08-01,Field Sales,13055
+Bengaluru,B001,2025-08-01,Email,14391
+Bengaluru,B001,2025-08-01,Conferences,14830
+Bengaluru,B001,2025-09-01,Digital,14531
+Bengaluru,B001,2025-09-01,Field Sales,16745
+Bengaluru,B001,2025-09-01,Email,19730
+Bengaluru,B001,2025-09-01,Conferences,17422
+Bengaluru,B001,2025-10-01,Digital,7020
+Bengaluru,B001,2025-10-01,Field Sales,12144
+Bengaluru,B001,2025-10-01,Email,11919
+Bengaluru,B001,2025-10-01,Conferences,12632
+Bengaluru,B001,2025-11-01,Digital,12927
+Bengaluru,B001,2025-11-01,Field Sales,15770
+Bengaluru,B001,2025-11-01,Email,11315
+Bengaluru,B001,2025-11-01,Conferences,8950
+Bengaluru,B001,2025-12-01,Digital,11864
+Bengaluru,B001,2025-12-01,Field Sales,17818
+Bengaluru,B001,2025-12-01,Email,9671
+Bengaluru,B001,2025-12-01,Conferences,5311
+Bengaluru,B002,2024-01-01,Digital,19645
+Bengaluru,B002,2024-01-01,Field Sales,7936
+Bengaluru,B002,2024-01-01,Email,14043
+Bengaluru,B002,2024-01-01,Conferences,17003
+Bengaluru,B002,2024-02-01,Digital,9117
+Bengaluru,B002,2024-02-01,Field Sales,10104
+Bengaluru,B002,2024-02-01,Email,9207
+Bengaluru,B002,2024-02-01,Conferences,7247
+Bengaluru,B002,2024-03-01,Digital,7294
+Bengaluru,B002,2024-03-01,Field Sales,7801
+Bengaluru,B002,2024-03-01,Email,11871
+Bengaluru,B002,2024-03-01,Conferences,12961
+Bengaluru,B002,2024-04-01,Digital,5239
+Bengaluru,B002,2024-04-01,Field Sales,17693
+Bengaluru,B002,2024-04-01,Email,15139
+Bengaluru,B002,2024-04-01,Conferences,6059
+Bengaluru,B002,2024-05-01,Digital,17641
+Bengaluru,B002,2024-05-01,Field Sales,5457
+Bengaluru,B002,2024-05-01,Email,13408
+Bengaluru,B002,2024-05-01,Conferences,11977
+Bengaluru,B002,2024-06-01,Digital,12532
+Bengaluru,B002,2024-06-01,Field Sales,19343
+Bengaluru,B002,2024-06-01,Email,18906
+Bengaluru,B002,2024-06-01,Conferences,9185
+Bengaluru,B002,2024-07-01,Digital,13695
+Bengaluru,B002,2024-07-01,Field Sales,19388
+Bengaluru,B002,2024-07-01,Email,15933
+Bengaluru,B002,2024-07-01,Conferences,18316
+Bengaluru,B002,2024-08-01,Digital,11522
+Bengaluru,B002,2024-08-01,Field Sales,9247
+Bengaluru,B002,2024-08-01,Email,12660
+Bengaluru,B002,2024-08-01,Conferences,17255
+Bengaluru,B002,2024-09-01,Digital,18933
+Bengaluru,B002,2024-09-01,Field Sales,15288
+Bengaluru,B002,2024-09-01,Email,15598
+Bengaluru,B002,2024-09-01,Conferences,12677
+Bengaluru,B002,2024-10-01,Digital,9794
+Bengaluru,B002,2024-10-01,Field Sales,11344
+Bengaluru,B002,2024-10-01,Email,12466
+Bengaluru,B002,2024-10-01,Conferences,17233
+Bengaluru,B002,2024-11-01,Digital,13330
+Bengaluru,B002,2024-11-01,Field Sales,16896
+Bengaluru,B002,2024-11-01,Email,5410
+Bengaluru,B002,2024-11-01,Conferences,16354
+Bengaluru,B002,2024-12-01,Digital,12606
+Bengaluru,B002,2024-12-01,Field Sales,19974
+Bengaluru,B002,2024-12-01,Email,12076
+Bengaluru,B002,2024-12-01,Conferences,12178
+Bengaluru,B002,2025-01-01,Digital,6912
+Bengaluru,B002,2025-01-01,Field Sales,17104
+Bengaluru,B002,2025-01-01,Email,15523
+Bengaluru,B002,2025-01-01,Conferences,17938
+Bengaluru,B002,2025-02-01,Digital,6391
+Bengaluru,B002,2025-02-01,Field Sales,8174
+Bengaluru,B002,2025-02-01,Email,18155
+Bengaluru,B002,2025-02-01,Conferences,5631
+Bengaluru,B002,2025-03-01,Digital,12623
+Bengaluru,B002,2025-03-01,Field Sales,11071
+Bengaluru,B002,2025-03-01,Email,19092
+Bengaluru,B002,2025-03-01,Conferences,17851
+Bengaluru,B002,2025-04-01,Digital,18451
+Bengaluru,B002,2025-04-01,Field Sales,9336
+Bengaluru,B002,2025-04-01,Email,13813
+Bengaluru,B002,2025-04-01,Conferences,15500
+Bengaluru,B002,2025-05-01,Digital,19512
+Bengaluru,B002,2025-05-01,Field Sales,5110
+Bengaluru,B002,2025-05-01,Email,19656
+Bengaluru,B002,2025-05-01,Conferences,10330
+Bengaluru,B002,2025-06-01,Digital,6924
+Bengaluru,B002,2025-06-01,Field Sales,14233
+Bengaluru,B002,2025-06-01,Email,16723
+Bengaluru,B002,2025-06-01,Conferences,6946
+Bengaluru,B002,2025-07-01,Digital,5611
+Bengaluru,B002,2025-07-01,Field Sales,18450
+Bengaluru,B002,2025-07-01,Email,19006
+Bengaluru,B002,2025-07-01,Conferences,7344
+Bengaluru,B002,2025-08-01,Digital,18561
+Bengaluru,B002,2025-08-01,Field Sales,18647
+Bengaluru,B002,2025-08-01,Email,19962
+Bengaluru,B002,2025-08-01,Conferences,8246
+Bengaluru,B002,2025-09-01,Digital,13682
+Bengaluru,B002,2025-09-01,Field Sales,19915
+Bengaluru,B002,2025-09-01,Email,18540
+Bengaluru,B002,2025-09-01,Conferences,14071
+Bengaluru,B002,2025-10-01,Digital,7956
+Bengaluru,B002,2025-10-01,Field Sales,6265
+Bengaluru,B002,2025-10-01,Email,8887
+Bengaluru,B002,2025-10-01,Conferences,5979
+Bengaluru,B002,2025-11-01,Digital,7929
+Bengaluru,B002,2025-11-01,Field Sales,6123
+Bengaluru,B002,2025-11-01,Email,16434
+Bengaluru,B002,2025-11-01,Conferences,13848
+Bengaluru,B002,2025-12-01,Digital,12768
+Bengaluru,B002,2025-12-01,Field Sales,17144
+Bengaluru,B002,2025-12-01,Email,11162
+Bengaluru,B002,2025-12-01,Conferences,11044
+Bengaluru,B003,2024-01-01,Digital,8104
+Bengaluru,B003,2024-01-01,Field Sales,11672
+Bengaluru,B003,2024-01-01,Email,7617
+Bengaluru,B003,2024-01-01,Conferences,13839
+Bengaluru,B003,2024-02-01,Digital,19962
+Bengaluru,B003,2024-02-01,Field Sales,12996
+Bengaluru,B003,2024-02-01,Email,9485
+Bengaluru,B003,2024-02-01,Conferences,15321
+Bengaluru,B003,2024-03-01,Digital,17300
+Bengaluru,B003,2024-03-01,Field Sales,12077
+Bengaluru,B003,2024-03-01,Email,8755
+Bengaluru,B003,2024-03-01,Conferences,15708
+Bengaluru,B003,2024-04-01,Digital,7809
+Bengaluru,B003,2024-04-01,Field Sales,19960
+Bengaluru,B003,2024-04-01,Email,9767
+Bengaluru,B003,2024-04-01,Conferences,10254
+Bengaluru,B003,2024-05-01,Digital,15904
+Bengaluru,B003,2024-05-01,Field Sales,5183
+Bengaluru,B003,2024-05-01,Email,8043
+Bengaluru,B003,2024-05-01,Conferences,6884
+Bengaluru,B003,2024-06-01,Digital,10866
+Bengaluru,B003,2024-06-01,Field Sales,13303
+Bengaluru,B003,2024-06-01,Email,7694
+Bengaluru,B003,2024-06-01,Conferences,10164
+Bengaluru,B003,2024-07-01,Digital,16583
+Bengaluru,B003,2024-07-01,Field Sales,19100
+Bengaluru,B003,2024-07-01,Email,5214
+Bengaluru,B003,2024-07-01,Conferences,14412
+Bengaluru,B003,2024-08-01,Digital,5385
+Bengaluru,B003,2024-08-01,Field Sales,12805
+Bengaluru,B003,2024-08-01,Email,18192
+Bengaluru,B003,2024-08-01,Conferences,16971
+Bengaluru,B003,2024-09-01,Digital,8491
+Bengaluru,B003,2024-09-01,Field Sales,8879
+Bengaluru,B003,2024-09-01,Email,16753
+Bengaluru,B003,2024-09-01,Conferences,17296
+Bengaluru,B003,2024-10-01,Digital,9213
+Bengaluru,B003,2024-10-01,Field Sales,5045
+Bengaluru,B003,2024-10-01,Email,11667
+Bengaluru,B003,2024-10-01,Conferences,14295
+Bengaluru,B003,2024-11-01,Digital,11656
+Bengaluru,B003,2024-11-01,Field Sales,19022
+Bengaluru,B003,2024-11-01,Email,17204
+Bengaluru,B003,2024-11-01,Conferences,16818
+Bengaluru,B003,2024-12-01,Digital,5304
+Bengaluru,B003,2024-12-01,Field Sales,17805
+Bengaluru,B003,2024-12-01,Email,16329
+Bengaluru,B003,2024-12-01,Conferences,10954
+Bengaluru,B003,2025-01-01,Digital,13843
+Bengaluru,B003,2025-01-01,Field Sales,17364
+Bengaluru,B003,2025-01-01,Email,18594
+Bengaluru,B003,2025-01-01,Conferences,13263
+Bengaluru,B003,2025-02-01,Digital,5620
+Bengaluru,B003,2025-02-01,Field Sales,14278
+Bengaluru,B003,2025-02-01,Email,15200
+Bengaluru,B003,2025-02-01,Conferences,5883
+Bengaluru,B003,2025-03-01,Digital,17260
+Bengaluru,B003,2025-03-01,Field Sales,8023
+Bengaluru,B003,2025-03-01,Email,18357
+Bengaluru,B003,2025-03-01,Conferences,13265
+Bengaluru,B003,2025-04-01,Digital,9832
+Bengaluru,B003,2025-04-01,Field Sales,5882
+Bengaluru,B003,2025-04-01,Email,5268
+Bengaluru,B003,2025-04-01,Conferences,16122
+Bengaluru,B003,2025-05-01,Digital,10657
+Bengaluru,B003,2025-05-01,Field Sales,17601
+Bengaluru,B003,2025-05-01,Email,8458
+Bengaluru,B003,2025-05-01,Conferences,18806
+Bengaluru,B003,2025-06-01,Digital,19124
+Bengaluru,B003,2025-06-01,Field Sales,6526
+Bengaluru,B003,2025-06-01,Email,14704
+Bengaluru,B003,2025-06-01,Conferences,19096
+Bengaluru,B003,2025-07-01,Digital,9846
+Bengaluru,B003,2025-07-01,Field Sales,6014
+Bengaluru,B003,2025-07-01,Email,18133
+Bengaluru,B003,2025-07-01,Conferences,12111
+Bengaluru,B003,2025-08-01,Digital,5406
+Bengaluru,B003,2025-08-01,Field Sales,17604
+Bengaluru,B003,2025-08-01,Email,15183
+Bengaluru,B003,2025-08-01,Conferences,6054
+Bengaluru,B003,2025-09-01,Digital,8880
+Bengaluru,B003,2025-09-01,Field Sales,5273
+Bengaluru,B003,2025-09-01,Email,19324
+Bengaluru,B003,2025-09-01,Conferences,5374
+Bengaluru,B003,2025-10-01,Digital,16938
+Bengaluru,B003,2025-10-01,Field Sales,12669
+Bengaluru,B003,2025-10-01,Email,13741
+Bengaluru,B003,2025-10-01,Conferences,17174
+Bengaluru,B003,2025-11-01,Digital,18425
+Bengaluru,B003,2025-11-01,Field Sales,6911
+Bengaluru,B003,2025-11-01,Email,5268
+Bengaluru,B003,2025-11-01,Conferences,6869
+Bengaluru,B003,2025-12-01,Digital,15238
+Bengaluru,B003,2025-12-01,Field Sales,13528
+Bengaluru,B003,2025-12-01,Email,6258
+Bengaluru,B003,2025-12-01,Conferences,8514
+Bengaluru,B004,2024-01-01,Digital,13059
+Bengaluru,B004,2024-01-01,Field Sales,15953
+Bengaluru,B004,2024-01-01,Email,10151
+Bengaluru,B004,2024-01-01,Conferences,19245
+Bengaluru,B004,2024-02-01,Digital,19884
+Bengaluru,B004,2024-02-01,Field Sales,16491
+Bengaluru,B004,2024-02-01,Email,11814
+Bengaluru,B004,2024-02-01,Conferences,18158
+Bengaluru,B004,2024-03-01,Digital,15919
+Bengaluru,B004,2024-03-01,Field Sales,12794
+Bengaluru,B004,2024-03-01,Email,11657
+Bengaluru,B004,2024-03-01,Conferences,17485
+Bengaluru,B004,2024-04-01,Digital,13356
+Bengaluru,B004,2024-04-01,Field Sales,7743
+Bengaluru,B004,2024-04-01,Email,19998
+Bengaluru,B004,2024-04-01,Conferences,6025
+Bengaluru,B004,2024-05-01,Digital,15425
+Bengaluru,B004,2024-05-01,Field Sales,14839
+Bengaluru,B004,2024-05-01,Email,13793
+Bengaluru,B004,2024-05-01,Conferences,5779
+Bengaluru,B004,2024-06-01,Digital,12389
+Bengaluru,B004,2024-06-01,Field Sales,18388
+Bengaluru,B004,2024-06-01,Email,8593
+Bengaluru,B004,2024-06-01,Conferences,15374
+Bengaluru,B004,2024-07-01,Digital,17882
+Bengaluru,B004,2024-07-01,Field Sales,19283
+Bengaluru,B004,2024-07-01,Email,12742
+Bengaluru,B004,2024-07-01,Conferences,9708
+Bengaluru,B004,2024-08-01,Digital,15494
+Bengaluru,B004,2024-08-01,Field Sales,12292
+Bengaluru,B004,2024-08-01,Email,14406
+Bengaluru,B004,2024-08-01,Conferences,16126
+Bengaluru,B004,2024-09-01,Digital,15654
+Bengaluru,B004,2024-09-01,Field Sales,8641
+Bengaluru,B004,2024-09-01,Email,16337
+Bengaluru,B004,2024-09-01,Conferences,13128
+Bengaluru,B004,2024-10-01,Digital,18962
+Bengaluru,B004,2024-10-01,Field Sales,14892
+Bengaluru,B004,2024-10-01,Email,18378
+Bengaluru,B004,2024-10-01,Conferences,19683
+Bengaluru,B004,2024-11-01,Digital,19918
+Bengaluru,B004,2024-11-01,Field Sales,16171
+Bengaluru,B004,2024-11-01,Email,13960
+Bengaluru,B004,2024-11-01,Conferences,6772
+Bengaluru,B004,2024-12-01,Digital,10792
+Bengaluru,B004,2024-12-01,Field Sales,12130
+Bengaluru,B004,2024-12-01,Email,16708
+Bengaluru,B004,2024-12-01,Conferences,13832
+Bengaluru,B004,2025-01-01,Digital,11587
+Bengaluru,B004,2025-01-01,Field Sales,7199
+Bengaluru,B004,2025-01-01,Email,15737
+Bengaluru,B004,2025-01-01,Conferences,11479
+Bengaluru,B004,2025-02-01,Digital,5542
+Bengaluru,B004,2025-02-01,Field Sales,9260
+Bengaluru,B004,2025-02-01,Email,18192
+Bengaluru,B004,2025-02-01,Conferences,6782
+Bengaluru,B004,2025-03-01,Digital,11092
+Bengaluru,B004,2025-03-01,Field Sales,12681
+Bengaluru,B004,2025-03-01,Email,6256
+Bengaluru,B004,2025-03-01,Conferences,7484
+Bengaluru,B004,2025-04-01,Digital,19105
+Bengaluru,B004,2025-04-01,Field Sales,13858
+Bengaluru,B004,2025-04-01,Email,8155
+Bengaluru,B004,2025-04-01,Conferences,7545
+Bengaluru,B004,2025-05-01,Digital,11386
+Bengaluru,B004,2025-05-01,Field Sales,15854
+Bengaluru,B004,2025-05-01,Email,15956
+Bengaluru,B004,2025-05-01,Conferences,7928
+Bengaluru,B004,2025-06-01,Digital,15885
+Bengaluru,B004,2025-06-01,Field Sales,18445
+Bengaluru,B004,2025-06-01,Email,8395
+Bengaluru,B004,2025-06-01,Conferences,5393
+Bengaluru,B004,2025-07-01,Digital,19384
+Bengaluru,B004,2025-07-01,Field Sales,12830
+Bengaluru,B004,2025-07-01,Email,16647
+Bengaluru,B004,2025-07-01,Conferences,9801
+Bengaluru,B004,2025-08-01,Digital,9487
+Bengaluru,B004,2025-08-01,Field Sales,8376
+Bengaluru,B004,2025-08-01,Email,8255
+Bengaluru,B004,2025-08-01,Conferences,12074
+Bengaluru,B004,2025-09-01,Digital,6586
+Bengaluru,B004,2025-09-01,Field Sales,17631
+Bengaluru,B004,2025-09-01,Email,12668
+Bengaluru,B004,2025-09-01,Conferences,18730
+Bengaluru,B004,2025-10-01,Digital,12533
+Bengaluru,B004,2025-10-01,Field Sales,9549
+Bengaluru,B004,2025-10-01,Email,12724
+Bengaluru,B004,2025-10-01,Conferences,7313
+Bengaluru,B004,2025-11-01,Digital,17362
+Bengaluru,B004,2025-11-01,Field Sales,15802
+Bengaluru,B004,2025-11-01,Email,7207
+Bengaluru,B004,2025-11-01,Conferences,13730
+Bengaluru,B004,2025-12-01,Digital,13070
+Bengaluru,B004,2025-12-01,Field Sales,8015
+Bengaluru,B004,2025-12-01,Email,6831
+Bengaluru,B004,2025-12-01,Conferences,16405
+Bengaluru,B005,2024-01-01,Digital,8960
+Bengaluru,B005,2024-01-01,Field Sales,12784
+Bengaluru,B005,2024-01-01,Email,8715
+Bengaluru,B005,2024-01-01,Conferences,14801
+Bengaluru,B005,2024-02-01,Digital,5734
+Bengaluru,B005,2024-02-01,Field Sales,10390
+Bengaluru,B005,2024-02-01,Email,13206
+Bengaluru,B005,2024-02-01,Conferences,11586
+Bengaluru,B005,2024-03-01,Digital,14186
+Bengaluru,B005,2024-03-01,Field Sales,7705
+Bengaluru,B005,2024-03-01,Email,11627
+Bengaluru,B005,2024-03-01,Conferences,16348
+Bengaluru,B005,2024-04-01,Digital,10004
+Bengaluru,B005,2024-04-01,Field Sales,7355
+Bengaluru,B005,2024-04-01,Email,17717
+Bengaluru,B005,2024-04-01,Conferences,16675
+Bengaluru,B005,2024-05-01,Digital,15206
+Bengaluru,B005,2024-05-01,Field Sales,16970
+Bengaluru,B005,2024-05-01,Email,16683
+Bengaluru,B005,2024-05-01,Conferences,16199
+Bengaluru,B005,2024-06-01,Digital,12641
+Bengaluru,B005,2024-06-01,Field Sales,5291
+Bengaluru,B005,2024-06-01,Email,13956
+Bengaluru,B005,2024-06-01,Conferences,9097
+Bengaluru,B005,2024-07-01,Digital,16600
+Bengaluru,B005,2024-07-01,Field Sales,12025
+Bengaluru,B005,2024-07-01,Email,18580
+Bengaluru,B005,2024-07-01,Conferences,13933
+Bengaluru,B005,2024-08-01,Digital,13258
+Bengaluru,B005,2024-08-01,Field Sales,18789
+Bengaluru,B005,2024-08-01,Email,12126
+Bengaluru,B005,2024-08-01,Conferences,10634
+Bengaluru,B005,2024-09-01,Digital,10573
+Bengaluru,B005,2024-09-01,Field Sales,18126
+Bengaluru,B005,2024-09-01,Email,16344
+Bengaluru,B005,2024-09-01,Conferences,7451
+Bengaluru,B005,2024-10-01,Digital,12387
+Bengaluru,B005,2024-10-01,Field Sales,10569
+Bengaluru,B005,2024-10-01,Email,14701
+Bengaluru,B005,2024-10-01,Conferences,5784
+Bengaluru,B005,2024-11-01,Digital,15712
+Bengaluru,B005,2024-11-01,Field Sales,16138
+Bengaluru,B005,2024-11-01,Email,8398
+Bengaluru,B005,2024-11-01,Conferences,7259
+Bengaluru,B005,2024-12-01,Digital,14413
+Bengaluru,B005,2024-12-01,Field Sales,8855
+Bengaluru,B005,2024-12-01,Email,19124
+Bengaluru,B005,2024-12-01,Conferences,16629
+Bengaluru,B005,2025-01-01,Digital,19326
+Bengaluru,B005,2025-01-01,Field Sales,13021
+Bengaluru,B005,2025-01-01,Email,19078
+Bengaluru,B005,2025-01-01,Conferences,5209
+Bengaluru,B005,2025-02-01,Digital,9349
+Bengaluru,B005,2025-02-01,Field Sales,5033
+Bengaluru,B005,2025-02-01,Email,15164
+Bengaluru,B005,2025-02-01,Conferences,12660
+Bengaluru,B005,2025-03-01,Digital,9315
+Bengaluru,B005,2025-03-01,Field Sales,9574
+Bengaluru,B005,2025-03-01,Email,14656
+Bengaluru,B005,2025-03-01,Conferences,7704
+Bengaluru,B005,2025-04-01,Digital,12718
+Bengaluru,B005,2025-04-01,Field Sales,14204
+Bengaluru,B005,2025-04-01,Email,8599
+Bengaluru,B005,2025-04-01,Conferences,8426
+Bengaluru,B005,2025-05-01,Digital,10313
+Bengaluru,B005,2025-05-01,Field Sales,13883
+Bengaluru,B005,2025-05-01,Email,8816
+Bengaluru,B005,2025-05-01,Conferences,10689
+Bengaluru,B005,2025-06-01,Digital,13152
+Bengaluru,B005,2025-06-01,Field Sales,7801
+Bengaluru,B005,2025-06-01,Email,13534
+Bengaluru,B005,2025-06-01,Conferences,7071
+Bengaluru,B005,2025-07-01,Digital,7138
+Bengaluru,B005,2025-07-01,Field Sales,8553
+Bengaluru,B005,2025-07-01,Email,9297
+Bengaluru,B005,2025-07-01,Conferences,5447
+Bengaluru,B005,2025-08-01,Digital,19425
+Bengaluru,B005,2025-08-01,Field Sales,9622
+Bengaluru,B005,2025-08-01,Email,17070
+Bengaluru,B005,2025-08-01,Conferences,18530
+Bengaluru,B005,2025-09-01,Digital,17010
+Bengaluru,B005,2025-09-01,Field Sales,17471
+Bengaluru,B005,2025-09-01,Email,6501
+Bengaluru,B005,2025-09-01,Conferences,10580
+Bengaluru,B005,2025-10-01,Digital,16193
+Bengaluru,B005,2025-10-01,Field Sales,13638
+Bengaluru,B005,2025-10-01,Email,5084
+Bengaluru,B005,2025-10-01,Conferences,13510
+Bengaluru,B005,2025-11-01,Digital,17068
+Bengaluru,B005,2025-11-01,Field Sales,17431
+Bengaluru,B005,2025-11-01,Email,10758
+Bengaluru,B005,2025-11-01,Conferences,8544
+Bengaluru,B005,2025-12-01,Digital,9643
+Bengaluru,B005,2025-12-01,Field Sales,9446
+Bengaluru,B005,2025-12-01,Email,10198
+Bengaluru,B005,2025-12-01,Conferences,9527
+Chennai,B001,2024-01-01,Digital,11858
+Chennai,B001,2024-01-01,Field Sales,5613
+Chennai,B001,2024-01-01,Email,9128
+Chennai,B001,2024-01-01,Conferences,9720
+Chennai,B001,2024-02-01,Digital,7300
+Chennai,B001,2024-02-01,Field Sales,18169
+Chennai,B001,2024-02-01,Email,15132
+Chennai,B001,2024-02-01,Conferences,18680
+Chennai,B001,2024-03-01,Digital,13424
+Chennai,B001,2024-03-01,Field Sales,6644
+Chennai,B001,2024-03-01,Email,18570
+Chennai,B001,2024-03-01,Conferences,11871
+Chennai,B001,2024-04-01,Digital,15267
+Chennai,B001,2024-04-01,Field Sales,10720
+Chennai,B001,2024-04-01,Email,12414
+Chennai,B001,2024-04-01,Conferences,12340
+Chennai,B001,2024-05-01,Digital,9270
+Chennai,B001,2024-05-01,Field Sales,13321
+Chennai,B001,2024-05-01,Email,16006
+Chennai,B001,2024-05-01,Conferences,5303
+Chennai,B001,2024-06-01,Digital,6963
+Chennai,B001,2024-06-01,Field Sales,17634
+Chennai,B001,2024-06-01,Email,13545
+Chennai,B001,2024-06-01,Conferences,19605
+Chennai,B001,2024-07-01,Digital,14070
+Chennai,B001,2024-07-01,Field Sales,14801
+Chennai,B001,2024-07-01,Email,18486
+Chennai,B001,2024-07-01,Conferences,14907
+Chennai,B001,2024-08-01,Digital,9944
+Chennai,B001,2024-08-01,Field Sales,12920
+Chennai,B001,2024-08-01,Email,8534
+Chennai,B001,2024-08-01,Conferences,10014
+Chennai,B001,2024-09-01,Digital,15204
+Chennai,B001,2024-09-01,Field Sales,7234
+Chennai,B001,2024-09-01,Email,15080
+Chennai,B001,2024-09-01,Conferences,13761
+Chennai,B001,2024-10-01,Digital,9626
+Chennai,B001,2024-10-01,Field Sales,5674
+Chennai,B001,2024-10-01,Email,15570
+Chennai,B001,2024-10-01,Conferences,17368
+Chennai,B001,2024-11-01,Digital,15951
+Chennai,B001,2024-11-01,Field Sales,11314
+Chennai,B001,2024-11-01,Email,14803
+Chennai,B001,2024-11-01,Conferences,11221
+Chennai,B001,2024-12-01,Digital,10374
+Chennai,B001,2024-12-01,Field Sales,9907
+Chennai,B001,2024-12-01,Email,8163
+Chennai,B001,2024-12-01,Conferences,19541
+Chennai,B001,2025-01-01,Digital,14993
+Chennai,B001,2025-01-01,Field Sales,7623
+Chennai,B001,2025-01-01,Email,17976
+Chennai,B001,2025-01-01,Conferences,7269
+Chennai,B001,2025-02-01,Digital,13905
+Chennai,B001,2025-02-01,Field Sales,7483
+Chennai,B001,2025-02-01,Email,10418
+Chennai,B001,2025-02-01,Conferences,14878
+Chennai,B001,2025-03-01,Digital,19987
+Chennai,B001,2025-03-01,Field Sales,19879
+Chennai,B001,2025-03-01,Email,18434
+Chennai,B001,2025-03-01,Conferences,8532
+Chennai,B001,2025-04-01,Digital,6402
+Chennai,B001,2025-04-01,Field Sales,18585
+Chennai,B001,2025-04-01,Email,18848
+Chennai,B001,2025-04-01,Conferences,9179
+Chennai,B001,2025-05-01,Digital,5287
+Chennai,B001,2025-05-01,Field Sales,14719
+Chennai,B001,2025-05-01,Email,6141
+Chennai,B001,2025-05-01,Conferences,5607
+Chennai,B001,2025-06-01,Digital,19058
+Chennai,B001,2025-06-01,Field Sales,12435
+Chennai,B001,2025-06-01,Email,6680
+Chennai,B001,2025-06-01,Conferences,14819
+Chennai,B001,2025-07-01,Digital,10538
+Chennai,B001,2025-07-01,Field Sales,13045
+Chennai,B001,2025-07-01,Email,18483
+Chennai,B001,2025-07-01,Conferences,8567
+Chennai,B001,2025-08-01,Digital,14698
+Chennai,B001,2025-08-01,Field Sales,17428
+Chennai,B001,2025-08-01,Email,11357
+Chennai,B001,2025-08-01,Conferences,19553
+Chennai,B001,2025-09-01,Digital,11725
+Chennai,B001,2025-09-01,Field Sales,11888
+Chennai,B001,2025-09-01,Email,18263
+Chennai,B001,2025-09-01,Conferences,14539
+Chennai,B001,2025-10-01,Digital,18031
+Chennai,B001,2025-10-01,Field Sales,16856
+Chennai,B001,2025-10-01,Email,15686
+Chennai,B001,2025-10-01,Conferences,8622
+Chennai,B001,2025-11-01,Digital,10983
+Chennai,B001,2025-11-01,Field Sales,17967
+Chennai,B001,2025-11-01,Email,14241
+Chennai,B001,2025-11-01,Conferences,9203
+Chennai,B001,2025-12-01,Digital,9910
+Chennai,B001,2025-12-01,Field Sales,16638
+Chennai,B001,2025-12-01,Email,7672
+Chennai,B001,2025-12-01,Conferences,6681
+Chennai,B002,2024-01-01,Digital,16477
+Chennai,B002,2024-01-01,Field Sales,9326
+Chennai,B002,2024-01-01,Email,16481
+Chennai,B002,2024-01-01,Conferences,13004
+Chennai,B002,2024-02-01,Digital,19968
+Chennai,B002,2024-02-01,Field Sales,12874
+Chennai,B002,2024-02-01,Email,18013
+Chennai,B002,2024-02-01,Conferences,17757
+Chennai,B002,2024-03-01,Digital,8179
+Chennai,B002,2024-03-01,Field Sales,19942
+Chennai,B002,2024-03-01,Email,16187
+Chennai,B002,2024-03-01,Conferences,6608
+Chennai,B002,2024-04-01,Digital,5090
+Chennai,B002,2024-04-01,Field Sales,9071
+Chennai,B002,2024-04-01,Email,5243
+Chennai,B002,2024-04-01,Conferences,10364
+Chennai,B002,2024-05-01,Digital,19946
+Chennai,B002,2024-05-01,Field Sales,12184
+Chennai,B002,2024-05-01,Email,5358
+Chennai,B002,2024-05-01,Conferences,12409
+Chennai,B002,2024-06-01,Digital,8286
+Chennai,B002,2024-06-01,Field Sales,17843
+Chennai,B002,2024-06-01,Email,6358
+Chennai,B002,2024-06-01,Conferences,16559
+Chennai,B002,2024-07-01,Digital,11689
+Chennai,B002,2024-07-01,Field Sales,5282
+Chennai,B002,2024-07-01,Email,15097
+Chennai,B002,2024-07-01,Conferences,11825
+Chennai,B002,2024-08-01,Digital,16574
+Chennai,B002,2024-08-01,Field Sales,14271
+Chennai,B002,2024-08-01,Email,16809
+Chennai,B002,2024-08-01,Conferences,11906
+Chennai,B002,2024-09-01,Digital,5119
+Chennai,B002,2024-09-01,Field Sales,6959
+Chennai,B002,2024-09-01,Email,11883
+Chennai,B002,2024-09-01,Conferences,10962
+Chennai,B002,2024-10-01,Digital,16916
+Chennai,B002,2024-10-01,Field Sales,11175
+Chennai,B002,2024-10-01,Email,17903
+Chennai,B002,2024-10-01,Conferences,7815
+Chennai,B002,2024-11-01,Digital,10773
+Chennai,B002,2024-11-01,Field Sales,16345
+Chennai,B002,2024-11-01,Email,6861
+Chennai,B002,2024-11-01,Conferences,9821
+Chennai,B002,2024-12-01,Digital,16278
+Chennai,B002,2024-12-01,Field Sales,13835
+Chennai,B002,2024-12-01,Email,16671
+Chennai,B002,2024-12-01,Conferences,12736
+Chennai,B002,2025-01-01,Digital,17888
+Chennai,B002,2025-01-01,Field Sales,18162
+Chennai,B002,2025-01-01,Email,19619
+Chennai,B002,2025-01-01,Conferences,6830
+Chennai,B002,2025-02-01,Digital,13868
+Chennai,B002,2025-02-01,Field Sales,6714
+Chennai,B002,2025-02-01,Email,8433
+Chennai,B002,2025-02-01,Conferences,9505
+Chennai,B002,2025-03-01,Digital,14692
+Chennai,B002,2025-03-01,Field Sales,11468
+Chennai,B002,2025-03-01,Email,17971
+Chennai,B002,2025-03-01,Conferences,9478
+Chennai,B002,2025-04-01,Digital,14259
+Chennai,B002,2025-04-01,Field Sales,16448
+Chennai,B002,2025-04-01,Email,19705
+Chennai,B002,2025-04-01,Conferences,8679
+Chennai,B002,2025-05-01,Digital,16004
+Chennai,B002,2025-05-01,Field Sales,6271
+Chennai,B002,2025-05-01,Email,13152
+Chennai,B002,2025-05-01,Conferences,11207
+Chennai,B002,2025-06-01,Digital,19379
+Chennai,B002,2025-06-01,Field Sales,16601
+Chennai,B002,2025-06-01,Email,18909
+Chennai,B002,2025-06-01,Conferences,17759
+Chennai,B002,2025-07-01,Digital,11160
+Chennai,B002,2025-07-01,Field Sales,16000
+Chennai,B002,2025-07-01,Email,5457
+Chennai,B002,2025-07-01,Conferences,13368
+Chennai,B002,2025-08-01,Digital,5709
+Chennai,B002,2025-08-01,Field Sales,15863
+Chennai,B002,2025-08-01,Email,19501
+Chennai,B002,2025-08-01,Conferences,15221
+Chennai,B002,2025-09-01,Digital,17599
+Chennai,B002,2025-09-01,Field Sales,8515
+Chennai,B002,2025-09-01,Email,19909
+Chennai,B002,2025-09-01,Conferences,13261
+Chennai,B002,2025-10-01,Digital,15117
+Chennai,B002,2025-10-01,Field Sales,16559
+Chennai,B002,2025-10-01,Email,14594
+Chennai,B002,2025-10-01,Conferences,9757
+Chennai,B002,2025-11-01,Digital,14172
+Chennai,B002,2025-11-01,Field Sales,14810
+Chennai,B002,2025-11-01,Email,17860
+Chennai,B002,2025-11-01,Conferences,12222
+Chennai,B002,2025-12-01,Digital,12527
+Chennai,B002,2025-12-01,Field Sales,12547
+Chennai,B002,2025-12-01,Email,6716
+Chennai,B002,2025-12-01,Conferences,6350
+Chennai,B003,2024-01-01,Digital,5306
+Chennai,B003,2024-01-01,Field Sales,14993
+Chennai,B003,2024-01-01,Email,11283
+Chennai,B003,2024-01-01,Conferences,17986
+Chennai,B003,2024-02-01,Digital,15534
+Chennai,B003,2024-02-01,Field Sales,7121
+Chennai,B003,2024-02-01,Email,6501
+Chennai,B003,2024-02-01,Conferences,10491
+Chennai,B003,2024-03-01,Digital,18815
+Chennai,B003,2024-03-01,Field Sales,5730
+Chennai,B003,2024-03-01,Email,7811
+Chennai,B003,2024-03-01,Conferences,5444
+Chennai,B003,2024-04-01,Digital,11205
+Chennai,B003,2024-04-01,Field Sales,19845
+Chennai,B003,2024-04-01,Email,15256
+Chennai,B003,2024-04-01,Conferences,12402
+Chennai,B003,2024-05-01,Digital,7166
+Chennai,B003,2024-05-01,Field Sales,10333
+Chennai,B003,2024-05-01,Email,12868
+Chennai,B003,2024-05-01,Conferences,9123
+Chennai,B003,2024-06-01,Digital,15576
+Chennai,B003,2024-06-01,Field Sales,19701
+Chennai,B003,2024-06-01,Email,8089
+Chennai,B003,2024-06-01,Conferences,8784
+Chennai,B003,2024-07-01,Digital,6893
+Chennai,B003,2024-07-01,Field Sales,15886
+Chennai,B003,2024-07-01,Email,11926
+Chennai,B003,2024-07-01,Conferences,9256
+Chennai,B003,2024-08-01,Digital,8287
+Chennai,B003,2024-08-01,Field Sales,6057
+Chennai,B003,2024-08-01,Email,12142
+Chennai,B003,2024-08-01,Conferences,15249
+Chennai,B003,2024-09-01,Digital,8525
+Chennai,B003,2024-09-01,Field Sales,5024
+Chennai,B003,2024-09-01,Email,12100
+Chennai,B003,2024-09-01,Conferences,15136
+Chennai,B003,2024-10-01,Digital,10175
+Chennai,B003,2024-10-01,Field Sales,8755
+Chennai,B003,2024-10-01,Email,7314
+Chennai,B003,2024-10-01,Conferences,16192
+Chennai,B003,2024-11-01,Digital,17924
+Chennai,B003,2024-11-01,Field Sales,16547
+Chennai,B003,2024-11-01,Email,12773
+Chennai,B003,2024-11-01,Conferences,15862
+Chennai,B003,2024-12-01,Digital,10954
+Chennai,B003,2024-12-01,Field Sales,5367
+Chennai,B003,2024-12-01,Email,10514
+Chennai,B003,2024-12-01,Conferences,15556
+Chennai,B003,2025-01-01,Digital,14710
+Chennai,B003,2025-01-01,Field Sales,19853
+Chennai,B003,2025-01-01,Email,19963
+Chennai,B003,2025-01-01,Conferences,8639
+Chennai,B003,2025-02-01,Digital,5143
+Chennai,B003,2025-02-01,Field Sales,9113
+Chennai,B003,2025-02-01,Email,18142
+Chennai,B003,2025-02-01,Conferences,17203
+Chennai,B003,2025-03-01,Digital,6481
+Chennai,B003,2025-03-01,Field Sales,7406
+Chennai,B003,2025-03-01,Email,13453
+Chennai,B003,2025-03-01,Conferences,14909
+Chennai,B003,2025-04-01,Digital,19736
+Chennai,B003,2025-04-01,Field Sales,16326
+Chennai,B003,2025-04-01,Email,8178
+Chennai,B003,2025-04-01,Conferences,5557
+Chennai,B003,2025-05-01,Digital,14504
+Chennai,B003,2025-05-01,Field Sales,13306
+Chennai,B003,2025-05-01,Email,18827
+Chennai,B003,2025-05-01,Conferences,13638
+Chennai,B003,2025-06-01,Digital,12519
+Chennai,B003,2025-06-01,Field Sales,9551
+Chennai,B003,2025-06-01,Email,6294
+Chennai,B003,2025-06-01,Conferences,18146
+Chennai,B003,2025-07-01,Digital,17391
+Chennai,B003,2025-07-01,Field Sales,7441
+Chennai,B003,2025-07-01,Email,15559
+Chennai,B003,2025-07-01,Conferences,10463
+Chennai,B003,2025-08-01,Digital,11555
+Chennai,B003,2025-08-01,Field Sales,17730
+Chennai,B003,2025-08-01,Email,17631
+Chennai,B003,2025-08-01,Conferences,7859
+Chennai,B003,2025-09-01,Digital,9614
+Chennai,B003,2025-09-01,Field Sales,17321
+Chennai,B003,2025-09-01,Email,18755
+Chennai,B003,2025-09-01,Conferences,6186
+Chennai,B003,2025-10-01,Digital,17504
+Chennai,B003,2025-10-01,Field Sales,12338
+Chennai,B003,2025-10-01,Email,13855
+Chennai,B003,2025-10-01,Conferences,6130
+Chennai,B003,2025-11-01,Digital,15206
+Chennai,B003,2025-11-01,Field Sales,15169
+Chennai,B003,2025-11-01,Email,14941
+Chennai,B003,2025-11-01,Conferences,16859
+Chennai,B003,2025-12-01,Digital,19191
+Chennai,B003,2025-12-01,Field Sales,17748
+Chennai,B003,2025-12-01,Email,16172
+Chennai,B003,2025-12-01,Conferences,19719
+Chennai,B004,2024-01-01,Digital,15118
+Chennai,B004,2024-01-01,Field Sales,15080
+Chennai,B004,2024-01-01,Email,13131
+Chennai,B004,2024-01-01,Conferences,16536
+Chennai,B004,2024-02-01,Digital,6070
+Chennai,B004,2024-02-01,Field Sales,12586
+Chennai,B004,2024-02-01,Email,11380
+Chennai,B004,2024-02-01,Conferences,18691
+Chennai,B004,2024-03-01,Digital,6088
+Chennai,B004,2024-03-01,Field Sales,14657
+Chennai,B004,2024-03-01,Email,7765
+Chennai,B004,2024-03-01,Conferences,18254
+Chennai,B004,2024-04-01,Digital,17778
+Chennai,B004,2024-04-01,Field Sales,8532
+Chennai,B004,2024-04-01,Email,18076
+Chennai,B004,2024-04-01,Conferences,12451
+Chennai,B004,2024-05-01,Digital,19566
+Chennai,B004,2024-05-01,Field Sales,15948
+Chennai,B004,2024-05-01,Email,5516
+Chennai,B004,2024-05-01,Conferences,8041
+Chennai,B004,2024-06-01,Digital,11054
+Chennai,B004,2024-06-01,Field Sales,8170
+Chennai,B004,2024-06-01,Email,6986
+Chennai,B004,2024-06-01,Conferences,19671
+Chennai,B004,2024-07-01,Digital,18036
+Chennai,B004,2024-07-01,Field Sales,11519
+Chennai,B004,2024-07-01,Email,8225
+Chennai,B004,2024-07-01,Conferences,7727
+Chennai,B004,2024-08-01,Digital,18737
+Chennai,B004,2024-08-01,Field Sales,9972
+Chennai,B004,2024-08-01,Email,5188
+Chennai,B004,2024-08-01,Conferences,10961
+Chennai,B004,2024-09-01,Digital,11815
+Chennai,B004,2024-09-01,Field Sales,14346
+Chennai,B004,2024-09-01,Email,10080
+Chennai,B004,2024-09-01,Conferences,18846
+Chennai,B004,2024-10-01,Digital,14653
+Chennai,B004,2024-10-01,Field Sales,19799
+Chennai,B004,2024-10-01,Email,10505
+Chennai,B004,2024-10-01,Conferences,14776
+Chennai,B004,2024-11-01,Digital,10480
+Chennai,B004,2024-11-01,Field Sales,15499
+Chennai,B004,2024-11-01,Email,16186
+Chennai,B004,2024-11-01,Conferences,9827
+Chennai,B004,2024-12-01,Digital,19066
+Chennai,B004,2024-12-01,Field Sales,17858
+Chennai,B004,2024-12-01,Email,18418
+Chennai,B004,2024-12-01,Conferences,8267
+Chennai,B004,2025-01-01,Digital,15768
+Chennai,B004,2025-01-01,Field Sales,6595
+Chennai,B004,2025-01-01,Email,6582
+Chennai,B004,2025-01-01,Conferences,19599
+Chennai,B004,2025-02-01,Digital,7293
+Chennai,B004,2025-02-01,Field Sales,17962
+Chennai,B004,2025-02-01,Email,11462
+Chennai,B004,2025-02-01,Conferences,9554
+Chennai,B004,2025-03-01,Digital,6102
+Chennai,B004,2025-03-01,Field Sales,15128
+Chennai,B004,2025-03-01,Email,15820
+Chennai,B004,2025-03-01,Conferences,12005
+Chennai,B004,2025-04-01,Digital,17149
+Chennai,B004,2025-04-01,Field Sales,9847
+Chennai,B004,2025-04-01,Email,13275
+Chennai,B004,2025-04-01,Conferences,9301
+Chennai,B004,2025-05-01,Digital,13733
+Chennai,B004,2025-05-01,Field Sales,7040
+Chennai,B004,2025-05-01,Email,12142
+Chennai,B004,2025-05-01,Conferences,13240
+Chennai,B004,2025-06-01,Digital,13348
+Chennai,B004,2025-06-01,Field Sales,11699
+Chennai,B004,2025-06-01,Email,14654
+Chennai,B004,2025-06-01,Conferences,12683
+Chennai,B004,2025-07-01,Digital,9248
+Chennai,B004,2025-07-01,Field Sales,8230
+Chennai,B004,2025-07-01,Email,14716
+Chennai,B004,2025-07-01,Conferences,19080
+Chennai,B004,2025-08-01,Digital,16298
+Chennai,B004,2025-08-01,Field Sales,14579
+Chennai,B004,2025-08-01,Email,18823
+Chennai,B004,2025-08-01,Conferences,18494
+Chennai,B004,2025-09-01,Digital,12597
+Chennai,B004,2025-09-01,Field Sales,6639
+Chennai,B004,2025-09-01,Email,14514
+Chennai,B004,2025-09-01,Conferences,14343
+Chennai,B004,2025-10-01,Digital,9160
+Chennai,B004,2025-10-01,Field Sales,17742
+Chennai,B004,2025-10-01,Email,18050
+Chennai,B004,2025-10-01,Conferences,9964
+Chennai,B004,2025-11-01,Digital,12153
+Chennai,B004,2025-11-01,Field Sales,7927
+Chennai,B004,2025-11-01,Email,7675
+Chennai,B004,2025-11-01,Conferences,8975
+Chennai,B004,2025-12-01,Digital,10487
+Chennai,B004,2025-12-01,Field Sales,9094
+Chennai,B004,2025-12-01,Email,7274
+Chennai,B004,2025-12-01,Conferences,11708
+Chennai,B005,2024-01-01,Digital,14354
+Chennai,B005,2024-01-01,Field Sales,9889
+Chennai,B005,2024-01-01,Email,13003
+Chennai,B005,2024-01-01,Conferences,9069
+Chennai,B005,2024-02-01,Digital,15558
+Chennai,B005,2024-02-01,Field Sales,14728
+Chennai,B005,2024-02-01,Email,19401
+Chennai,B005,2024-02-01,Conferences,5795
+Chennai,B005,2024-03-01,Digital,17797
+Chennai,B005,2024-03-01,Field Sales,10105
+Chennai,B005,2024-03-01,Email,5990
+Chennai,B005,2024-03-01,Conferences,15346
+Chennai,B005,2024-04-01,Digital,7575
+Chennai,B005,2024-04-01,Field Sales,7637
+Chennai,B005,2024-04-01,Email,19695
+Chennai,B005,2024-04-01,Conferences,8314
+Chennai,B005,2024-05-01,Digital,13207
+Chennai,B005,2024-05-01,Field Sales,8010
+Chennai,B005,2024-05-01,Email,6859
+Chennai,B005,2024-05-01,Conferences,5013
+Chennai,B005,2024-06-01,Digital,5240
+Chennai,B005,2024-06-01,Field Sales,12106
+Chennai,B005,2024-06-01,Email,11510
+Chennai,B005,2024-06-01,Conferences,5584
+Chennai,B005,2024-07-01,Digital,10244
+Chennai,B005,2024-07-01,Field Sales,9094
+Chennai,B005,2024-07-01,Email,13570
+Chennai,B005,2024-07-01,Conferences,19923
+Chennai,B005,2024-08-01,Digital,15375
+Chennai,B005,2024-08-01,Field Sales,18776
+Chennai,B005,2024-08-01,Email,7883
+Chennai,B005,2024-08-01,Conferences,8226
+Chennai,B005,2024-09-01,Digital,16262
+Chennai,B005,2024-09-01,Field Sales,9650
+Chennai,B005,2024-09-01,Email,17732
+Chennai,B005,2024-09-01,Conferences,11956
+Chennai,B005,2024-10-01,Digital,8012
+Chennai,B005,2024-10-01,Field Sales,17667
+Chennai,B005,2024-10-01,Email,13257
+Chennai,B005,2024-10-01,Conferences,17040
+Chennai,B005,2024-11-01,Digital,11784
+Chennai,B005,2024-11-01,Field Sales,6893
+Chennai,B005,2024-11-01,Email,15216
+Chennai,B005,2024-11-01,Conferences,6866
+Chennai,B005,2024-12-01,Digital,14950
+Chennai,B005,2024-12-01,Field Sales,11251
+Chennai,B005,2024-12-01,Email,16873
+Chennai,B005,2024-12-01,Conferences,18052
+Chennai,B005,2025-01-01,Digital,11110
+Chennai,B005,2025-01-01,Field Sales,18232
+Chennai,B005,2025-01-01,Email,6663
+Chennai,B005,2025-01-01,Conferences,6610
+Chennai,B005,2025-02-01,Digital,19904
+Chennai,B005,2025-02-01,Field Sales,13615
+Chennai,B005,2025-02-01,Email,11761
+Chennai,B005,2025-02-01,Conferences,7335
+Chennai,B005,2025-03-01,Digital,9335
+Chennai,B005,2025-03-01,Field Sales,15292
+Chennai,B005,2025-03-01,Email,17326
+Chennai,B005,2025-03-01,Conferences,18747
+Chennai,B005,2025-04-01,Digital,11116
+Chennai,B005,2025-04-01,Field Sales,11821
+Chennai,B005,2025-04-01,Email,7449
+Chennai,B005,2025-04-01,Conferences,6246
+Chennai,B005,2025-05-01,Digital,11568
+Chennai,B005,2025-05-01,Field Sales,13689
+Chennai,B005,2025-05-01,Email,6564
+Chennai,B005,2025-05-01,Conferences,11128
+Chennai,B005,2025-06-01,Digital,14624
+Chennai,B005,2025-06-01,Field Sales,17164
+Chennai,B005,2025-06-01,Email,19078
+Chennai,B005,2025-06-01,Conferences,10105
+Chennai,B005,2025-07-01,Digital,10876
+Chennai,B005,2025-07-01,Field Sales,18124
+Chennai,B005,2025-07-01,Email,15399
+Chennai,B005,2025-07-01,Conferences,9105
+Chennai,B005,2025-08-01,Digital,15277
+Chennai,B005,2025-08-01,Field Sales,7362
+Chennai,B005,2025-08-01,Email,11736
+Chennai,B005,2025-08-01,Conferences,9597
+Chennai,B005,2025-09-01,Digital,19890
+Chennai,B005,2025-09-01,Field Sales,5523
+Chennai,B005,2025-09-01,Email,17852
+Chennai,B005,2025-09-01,Conferences,9218
+Chennai,B005,2025-10-01,Digital,5543
+Chennai,B005,2025-10-01,Field Sales,14902
+Chennai,B005,2025-10-01,Email,15171
+Chennai,B005,2025-10-01,Conferences,7134
+Chennai,B005,2025-11-01,Digital,5574
+Chennai,B005,2025-11-01,Field Sales,6670
+Chennai,B005,2025-11-01,Email,11133
+Chennai,B005,2025-11-01,Conferences,6985
+Chennai,B005,2025-12-01,Digital,15546
+Chennai,B005,2025-12-01,Field Sales,6163
+Chennai,B005,2025-12-01,Email,16834
+Chennai,B005,2025-12-01,Conferences,18120
+Hyderabad,B001,2024-01-01,Digital,15753
+Hyderabad,B001,2024-01-01,Field Sales,19162
+Hyderabad,B001,2024-01-01,Email,19089
+Hyderabad,B001,2024-01-01,Conferences,5698
+Hyderabad,B001,2024-02-01,Digital,10129
+Hyderabad,B001,2024-02-01,Field Sales,16401
+Hyderabad,B001,2024-02-01,Email,10094
+Hyderabad,B001,2024-02-01,Conferences,16058
+Hyderabad,B001,2024-03-01,Digital,16615
+Hyderabad,B001,2024-03-01,Field Sales,19954
+Hyderabad,B001,2024-03-01,Email,9948
+Hyderabad,B001,2024-03-01,Conferences,10218
+Hyderabad,B001,2024-04-01,Digital,5364
+Hyderabad,B001,2024-04-01,Field Sales,9282
+Hyderabad,B001,2024-04-01,Email,9208
+Hyderabad,B001,2024-04-01,Conferences,11796
+Hyderabad,B001,2024-05-01,Digital,11318
+Hyderabad,B001,2024-05-01,Field Sales,17849
+Hyderabad,B001,2024-05-01,Email,16607
+Hyderabad,B001,2024-05-01,Conferences,15929
+Hyderabad,B001,2024-06-01,Digital,5078
+Hyderabad,B001,2024-06-01,Field Sales,12074
+Hyderabad,B001,2024-06-01,Email,15944
+Hyderabad,B001,2024-06-01,Conferences,8668
+Hyderabad,B001,2024-07-01,Digital,11373
+Hyderabad,B001,2024-07-01,Field Sales,15905
+Hyderabad,B001,2024-07-01,Email,16918
+Hyderabad,B001,2024-07-01,Conferences,17818
+Hyderabad,B001,2024-08-01,Digital,11447
+Hyderabad,B001,2024-08-01,Field Sales,10999
+Hyderabad,B001,2024-08-01,Email,10740
+Hyderabad,B001,2024-08-01,Conferences,15029
+Hyderabad,B001,2024-09-01,Digital,11293
+Hyderabad,B001,2024-09-01,Field Sales,11003
+Hyderabad,B001,2024-09-01,Email,7524
+Hyderabad,B001,2024-09-01,Conferences,12177
+Hyderabad,B001,2024-10-01,Digital,8559
+Hyderabad,B001,2024-10-01,Field Sales,12874
+Hyderabad,B001,2024-10-01,Email,18330
+Hyderabad,B001,2024-10-01,Conferences,16636
+Hyderabad,B001,2024-11-01,Digital,12171
+Hyderabad,B001,2024-11-01,Field Sales,19663
+Hyderabad,B001,2024-11-01,Email,19704
+Hyderabad,B001,2024-11-01,Conferences,11665
+Hyderabad,B001,2024-12-01,Digital,16453
+Hyderabad,B001,2024-12-01,Field Sales,10135
+Hyderabad,B001,2024-12-01,Email,18180
+Hyderabad,B001,2024-12-01,Conferences,10604
+Hyderabad,B001,2025-01-01,Digital,8874
+Hyderabad,B001,2025-01-01,Field Sales,7008
+Hyderabad,B001,2025-01-01,Email,17640
+Hyderabad,B001,2025-01-01,Conferences,9454
+Hyderabad,B001,2025-02-01,Digital,17200
+Hyderabad,B001,2025-02-01,Field Sales,6296
+Hyderabad,B001,2025-02-01,Email,12513
+Hyderabad,B001,2025-02-01,Conferences,11418
+Hyderabad,B001,2025-03-01,Digital,11582
+Hyderabad,B001,2025-03-01,Field Sales,7510
+Hyderabad,B001,2025-03-01,Email,6108
+Hyderabad,B001,2025-03-01,Conferences,10196
+Hyderabad,B001,2025-04-01,Digital,12053
+Hyderabad,B001,2025-04-01,Field Sales,16904
+Hyderabad,B001,2025-04-01,Email,11937
+Hyderabad,B001,2025-04-01,Conferences,8689
+Hyderabad,B001,2025-05-01,Digital,8937
+Hyderabad,B001,2025-05-01,Field Sales,14179
+Hyderabad,B001,2025-05-01,Email,11535
+Hyderabad,B001,2025-05-01,Conferences,18518
+Hyderabad,B001,2025-06-01,Digital,11597
+Hyderabad,B001,2025-06-01,Field Sales,13504
+Hyderabad,B001,2025-06-01,Email,5958
+Hyderabad,B001,2025-06-01,Conferences,7907
+Hyderabad,B001,2025-07-01,Digital,17753
+Hyderabad,B001,2025-07-01,Field Sales,10171
+Hyderabad,B001,2025-07-01,Email,11315
+Hyderabad,B001,2025-07-01,Conferences,13856
+Hyderabad,B001,2025-08-01,Digital,5867
+Hyderabad,B001,2025-08-01,Field Sales,12599
+Hyderabad,B001,2025-08-01,Email,10192
+Hyderabad,B001,2025-08-01,Conferences,7229
+Hyderabad,B001,2025-09-01,Digital,11275
+Hyderabad,B001,2025-09-01,Field Sales,11702
+Hyderabad,B001,2025-09-01,Email,7795
+Hyderabad,B001,2025-09-01,Conferences,13146
+Hyderabad,B001,2025-10-01,Digital,16193
+Hyderabad,B001,2025-10-01,Field Sales,9010
+Hyderabad,B001,2025-10-01,Email,19498
+Hyderabad,B001,2025-10-01,Conferences,14187
+Hyderabad,B001,2025-11-01,Digital,16597
+Hyderabad,B001,2025-11-01,Field Sales,6052
+Hyderabad,B001,2025-11-01,Email,16512
+Hyderabad,B001,2025-11-01,Conferences,10049
+Hyderabad,B001,2025-12-01,Digital,15652
+Hyderabad,B001,2025-12-01,Field Sales,17064
+Hyderabad,B001,2025-12-01,Email,8756
+Hyderabad,B001,2025-12-01,Conferences,8889
+Hyderabad,B002,2024-01-01,Digital,5892
+Hyderabad,B002,2024-01-01,Field Sales,14078
+Hyderabad,B002,2024-01-01,Email,16611
+Hyderabad,B002,2024-01-01,Conferences,11150
+Hyderabad,B002,2024-02-01,Digital,7414
+Hyderabad,B002,2024-02-01,Field Sales,9747
+Hyderabad,B002,2024-02-01,Email,11043
+Hyderabad,B002,2024-02-01,Conferences,18742
+Hyderabad,B002,2024-03-01,Digital,6860
+Hyderabad,B002,2024-03-01,Field Sales,10149
+Hyderabad,B002,2024-03-01,Email,14571
+Hyderabad,B002,2024-03-01,Conferences,8550
+Hyderabad,B002,2024-04-01,Digital,18271
+Hyderabad,B002,2024-04-01,Field Sales,18640
+Hyderabad,B002,2024-04-01,Email,10702
+Hyderabad,B002,2024-04-01,Conferences,16189
+Hyderabad,B002,2024-05-01,Digital,16339
+Hyderabad,B002,2024-05-01,Field Sales,15227
+Hyderabad,B002,2024-05-01,Email,7797
+Hyderabad,B002,2024-05-01,Conferences,5743
+Hyderabad,B002,2024-06-01,Digital,10208
+Hyderabad,B002,2024-06-01,Field Sales,6968
+Hyderabad,B002,2024-06-01,Email,9385
+Hyderabad,B002,2024-06-01,Conferences,14575
+Hyderabad,B002,2024-07-01,Digital,13832
+Hyderabad,B002,2024-07-01,Field Sales,8141
+Hyderabad,B002,2024-07-01,Email,5265
+Hyderabad,B002,2024-07-01,Conferences,8384
+Hyderabad,B002,2024-08-01,Digital,11822
+Hyderabad,B002,2024-08-01,Field Sales,16687
+Hyderabad,B002,2024-08-01,Email,10477
+Hyderabad,B002,2024-08-01,Conferences,9289
+Hyderabad,B002,2024-09-01,Digital,13270
+Hyderabad,B002,2024-09-01,Field Sales,6073
+Hyderabad,B002,2024-09-01,Email,8381
+Hyderabad,B002,2024-09-01,Conferences,5546
+Hyderabad,B002,2024-10-01,Digital,12884
+Hyderabad,B002,2024-10-01,Field Sales,11648
+Hyderabad,B002,2024-10-01,Email,13738
+Hyderabad,B002,2024-10-01,Conferences,14257
+Hyderabad,B002,2024-11-01,Digital,10927
+Hyderabad,B002,2024-11-01,Field Sales,18034
+Hyderabad,B002,2024-11-01,Email,18774
+Hyderabad,B002,2024-11-01,Conferences,6662
+Hyderabad,B002,2024-12-01,Digital,18802
+Hyderabad,B002,2024-12-01,Field Sales,7950
+Hyderabad,B002,2024-12-01,Email,8726
+Hyderabad,B002,2024-12-01,Conferences,12947
+Hyderabad,B002,2025-01-01,Digital,5441
+Hyderabad,B002,2025-01-01,Field Sales,10461
+Hyderabad,B002,2025-01-01,Email,7919
+Hyderabad,B002,2025-01-01,Conferences,12238
+Hyderabad,B002,2025-02-01,Digital,17221
+Hyderabad,B002,2025-02-01,Field Sales,18862
+Hyderabad,B002,2025-02-01,Email,8182
+Hyderabad,B002,2025-02-01,Conferences,13173
+Hyderabad,B002,2025-03-01,Digital,12116
+Hyderabad,B002,2025-03-01,Field Sales,11227
+Hyderabad,B002,2025-03-01,Email,14491
+Hyderabad,B002,2025-03-01,Conferences,19842
+Hyderabad,B002,2025-04-01,Digital,11079
+Hyderabad,B002,2025-04-01,Field Sales,5978
+Hyderabad,B002,2025-04-01,Email,18740
+Hyderabad,B002,2025-04-01,Conferences,18982
+Hyderabad,B002,2025-05-01,Digital,9835
+Hyderabad,B002,2025-05-01,Field Sales,12525
+Hyderabad,B002,2025-05-01,Email,17939
+Hyderabad,B002,2025-05-01,Conferences,12556
+Hyderabad,B002,2025-06-01,Digital,12218
+Hyderabad,B002,2025-06-01,Field Sales,18830
+Hyderabad,B002,2025-06-01,Email,17432
+Hyderabad,B002,2025-06-01,Conferences,12610
+Hyderabad,B002,2025-07-01,Digital,7422
+Hyderabad,B002,2025-07-01,Field Sales,11576
+Hyderabad,B002,2025-07-01,Email,15147
+Hyderabad,B002,2025-07-01,Conferences,9087
+Hyderabad,B002,2025-08-01,Digital,13059
+Hyderabad,B002,2025-08-01,Field Sales,14882
+Hyderabad,B002,2025-08-01,Email,6275
+Hyderabad,B002,2025-08-01,Conferences,13545
+Hyderabad,B002,2025-09-01,Digital,16064
+Hyderabad,B002,2025-09-01,Field Sales,8215
+Hyderabad,B002,2025-09-01,Email,13226
+Hyderabad,B002,2025-09-01,Conferences,15641
+Hyderabad,B002,2025-10-01,Digital,5664
+Hyderabad,B002,2025-10-01,Field Sales,14661
+Hyderabad,B002,2025-10-01,Email,8896
+Hyderabad,B002,2025-10-01,Conferences,10960
+Hyderabad,B002,2025-11-01,Digital,14720
+Hyderabad,B002,2025-11-01,Field Sales,5066
+Hyderabad,B002,2025-11-01,Email,5251
+Hyderabad,B002,2025-11-01,Conferences,11699
+Hyderabad,B002,2025-12-01,Digital,19247
+Hyderabad,B002,2025-12-01,Field Sales,5090
+Hyderabad,B002,2025-12-01,Email,16832
+Hyderabad,B002,2025-12-01,Conferences,6125
+Hyderabad,B003,2024-01-01,Digital,12334
+Hyderabad,B003,2024-01-01,Field Sales,11459
+Hyderabad,B003,2024-01-01,Email,12021
+Hyderabad,B003,2024-01-01,Conferences,6228
+Hyderabad,B003,2024-02-01,Digital,16303
+Hyderabad,B003,2024-02-01,Field Sales,9135
+Hyderabad,B003,2024-02-01,Email,16566
+Hyderabad,B003,2024-02-01,Conferences,14833
+Hyderabad,B003,2024-03-01,Digital,13269
+Hyderabad,B003,2024-03-01,Field Sales,9629
+Hyderabad,B003,2024-03-01,Email,14784
+Hyderabad,B003,2024-03-01,Conferences,19965
+Hyderabad,B003,2024-04-01,Digital,18847
+Hyderabad,B003,2024-04-01,Field Sales,18745
+Hyderabad,B003,2024-04-01,Email,8295
+Hyderabad,B003,2024-04-01,Conferences,13780
+Hyderabad,B003,2024-05-01,Digital,10967
+Hyderabad,B003,2024-05-01,Field Sales,19505
+Hyderabad,B003,2024-05-01,Email,19252
+Hyderabad,B003,2024-05-01,Conferences,18021
+Hyderabad,B003,2024-06-01,Digital,7441
+Hyderabad,B003,2024-06-01,Field Sales,9783
+Hyderabad,B003,2024-06-01,Email,15669
+Hyderabad,B003,2024-06-01,Conferences,16244
+Hyderabad,B003,2024-07-01,Digital,10254
+Hyderabad,B003,2024-07-01,Field Sales,7052
+Hyderabad,B003,2024-07-01,Email,7053
+Hyderabad,B003,2024-07-01,Conferences,15268
+Hyderabad,B003,2024-08-01,Digital,11812
+Hyderabad,B003,2024-08-01,Field Sales,12366
+Hyderabad,B003,2024-08-01,Email,17231
+Hyderabad,B003,2024-08-01,Conferences,5252
+Hyderabad,B003,2024-09-01,Digital,16318
+Hyderabad,B003,2024-09-01,Field Sales,9113
+Hyderabad,B003,2024-09-01,Email,18969
+Hyderabad,B003,2024-09-01,Conferences,19331
+Hyderabad,B003,2024-10-01,Digital,12532
+Hyderabad,B003,2024-10-01,Field Sales,9737
+Hyderabad,B003,2024-10-01,Email,8497
+Hyderabad,B003,2024-10-01,Conferences,7721
+Hyderabad,B003,2024-11-01,Digital,19989
+Hyderabad,B003,2024-11-01,Field Sales,7813
+Hyderabad,B003,2024-11-01,Email,11698
+Hyderabad,B003,2024-11-01,Conferences,12188
+Hyderabad,B003,2024-12-01,Digital,15188
+Hyderabad,B003,2024-12-01,Field Sales,17640
+Hyderabad,B003,2024-12-01,Email,13370
+Hyderabad,B003,2024-12-01,Conferences,16370
+Hyderabad,B003,2025-01-01,Digital,13500
+Hyderabad,B003,2025-01-01,Field Sales,11553
+Hyderabad,B003,2025-01-01,Email,7366
+Hyderabad,B003,2025-01-01,Conferences,8131
+Hyderabad,B003,2025-02-01,Digital,11486
+Hyderabad,B003,2025-02-01,Field Sales,5691
+Hyderabad,B003,2025-02-01,Email,9745
+Hyderabad,B003,2025-02-01,Conferences,11939
+Hyderabad,B003,2025-03-01,Digital,12090
+Hyderabad,B003,2025-03-01,Field Sales,17222
+Hyderabad,B003,2025-03-01,Email,19515
+Hyderabad,B003,2025-03-01,Conferences,15945
+Hyderabad,B003,2025-04-01,Digital,6193
+Hyderabad,B003,2025-04-01,Field Sales,11129
+Hyderabad,B003,2025-04-01,Email,15949
+Hyderabad,B003,2025-04-01,Conferences,13921
+Hyderabad,B003,2025-05-01,Digital,11867
+Hyderabad,B003,2025-05-01,Field Sales,11544
+Hyderabad,B003,2025-05-01,Email,11089
+Hyderabad,B003,2025-05-01,Conferences,13685
+Hyderabad,B003,2025-06-01,Digital,7681
+Hyderabad,B003,2025-06-01,Field Sales,12763
+Hyderabad,B003,2025-06-01,Email,8088
+Hyderabad,B003,2025-06-01,Conferences,15215
+Hyderabad,B003,2025-07-01,Digital,17972
+Hyderabad,B003,2025-07-01,Field Sales,12616
+Hyderabad,B003,2025-07-01,Email,10814
+Hyderabad,B003,2025-07-01,Conferences,19110
+Hyderabad,B003,2025-08-01,Digital,14896
+Hyderabad,B003,2025-08-01,Field Sales,11420
+Hyderabad,B003,2025-08-01,Email,5431
+Hyderabad,B003,2025-08-01,Conferences,5238
+Hyderabad,B003,2025-09-01,Digital,8322
+Hyderabad,B003,2025-09-01,Field Sales,8545
+Hyderabad,B003,2025-09-01,Email,15821
+Hyderabad,B003,2025-09-01,Conferences,12509
+Hyderabad,B003,2025-10-01,Digital,20000
+Hyderabad,B003,2025-10-01,Field Sales,13109
+Hyderabad,B003,2025-10-01,Email,18547
+Hyderabad,B003,2025-10-01,Conferences,13286
+Hyderabad,B003,2025-11-01,Digital,10373
+Hyderabad,B003,2025-11-01,Field Sales,15718
+Hyderabad,B003,2025-11-01,Email,11741
+Hyderabad,B003,2025-11-01,Conferences,9119
+Hyderabad,B003,2025-12-01,Digital,12098
+Hyderabad,B003,2025-12-01,Field Sales,14974
+Hyderabad,B003,2025-12-01,Email,10633
+Hyderabad,B003,2025-12-01,Conferences,15561
+Hyderabad,B004,2024-01-01,Digital,19711
+Hyderabad,B004,2024-01-01,Field Sales,11169
+Hyderabad,B004,2024-01-01,Email,9428
+Hyderabad,B004,2024-01-01,Conferences,11032
+Hyderabad,B004,2024-02-01,Digital,17574
+Hyderabad,B004,2024-02-01,Field Sales,7684
+Hyderabad,B004,2024-02-01,Email,19606
+Hyderabad,B004,2024-02-01,Conferences,11210
+Hyderabad,B004,2024-03-01,Digital,17625
+Hyderabad,B004,2024-03-01,Field Sales,16803
+Hyderabad,B004,2024-03-01,Email,16754
+Hyderabad,B004,2024-03-01,Conferences,18635
+Hyderabad,B004,2024-04-01,Digital,7772
+Hyderabad,B004,2024-04-01,Field Sales,13904
+Hyderabad,B004,2024-04-01,Email,6485
+Hyderabad,B004,2024-04-01,Conferences,9490
+Hyderabad,B004,2024-05-01,Digital,5608
+Hyderabad,B004,2024-05-01,Field Sales,15235
+Hyderabad,B004,2024-05-01,Email,14116
+Hyderabad,B004,2024-05-01,Conferences,16102
+Hyderabad,B004,2024-06-01,Digital,7643
+Hyderabad,B004,2024-06-01,Field Sales,9983
+Hyderabad,B004,2024-06-01,Email,15145
+Hyderabad,B004,2024-06-01,Conferences,17399
+Hyderabad,B004,2024-07-01,Digital,18286
+Hyderabad,B004,2024-07-01,Field Sales,6105
+Hyderabad,B004,2024-07-01,Email,11038
+Hyderabad,B004,2024-07-01,Conferences,5161
+Hyderabad,B004,2024-08-01,Digital,17278
+Hyderabad,B004,2024-08-01,Field Sales,6844
+Hyderabad,B004,2024-08-01,Email,17333
+Hyderabad,B004,2024-08-01,Conferences,7340
+Hyderabad,B004,2024-09-01,Digital,5230
+Hyderabad,B004,2024-09-01,Field Sales,18184
+Hyderabad,B004,2024-09-01,Email,11582
+Hyderabad,B004,2024-09-01,Conferences,11375
+Hyderabad,B004,2024-10-01,Digital,14701
+Hyderabad,B004,2024-10-01,Field Sales,9124
+Hyderabad,B004,2024-10-01,Email,15362
+Hyderabad,B004,2024-10-01,Conferences,11436
+Hyderabad,B004,2024-11-01,Digital,9090
+Hyderabad,B004,2024-11-01,Field Sales,10923
+Hyderabad,B004,2024-11-01,Email,5092
+Hyderabad,B004,2024-11-01,Conferences,9522
+Hyderabad,B004,2024-12-01,Digital,13872
+Hyderabad,B004,2024-12-01,Field Sales,7068
+Hyderabad,B004,2024-12-01,Email,6778
+Hyderabad,B004,2024-12-01,Conferences,14839
+Hyderabad,B004,2025-01-01,Digital,11423
+Hyderabad,B004,2025-01-01,Field Sales,7049
+Hyderabad,B004,2025-01-01,Email,16218
+Hyderabad,B004,2025-01-01,Conferences,16632
+Hyderabad,B004,2025-02-01,Digital,5521
+Hyderabad,B004,2025-02-01,Field Sales,8025
+Hyderabad,B004,2025-02-01,Email,10555
+Hyderabad,B004,2025-02-01,Conferences,15971
+Hyderabad,B004,2025-03-01,Digital,6110
+Hyderabad,B004,2025-03-01,Field Sales,17084
+Hyderabad,B004,2025-03-01,Email,9791
+Hyderabad,B004,2025-03-01,Conferences,6880
+Hyderabad,B004,2025-04-01,Digital,17951
+Hyderabad,B004,2025-04-01,Field Sales,6301
+Hyderabad,B004,2025-04-01,Email,6943
+Hyderabad,B004,2025-04-01,Conferences,19244
+Hyderabad,B004,2025-05-01,Digital,12794
+Hyderabad,B004,2025-05-01,Field Sales,11946
+Hyderabad,B004,2025-05-01,Email,15311
+Hyderabad,B004,2025-05-01,Conferences,14454
+Hyderabad,B004,2025-06-01,Digital,14204
+Hyderabad,B004,2025-06-01,Field Sales,5348
+Hyderabad,B004,2025-06-01,Email,13276
+Hyderabad,B004,2025-06-01,Conferences,9180
+Hyderabad,B004,2025-07-01,Digital,17115
+Hyderabad,B004,2025-07-01,Field Sales,12581
+Hyderabad,B004,2025-07-01,Email,6856
+Hyderabad,B004,2025-07-01,Conferences,18294
+Hyderabad,B004,2025-08-01,Digital,9264
+Hyderabad,B004,2025-08-01,Field Sales,9071
+Hyderabad,B004,2025-08-01,Email,19045
+Hyderabad,B004,2025-08-01,Conferences,16628
+Hyderabad,B004,2025-09-01,Digital,17893
+Hyderabad,B004,2025-09-01,Field Sales,14933
+Hyderabad,B004,2025-09-01,Email,18658
+Hyderabad,B004,2025-09-01,Conferences,6729
+Hyderabad,B004,2025-10-01,Digital,14000
+Hyderabad,B004,2025-10-01,Field Sales,9400
+Hyderabad,B004,2025-10-01,Email,10976
+Hyderabad,B004,2025-10-01,Conferences,8568
+Hyderabad,B004,2025-11-01,Digital,8075
+Hyderabad,B004,2025-11-01,Field Sales,11638
+Hyderabad,B004,2025-11-01,Email,18775
+Hyderabad,B004,2025-11-01,Conferences,14530
+Hyderabad,B004,2025-12-01,Digital,10240
+Hyderabad,B004,2025-12-01,Field Sales,11501
+Hyderabad,B004,2025-12-01,Email,12948
+Hyderabad,B004,2025-12-01,Conferences,8668
+Hyderabad,B005,2024-01-01,Digital,12818
+Hyderabad,B005,2024-01-01,Field Sales,15438
+Hyderabad,B005,2024-01-01,Email,8647
+Hyderabad,B005,2024-01-01,Conferences,13767
+Hyderabad,B005,2024-02-01,Digital,15626
+Hyderabad,B005,2024-02-01,Field Sales,12790
+Hyderabad,B005,2024-02-01,Email,9379
+Hyderabad,B005,2024-02-01,Conferences,13316
+Hyderabad,B005,2024-03-01,Digital,16899
+Hyderabad,B005,2024-03-01,Field Sales,8328
+Hyderabad,B005,2024-03-01,Email,13620
+Hyderabad,B005,2024-03-01,Conferences,15207
+Hyderabad,B005,2024-04-01,Digital,9822
+Hyderabad,B005,2024-04-01,Field Sales,10812
+Hyderabad,B005,2024-04-01,Email,18333
+Hyderabad,B005,2024-04-01,Conferences,10452
+Hyderabad,B005,2024-05-01,Digital,13974
+Hyderabad,B005,2024-05-01,Field Sales,7246
+Hyderabad,B005,2024-05-01,Email,18890
+Hyderabad,B005,2024-05-01,Conferences,13953
+Hyderabad,B005,2024-06-01,Digital,16406
+Hyderabad,B005,2024-06-01,Field Sales,14040
+Hyderabad,B005,2024-06-01,Email,10332
+Hyderabad,B005,2024-06-01,Conferences,10104
+Hyderabad,B005,2024-07-01,Digital,15518
+Hyderabad,B005,2024-07-01,Field Sales,17898
+Hyderabad,B005,2024-07-01,Email,6914
+Hyderabad,B005,2024-07-01,Conferences,17682
+Hyderabad,B005,2024-08-01,Digital,17450
+Hyderabad,B005,2024-08-01,Field Sales,6635
+Hyderabad,B005,2024-08-01,Email,6622
+Hyderabad,B005,2024-08-01,Conferences,15426
+Hyderabad,B005,2024-09-01,Digital,17642
+Hyderabad,B005,2024-09-01,Field Sales,10907
+Hyderabad,B005,2024-09-01,Email,14610
+Hyderabad,B005,2024-09-01,Conferences,19996
+Hyderabad,B005,2024-10-01,Digital,9842
+Hyderabad,B005,2024-10-01,Field Sales,8375
+Hyderabad,B005,2024-10-01,Email,19875
+Hyderabad,B005,2024-10-01,Conferences,9208
+Hyderabad,B005,2024-11-01,Digital,12089
+Hyderabad,B005,2024-11-01,Field Sales,11632
+Hyderabad,B005,2024-11-01,Email,12848
+Hyderabad,B005,2024-11-01,Conferences,9030
+Hyderabad,B005,2024-12-01,Digital,15186
+Hyderabad,B005,2024-12-01,Field Sales,15380
+Hyderabad,B005,2024-12-01,Email,8008
+Hyderabad,B005,2024-12-01,Conferences,12214
+Hyderabad,B005,2025-01-01,Digital,5860
+Hyderabad,B005,2025-01-01,Field Sales,8313
+Hyderabad,B005,2025-01-01,Email,19809
+Hyderabad,B005,2025-01-01,Conferences,12596
+Hyderabad,B005,2025-02-01,Digital,14341
+Hyderabad,B005,2025-02-01,Field Sales,18332
+Hyderabad,B005,2025-02-01,Email,15706
+Hyderabad,B005,2025-02-01,Conferences,16886
+Hyderabad,B005,2025-03-01,Digital,15681
+Hyderabad,B005,2025-03-01,Field Sales,12482
+Hyderabad,B005,2025-03-01,Email,14489
+Hyderabad,B005,2025-03-01,Conferences,9327
+Hyderabad,B005,2025-04-01,Digital,18357
+Hyderabad,B005,2025-04-01,Field Sales,7698
+Hyderabad,B005,2025-04-01,Email,18262
+Hyderabad,B005,2025-04-01,Conferences,18176
+Hyderabad,B005,2025-05-01,Digital,7134
+Hyderabad,B005,2025-05-01,Field Sales,15653
+Hyderabad,B005,2025-05-01,Email,19846
+Hyderabad,B005,2025-05-01,Conferences,13583
+Hyderabad,B005,2025-06-01,Digital,10105
+Hyderabad,B005,2025-06-01,Field Sales,18192
+Hyderabad,B005,2025-06-01,Email,12688
+Hyderabad,B005,2025-06-01,Conferences,6825
+Hyderabad,B005,2025-07-01,Digital,8739
+Hyderabad,B005,2025-07-01,Field Sales,15238
+Hyderabad,B005,2025-07-01,Email,11830
+Hyderabad,B005,2025-07-01,Conferences,8250
+Hyderabad,B005,2025-08-01,Digital,16986
+Hyderabad,B005,2025-08-01,Field Sales,6808
+Hyderabad,B005,2025-08-01,Email,8286
+Hyderabad,B005,2025-08-01,Conferences,11984
+Hyderabad,B005,2025-09-01,Digital,5592
+Hyderabad,B005,2025-09-01,Field Sales,10811
+Hyderabad,B005,2025-09-01,Email,18650
+Hyderabad,B005,2025-09-01,Conferences,19118
+Hyderabad,B005,2025-10-01,Digital,18080
+Hyderabad,B005,2025-10-01,Field Sales,9860
+Hyderabad,B005,2025-10-01,Email,5973
+Hyderabad,B005,2025-10-01,Conferences,17224
+Hyderabad,B005,2025-11-01,Digital,10600
+Hyderabad,B005,2025-11-01,Field Sales,16233
+Hyderabad,B005,2025-11-01,Email,6787
+Hyderabad,B005,2025-11-01,Conferences,15019
+Hyderabad,B005,2025-12-01,Digital,13796
+Hyderabad,B005,2025-12-01,Field Sales,18806
+Hyderabad,B005,2025-12-01,Email,6529
+Hyderabad,B005,2025-12-01,Conferences,11119
+Mumbai,B001,2024-01-01,Digital,19850
+Mumbai,B001,2024-01-01,Field Sales,10845
+Mumbai,B001,2024-01-01,Email,14871
+Mumbai,B001,2024-01-01,Conferences,7414
+Mumbai,B001,2024-02-01,Digital,15926
+Mumbai,B001,2024-02-01,Field Sales,9136
+Mumbai,B001,2024-02-01,Email,13583
+Mumbai,B001,2024-02-01,Conferences,18197
+Mumbai,B001,2024-03-01,Digital,14916
+Mumbai,B001,2024-03-01,Field Sales,12116
+Mumbai,B001,2024-03-01,Email,7850
+Mumbai,B001,2024-03-01,Conferences,10120
+Mumbai,B001,2024-04-01,Digital,17739
+Mumbai,B001,2024-04-01,Field Sales,8241
+Mumbai,B001,2024-04-01,Email,14845
+Mumbai,B001,2024-04-01,Conferences,12274
+Mumbai,B001,2024-05-01,Digital,9813
+Mumbai,B001,2024-05-01,Field Sales,15750
+Mumbai,B001,2024-05-01,Email,10432
+Mumbai,B001,2024-05-01,Conferences,9300
+Mumbai,B001,2024-06-01,Digital,12939
+Mumbai,B001,2024-06-01,Field Sales,16366
+Mumbai,B001,2024-06-01,Email,17962
+Mumbai,B001,2024-06-01,Conferences,14447
+Mumbai,B001,2024-07-01,Digital,14930
+Mumbai,B001,2024-07-01,Field Sales,16814
+Mumbai,B001,2024-07-01,Email,9038
+Mumbai,B001,2024-07-01,Conferences,8763
+Mumbai,B001,2024-08-01,Digital,12260
+Mumbai,B001,2024-08-01,Field Sales,14466
+Mumbai,B001,2024-08-01,Email,14690
+Mumbai,B001,2024-08-01,Conferences,7306
+Mumbai,B001,2024-09-01,Digital,16709
+Mumbai,B001,2024-09-01,Field Sales,10457
+Mumbai,B001,2024-09-01,Email,18160
+Mumbai,B001,2024-09-01,Conferences,15866
+Mumbai,B001,2024-10-01,Digital,19745
+Mumbai,B001,2024-10-01,Field Sales,14475
+Mumbai,B001,2024-10-01,Email,12912
+Mumbai,B001,2024-10-01,Conferences,7818
+Mumbai,B001,2024-11-01,Digital,10980
+Mumbai,B001,2024-11-01,Field Sales,17875
+Mumbai,B001,2024-11-01,Email,10730
+Mumbai,B001,2024-11-01,Conferences,5800
+Mumbai,B001,2024-12-01,Digital,8677
+Mumbai,B001,2024-12-01,Field Sales,13928
+Mumbai,B001,2024-12-01,Email,14437
+Mumbai,B001,2024-12-01,Conferences,19758
+Mumbai,B001,2025-01-01,Digital,19008
+Mumbai,B001,2025-01-01,Field Sales,12973
+Mumbai,B001,2025-01-01,Email,13318
+Mumbai,B001,2025-01-01,Conferences,17010
+Mumbai,B001,2025-02-01,Digital,5729
+Mumbai,B001,2025-02-01,Field Sales,13928
+Mumbai,B001,2025-02-01,Email,12110
+Mumbai,B001,2025-02-01,Conferences,16747
+Mumbai,B001,2025-03-01,Digital,17006
+Mumbai,B001,2025-03-01,Field Sales,14834
+Mumbai,B001,2025-03-01,Email,14859
+Mumbai,B001,2025-03-01,Conferences,15367
+Mumbai,B001,2025-04-01,Digital,13702
+Mumbai,B001,2025-04-01,Field Sales,8417
+Mumbai,B001,2025-04-01,Email,9268
+Mumbai,B001,2025-04-01,Conferences,16128
+Mumbai,B001,2025-05-01,Digital,14276
+Mumbai,B001,2025-05-01,Field Sales,8568
+Mumbai,B001,2025-05-01,Email,18168
+Mumbai,B001,2025-05-01,Conferences,19710
+Mumbai,B001,2025-06-01,Digital,14391
+Mumbai,B001,2025-06-01,Field Sales,8417
+Mumbai,B001,2025-06-01,Email,19075
+Mumbai,B001,2025-06-01,Conferences,8550
+Mumbai,B001,2025-07-01,Digital,11487
+Mumbai,B001,2025-07-01,Field Sales,17880
+Mumbai,B001,2025-07-01,Email,12810
+Mumbai,B001,2025-07-01,Conferences,8645
+Mumbai,B001,2025-08-01,Digital,6201
+Mumbai,B001,2025-08-01,Field Sales,10413
+Mumbai,B001,2025-08-01,Email,15082
+Mumbai,B001,2025-08-01,Conferences,15720
+Mumbai,B001,2025-09-01,Digital,8344
+Mumbai,B001,2025-09-01,Field Sales,7381
+Mumbai,B001,2025-09-01,Email,15522
+Mumbai,B001,2025-09-01,Conferences,7386
+Mumbai,B001,2025-10-01,Digital,5963
+Mumbai,B001,2025-10-01,Field Sales,12295
+Mumbai,B001,2025-10-01,Email,13564
+Mumbai,B001,2025-10-01,Conferences,8655
+Mumbai,B001,2025-11-01,Digital,8168
+Mumbai,B001,2025-11-01,Field Sales,8535
+Mumbai,B001,2025-11-01,Email,10142
+Mumbai,B001,2025-11-01,Conferences,5138
+Mumbai,B001,2025-12-01,Digital,5176
+Mumbai,B001,2025-12-01,Field Sales,10557
+Mumbai,B001,2025-12-01,Email,5298
+Mumbai,B001,2025-12-01,Conferences,9774
+Mumbai,B002,2024-01-01,Digital,13714
+Mumbai,B002,2024-01-01,Field Sales,5467
+Mumbai,B002,2024-01-01,Email,14267
+Mumbai,B002,2024-01-01,Conferences,14319
+Mumbai,B002,2024-02-01,Digital,13600
+Mumbai,B002,2024-02-01,Field Sales,14400
+Mumbai,B002,2024-02-01,Email,17139
+Mumbai,B002,2024-02-01,Conferences,6062
+Mumbai,B002,2024-03-01,Digital,7532
+Mumbai,B002,2024-03-01,Field Sales,9755
+Mumbai,B002,2024-03-01,Email,15322
+Mumbai,B002,2024-03-01,Conferences,18092
+Mumbai,B002,2024-04-01,Digital,18780
+Mumbai,B002,2024-04-01,Field Sales,13733
+Mumbai,B002,2024-04-01,Email,11152
+Mumbai,B002,2024-04-01,Conferences,11180
+Mumbai,B002,2024-05-01,Digital,5897
+Mumbai,B002,2024-05-01,Field Sales,11976
+Mumbai,B002,2024-05-01,Email,12693
+Mumbai,B002,2024-05-01,Conferences,8124
+Mumbai,B002,2024-06-01,Digital,16520
+Mumbai,B002,2024-06-01,Field Sales,17179
+Mumbai,B002,2024-06-01,Email,9530
+Mumbai,B002,2024-06-01,Conferences,18710
+Mumbai,B002,2024-07-01,Digital,6606
+Mumbai,B002,2024-07-01,Field Sales,18660
+Mumbai,B002,2024-07-01,Email,16521
+Mumbai,B002,2024-07-01,Conferences,8359
+Mumbai,B002,2024-08-01,Digital,14753
+Mumbai,B002,2024-08-01,Field Sales,9661
+Mumbai,B002,2024-08-01,Email,16996
+Mumbai,B002,2024-08-01,Conferences,7409
+Mumbai,B002,2024-09-01,Digital,8673
+Mumbai,B002,2024-09-01,Field Sales,9608
+Mumbai,B002,2024-09-01,Email,7995
+Mumbai,B002,2024-09-01,Conferences,9992
+Mumbai,B002,2024-10-01,Digital,14039
+Mumbai,B002,2024-10-01,Field Sales,14497
+Mumbai,B002,2024-10-01,Email,13309
+Mumbai,B002,2024-10-01,Conferences,7844
+Mumbai,B002,2024-11-01,Digital,8036
+Mumbai,B002,2024-11-01,Field Sales,18791
+Mumbai,B002,2024-11-01,Email,8770
+Mumbai,B002,2024-11-01,Conferences,6546
+Mumbai,B002,2024-12-01,Digital,11810
+Mumbai,B002,2024-12-01,Field Sales,5103
+Mumbai,B002,2024-12-01,Email,10140
+Mumbai,B002,2024-12-01,Conferences,17825
+Mumbai,B002,2025-01-01,Digital,9011
+Mumbai,B002,2025-01-01,Field Sales,15557
+Mumbai,B002,2025-01-01,Email,12347
+Mumbai,B002,2025-01-01,Conferences,10330
+Mumbai,B002,2025-02-01,Digital,14924
+Mumbai,B002,2025-02-01,Field Sales,13933
+Mumbai,B002,2025-02-01,Email,9773
+Mumbai,B002,2025-02-01,Conferences,8353
+Mumbai,B002,2025-03-01,Digital,18753
+Mumbai,B002,2025-03-01,Field Sales,7526
+Mumbai,B002,2025-03-01,Email,19393
+Mumbai,B002,2025-03-01,Conferences,12067
+Mumbai,B002,2025-04-01,Digital,19952
+Mumbai,B002,2025-04-01,Field Sales,10298
+Mumbai,B002,2025-04-01,Email,13483
+Mumbai,B002,2025-04-01,Conferences,14229
+Mumbai,B002,2025-05-01,Digital,10080
+Mumbai,B002,2025-05-01,Field Sales,8272
+Mumbai,B002,2025-05-01,Email,12805
+Mumbai,B002,2025-05-01,Conferences,14944
+Mumbai,B002,2025-06-01,Digital,8921
+Mumbai,B002,2025-06-01,Field Sales,16503
+Mumbai,B002,2025-06-01,Email,14583
+Mumbai,B002,2025-06-01,Conferences,7499
+Mumbai,B002,2025-07-01,Digital,19080
+Mumbai,B002,2025-07-01,Field Sales,5657
+Mumbai,B002,2025-07-01,Email,14806
+Mumbai,B002,2025-07-01,Conferences,11594
+Mumbai,B002,2025-08-01,Digital,14807
+Mumbai,B002,2025-08-01,Field Sales,16611
+Mumbai,B002,2025-08-01,Email,15308
+Mumbai,B002,2025-08-01,Conferences,14762
+Mumbai,B002,2025-09-01,Digital,17614
+Mumbai,B002,2025-09-01,Field Sales,15528
+Mumbai,B002,2025-09-01,Email,17206
+Mumbai,B002,2025-09-01,Conferences,11042
+Mumbai,B002,2025-10-01,Digital,8042
+Mumbai,B002,2025-10-01,Field Sales,8524
+Mumbai,B002,2025-10-01,Email,14182
+Mumbai,B002,2025-10-01,Conferences,12977
+Mumbai,B002,2025-11-01,Digital,6157
+Mumbai,B002,2025-11-01,Field Sales,8065
+Mumbai,B002,2025-11-01,Email,19514
+Mumbai,B002,2025-11-01,Conferences,15894
+Mumbai,B002,2025-12-01,Digital,16325
+Mumbai,B002,2025-12-01,Field Sales,7954
+Mumbai,B002,2025-12-01,Email,5963
+Mumbai,B002,2025-12-01,Conferences,9369
+Mumbai,B003,2024-01-01,Digital,17854
+Mumbai,B003,2024-01-01,Field Sales,12598
+Mumbai,B003,2024-01-01,Email,16770
+Mumbai,B003,2024-01-01,Conferences,12301
+Mumbai,B003,2024-02-01,Digital,12353
+Mumbai,B003,2024-02-01,Field Sales,14013
+Mumbai,B003,2024-02-01,Email,19384
+Mumbai,B003,2024-02-01,Conferences,11562
+Mumbai,B003,2024-03-01,Digital,13937
+Mumbai,B003,2024-03-01,Field Sales,18793
+Mumbai,B003,2024-03-01,Email,10584
+Mumbai,B003,2024-03-01,Conferences,17599
+Mumbai,B003,2024-04-01,Digital,13026
+Mumbai,B003,2024-04-01,Field Sales,18187
+Mumbai,B003,2024-04-01,Email,12017
+Mumbai,B003,2024-04-01,Conferences,14443
+Mumbai,B003,2024-05-01,Digital,9849
+Mumbai,B003,2024-05-01,Field Sales,14525
+Mumbai,B003,2024-05-01,Email,9894
+Mumbai,B003,2024-05-01,Conferences,14138
+Mumbai,B003,2024-06-01,Digital,16832
+Mumbai,B003,2024-06-01,Field Sales,11523
+Mumbai,B003,2024-06-01,Email,11438
+Mumbai,B003,2024-06-01,Conferences,9831
+Mumbai,B003,2024-07-01,Digital,15957
+Mumbai,B003,2024-07-01,Field Sales,13880
+Mumbai,B003,2024-07-01,Email,12747
+Mumbai,B003,2024-07-01,Conferences,5383
+Mumbai,B003,2024-08-01,Digital,6651
+Mumbai,B003,2024-08-01,Field Sales,5111
+Mumbai,B003,2024-08-01,Email,17754
+Mumbai,B003,2024-08-01,Conferences,17775
+Mumbai,B003,2024-09-01,Digital,6018
+Mumbai,B003,2024-09-01,Field Sales,5696
+Mumbai,B003,2024-09-01,Email,16722
+Mumbai,B003,2024-09-01,Conferences,12872
+Mumbai,B003,2024-10-01,Digital,9634
+Mumbai,B003,2024-10-01,Field Sales,14225
+Mumbai,B003,2024-10-01,Email,8547
+Mumbai,B003,2024-10-01,Conferences,7972
+Mumbai,B003,2024-11-01,Digital,10512
+Mumbai,B003,2024-11-01,Field Sales,18436
+Mumbai,B003,2024-11-01,Email,16508
+Mumbai,B003,2024-11-01,Conferences,7851
+Mumbai,B003,2024-12-01,Digital,13426
+Mumbai,B003,2024-12-01,Field Sales,18268
+Mumbai,B003,2024-12-01,Email,19275
+Mumbai,B003,2024-12-01,Conferences,16445
+Mumbai,B003,2025-01-01,Digital,6933
+Mumbai,B003,2025-01-01,Field Sales,8611
+Mumbai,B003,2025-01-01,Email,8279
+Mumbai,B003,2025-01-01,Conferences,7261
+Mumbai,B003,2025-02-01,Digital,7630
+Mumbai,B003,2025-02-01,Field Sales,9743
+Mumbai,B003,2025-02-01,Email,13333
+Mumbai,B003,2025-02-01,Conferences,10969
+Mumbai,B003,2025-03-01,Digital,11312
+Mumbai,B003,2025-03-01,Field Sales,8687
+Mumbai,B003,2025-03-01,Email,7265
+Mumbai,B003,2025-03-01,Conferences,19984
+Mumbai,B003,2025-04-01,Digital,13985
+Mumbai,B003,2025-04-01,Field Sales,8445
+Mumbai,B003,2025-04-01,Email,17150
+Mumbai,B003,2025-04-01,Conferences,17460
+Mumbai,B003,2025-05-01,Digital,19502
+Mumbai,B003,2025-05-01,Field Sales,7386
+Mumbai,B003,2025-05-01,Email,14600
+Mumbai,B003,2025-05-01,Conferences,19704
+Mumbai,B003,2025-06-01,Digital,17100
+Mumbai,B003,2025-06-01,Field Sales,8383
+Mumbai,B003,2025-06-01,Email,18396
+Mumbai,B003,2025-06-01,Conferences,11325
+Mumbai,B003,2025-07-01,Digital,12334
+Mumbai,B003,2025-07-01,Field Sales,13379
+Mumbai,B003,2025-07-01,Email,16571
+Mumbai,B003,2025-07-01,Conferences,6804
+Mumbai,B003,2025-08-01,Digital,13089
+Mumbai,B003,2025-08-01,Field Sales,17253
+Mumbai,B003,2025-08-01,Email,13228
+Mumbai,B003,2025-08-01,Conferences,9120
+Mumbai,B003,2025-09-01,Digital,5844
+Mumbai,B003,2025-09-01,Field Sales,13239
+Mumbai,B003,2025-09-01,Email,15550
+Mumbai,B003,2025-09-01,Conferences,13245
+Mumbai,B003,2025-10-01,Digital,19691
+Mumbai,B003,2025-10-01,Field Sales,14040
+Mumbai,B003,2025-10-01,Email,12623
+Mumbai,B003,2025-10-01,Conferences,5832
+Mumbai,B003,2025-11-01,Digital,13379
+Mumbai,B003,2025-11-01,Field Sales,7529
+Mumbai,B003,2025-11-01,Email,15871
+Mumbai,B003,2025-11-01,Conferences,7418
+Mumbai,B003,2025-12-01,Digital,18601
+Mumbai,B003,2025-12-01,Field Sales,9531
+Mumbai,B003,2025-12-01,Email,11510
+Mumbai,B003,2025-12-01,Conferences,7173
+Mumbai,B004,2024-01-01,Digital,8160
+Mumbai,B004,2024-01-01,Field Sales,18829
+Mumbai,B004,2024-01-01,Email,9255
+Mumbai,B004,2024-01-01,Conferences,12694
+Mumbai,B004,2024-02-01,Digital,19721
+Mumbai,B004,2024-02-01,Field Sales,14354
+Mumbai,B004,2024-02-01,Email,5624
+Mumbai,B004,2024-02-01,Conferences,10362
+Mumbai,B004,2024-03-01,Digital,10803
+Mumbai,B004,2024-03-01,Field Sales,9143
+Mumbai,B004,2024-03-01,Email,8617
+Mumbai,B004,2024-03-01,Conferences,12548
+Mumbai,B004,2024-04-01,Digital,10655
+Mumbai,B004,2024-04-01,Field Sales,9415
+Mumbai,B004,2024-04-01,Email,11195
+Mumbai,B004,2024-04-01,Conferences,10155
+Mumbai,B004,2024-05-01,Digital,8431
+Mumbai,B004,2024-05-01,Field Sales,11791
+Mumbai,B004,2024-05-01,Email,19135
+Mumbai,B004,2024-05-01,Conferences,12586
+Mumbai,B004,2024-06-01,Digital,13963
+Mumbai,B004,2024-06-01,Field Sales,19765
+Mumbai,B004,2024-06-01,Email,14204
+Mumbai,B004,2024-06-01,Conferences,8350
+Mumbai,B004,2024-07-01,Digital,10977
+Mumbai,B004,2024-07-01,Field Sales,12320
+Mumbai,B004,2024-07-01,Email,12122
+Mumbai,B004,2024-07-01,Conferences,7242
+Mumbai,B004,2024-08-01,Digital,6587
+Mumbai,B004,2024-08-01,Field Sales,10250
+Mumbai,B004,2024-08-01,Email,18714
+Mumbai,B004,2024-08-01,Conferences,15760
+Mumbai,B004,2024-09-01,Digital,17626
+Mumbai,B004,2024-09-01,Field Sales,7617
+Mumbai,B004,2024-09-01,Email,11214
+Mumbai,B004,2024-09-01,Conferences,13720
+Mumbai,B004,2024-10-01,Digital,11515
+Mumbai,B004,2024-10-01,Field Sales,11250
+Mumbai,B004,2024-10-01,Email,10397
+Mumbai,B004,2024-10-01,Conferences,5773
+Mumbai,B004,2024-11-01,Digital,17859
+Mumbai,B004,2024-11-01,Field Sales,18997
+Mumbai,B004,2024-11-01,Email,6212
+Mumbai,B004,2024-11-01,Conferences,11204
+Mumbai,B004,2024-12-01,Digital,12768
+Mumbai,B004,2024-12-01,Field Sales,16759
+Mumbai,B004,2024-12-01,Email,19802
+Mumbai,B004,2024-12-01,Conferences,11245
+Mumbai,B004,2025-01-01,Digital,16234
+Mumbai,B004,2025-01-01,Field Sales,19061
+Mumbai,B004,2025-01-01,Email,17455
+Mumbai,B004,2025-01-01,Conferences,9357
+Mumbai,B004,2025-02-01,Digital,17263
+Mumbai,B004,2025-02-01,Field Sales,11183
+Mumbai,B004,2025-02-01,Email,5262
+Mumbai,B004,2025-02-01,Conferences,16383
+Mumbai,B004,2025-03-01,Digital,17531
+Mumbai,B004,2025-03-01,Field Sales,10155
+Mumbai,B004,2025-03-01,Email,11764
+Mumbai,B004,2025-03-01,Conferences,10465
+Mumbai,B004,2025-04-01,Digital,6755
+Mumbai,B004,2025-04-01,Field Sales,19923
+Mumbai,B004,2025-04-01,Email,5339
+Mumbai,B004,2025-04-01,Conferences,13334
+Mumbai,B004,2025-05-01,Digital,5223
+Mumbai,B004,2025-05-01,Field Sales,15341
+Mumbai,B004,2025-05-01,Email,18513
+Mumbai,B004,2025-05-01,Conferences,14652
+Mumbai,B004,2025-06-01,Digital,14093
+Mumbai,B004,2025-06-01,Field Sales,17419
+Mumbai,B004,2025-06-01,Email,19614
+Mumbai,B004,2025-06-01,Conferences,17928
+Mumbai,B004,2025-07-01,Digital,8471
+Mumbai,B004,2025-07-01,Field Sales,13449
+Mumbai,B004,2025-07-01,Email,17282
+Mumbai,B004,2025-07-01,Conferences,9418
+Mumbai,B004,2025-08-01,Digital,15128
+Mumbai,B004,2025-08-01,Field Sales,5342
+Mumbai,B004,2025-08-01,Email,18160
+Mumbai,B004,2025-08-01,Conferences,14216
+Mumbai,B004,2025-09-01,Digital,16147
+Mumbai,B004,2025-09-01,Field Sales,17382
+Mumbai,B004,2025-09-01,Email,8281
+Mumbai,B004,2025-09-01,Conferences,11758
+Mumbai,B004,2025-10-01,Digital,17880
+Mumbai,B004,2025-10-01,Field Sales,7470
+Mumbai,B004,2025-10-01,Email,17337
+Mumbai,B004,2025-10-01,Conferences,9321
+Mumbai,B004,2025-11-01,Digital,13633
+Mumbai,B004,2025-11-01,Field Sales,12650
+Mumbai,B004,2025-11-01,Email,15298
+Mumbai,B004,2025-11-01,Conferences,17551
+Mumbai,B004,2025-12-01,Digital,10235
+Mumbai,B004,2025-12-01,Field Sales,7576
+Mumbai,B004,2025-12-01,Email,11342
+Mumbai,B004,2025-12-01,Conferences,14182
+Mumbai,B005,2024-01-01,Digital,16257
+Mumbai,B005,2024-01-01,Field Sales,16301
+Mumbai,B005,2024-01-01,Email,10099
+Mumbai,B005,2024-01-01,Conferences,19041
+Mumbai,B005,2024-02-01,Digital,6247
+Mumbai,B005,2024-02-01,Field Sales,6750
+Mumbai,B005,2024-02-01,Email,5371
+Mumbai,B005,2024-02-01,Conferences,18896
+Mumbai,B005,2024-03-01,Digital,7701
+Mumbai,B005,2024-03-01,Field Sales,14022
+Mumbai,B005,2024-03-01,Email,17195
+Mumbai,B005,2024-03-01,Conferences,16501
+Mumbai,B005,2024-04-01,Digital,19233
+Mumbai,B005,2024-04-01,Field Sales,5806
+Mumbai,B005,2024-04-01,Email,11106
+Mumbai,B005,2024-04-01,Conferences,12592
+Mumbai,B005,2024-05-01,Digital,15442
+Mumbai,B005,2024-05-01,Field Sales,14340
+Mumbai,B005,2024-05-01,Email,13399
+Mumbai,B005,2024-05-01,Conferences,9602
+Mumbai,B005,2024-06-01,Digital,6597
+Mumbai,B005,2024-06-01,Field Sales,11475
+Mumbai,B005,2024-06-01,Email,8895
+Mumbai,B005,2024-06-01,Conferences,13315
+Mumbai,B005,2024-07-01,Digital,16957
+Mumbai,B005,2024-07-01,Field Sales,13288
+Mumbai,B005,2024-07-01,Email,13746
+Mumbai,B005,2024-07-01,Conferences,5627
+Mumbai,B005,2024-08-01,Digital,14670
+Mumbai,B005,2024-08-01,Field Sales,11592
+Mumbai,B005,2024-08-01,Email,6855
+Mumbai,B005,2024-08-01,Conferences,8207
+Mumbai,B005,2024-09-01,Digital,16711
+Mumbai,B005,2024-09-01,Field Sales,18751
+Mumbai,B005,2024-09-01,Email,12616
+Mumbai,B005,2024-09-01,Conferences,19649
+Mumbai,B005,2024-10-01,Digital,7700
+Mumbai,B005,2024-10-01,Field Sales,9495
+Mumbai,B005,2024-10-01,Email,18951
+Mumbai,B005,2024-10-01,Conferences,7627
+Mumbai,B005,2024-11-01,Digital,14891
+Mumbai,B005,2024-11-01,Field Sales,8292
+Mumbai,B005,2024-11-01,Email,9967
+Mumbai,B005,2024-11-01,Conferences,12166
+Mumbai,B005,2024-12-01,Digital,10400
+Mumbai,B005,2024-12-01,Field Sales,18118
+Mumbai,B005,2024-12-01,Email,19592
+Mumbai,B005,2024-12-01,Conferences,12501
+Mumbai,B005,2025-01-01,Digital,12878
+Mumbai,B005,2025-01-01,Field Sales,5830
+Mumbai,B005,2025-01-01,Email,8513
+Mumbai,B005,2025-01-01,Conferences,5598
+Mumbai,B005,2025-02-01,Digital,17850
+Mumbai,B005,2025-02-01,Field Sales,8411
+Mumbai,B005,2025-02-01,Email,10109
+Mumbai,B005,2025-02-01,Conferences,17642
+Mumbai,B005,2025-03-01,Digital,15700
+Mumbai,B005,2025-03-01,Field Sales,14322
+Mumbai,B005,2025-03-01,Email,5577
+Mumbai,B005,2025-03-01,Conferences,13444
+Mumbai,B005,2025-04-01,Digital,13413
+Mumbai,B005,2025-04-01,Field Sales,9784
+Mumbai,B005,2025-04-01,Email,16174
+Mumbai,B005,2025-04-01,Conferences,18942
+Mumbai,B005,2025-05-01,Digital,8885
+Mumbai,B005,2025-05-01,Field Sales,9968
+Mumbai,B005,2025-05-01,Email,9835
+Mumbai,B005,2025-05-01,Conferences,17525
+Mumbai,B005,2025-06-01,Digital,6166
+Mumbai,B005,2025-06-01,Field Sales,18439
+Mumbai,B005,2025-06-01,Email,16626
+Mumbai,B005,2025-06-01,Conferences,12250
+Mumbai,B005,2025-07-01,Digital,13753
+Mumbai,B005,2025-07-01,Field Sales,18415
+Mumbai,B005,2025-07-01,Email,16548
+Mumbai,B005,2025-07-01,Conferences,9152
+Mumbai,B005,2025-08-01,Digital,5756
+Mumbai,B005,2025-08-01,Field Sales,14877
+Mumbai,B005,2025-08-01,Email,7187
+Mumbai,B005,2025-08-01,Conferences,6319
+Mumbai,B005,2025-09-01,Digital,19735
+Mumbai,B005,2025-09-01,Field Sales,12109
+Mumbai,B005,2025-09-01,Email,14763
+Mumbai,B005,2025-09-01,Conferences,8260
+Mumbai,B005,2025-10-01,Digital,6525
+Mumbai,B005,2025-10-01,Field Sales,5941
+Mumbai,B005,2025-10-01,Email,10315
+Mumbai,B005,2025-10-01,Conferences,5055
+Mumbai,B005,2025-11-01,Digital,11301
+Mumbai,B005,2025-11-01,Field Sales,9871
+Mumbai,B005,2025-11-01,Email,12903
+Mumbai,B005,2025-11-01,Conferences,13843
+Mumbai,B005,2025-12-01,Digital,9626
+Mumbai,B005,2025-12-01,Field Sales,11828
+Mumbai,B005,2025-12-01,Email,6171
+Mumbai,B005,2025-12-01,Conferences,9526
+Pune,B001,2024-01-01,Digital,19673
+Pune,B001,2024-01-01,Field Sales,19868
+Pune,B001,2024-01-01,Email,12287
+Pune,B001,2024-01-01,Conferences,19093
+Pune,B001,2024-02-01,Digital,12520
+Pune,B001,2024-02-01,Field Sales,6884
+Pune,B001,2024-02-01,Email,18019
+Pune,B001,2024-02-01,Conferences,11227
+Pune,B001,2024-03-01,Digital,14187
+Pune,B001,2024-03-01,Field Sales,14733
+Pune,B001,2024-03-01,Email,9620
+Pune,B001,2024-03-01,Conferences,16003
+Pune,B001,2024-04-01,Digital,12520
+Pune,B001,2024-04-01,Field Sales,10495
+Pune,B001,2024-04-01,Email,9469
+Pune,B001,2024-04-01,Conferences,16194
+Pune,B001,2024-05-01,Digital,8740
+Pune,B001,2024-05-01,Field Sales,6862
+Pune,B001,2024-05-01,Email,18227
+Pune,B001,2024-05-01,Conferences,9977
+Pune,B001,2024-06-01,Digital,14616
+Pune,B001,2024-06-01,Field Sales,15747
+Pune,B001,2024-06-01,Email,17575
+Pune,B001,2024-06-01,Conferences,14385
+Pune,B001,2024-07-01,Digital,15619
+Pune,B001,2024-07-01,Field Sales,17558
+Pune,B001,2024-07-01,Email,19151
+Pune,B001,2024-07-01,Conferences,5702
+Pune,B001,2024-08-01,Digital,16149
+Pune,B001,2024-08-01,Field Sales,7616
+Pune,B001,2024-08-01,Email,18370
+Pune,B001,2024-08-01,Conferences,5727
+Pune,B001,2024-09-01,Digital,8701
+Pune,B001,2024-09-01,Field Sales,7881
+Pune,B001,2024-09-01,Email,14051
+Pune,B001,2024-09-01,Conferences,5064
+Pune,B001,2024-10-01,Digital,5255
+Pune,B001,2024-10-01,Field Sales,12563
+Pune,B001,2024-10-01,Email,19575
+Pune,B001,2024-10-01,Conferences,12925
+Pune,B001,2024-11-01,Digital,11689
+Pune,B001,2024-11-01,Field Sales,14869
+Pune,B001,2024-11-01,Email,13277
+Pune,B001,2024-11-01,Conferences,10774
+Pune,B001,2024-12-01,Digital,13828
+Pune,B001,2024-12-01,Field Sales,5048
+Pune,B001,2024-12-01,Email,8667
+Pune,B001,2024-12-01,Conferences,15109
+Pune,B001,2025-01-01,Digital,10123
+Pune,B001,2025-01-01,Field Sales,5814
+Pune,B001,2025-01-01,Email,6866
+Pune,B001,2025-01-01,Conferences,17993
+Pune,B001,2025-02-01,Digital,9943
+Pune,B001,2025-02-01,Field Sales,5339
+Pune,B001,2025-02-01,Email,15932
+Pune,B001,2025-02-01,Conferences,12957
+Pune,B001,2025-03-01,Digital,11771
+Pune,B001,2025-03-01,Field Sales,18424
+Pune,B001,2025-03-01,Email,9706
+Pune,B001,2025-03-01,Conferences,13587
+Pune,B001,2025-04-01,Digital,16174
+Pune,B001,2025-04-01,Field Sales,14126
+Pune,B001,2025-04-01,Email,8119
+Pune,B001,2025-04-01,Conferences,15224
+Pune,B001,2025-05-01,Digital,16151
+Pune,B001,2025-05-01,Field Sales,6836
+Pune,B001,2025-05-01,Email,7481
+Pune,B001,2025-05-01,Conferences,15124
+Pune,B001,2025-06-01,Digital,6784
+Pune,B001,2025-06-01,Field Sales,18206
+Pune,B001,2025-06-01,Email,6643
+Pune,B001,2025-06-01,Conferences,19614
+Pune,B001,2025-07-01,Digital,15073
+Pune,B001,2025-07-01,Field Sales,11646
+Pune,B001,2025-07-01,Email,9026
+Pune,B001,2025-07-01,Conferences,10167
+Pune,B001,2025-08-01,Digital,16228
+Pune,B001,2025-08-01,Field Sales,16300
+Pune,B001,2025-08-01,Email,8130
+Pune,B001,2025-08-01,Conferences,13143
+Pune,B001,2025-09-01,Digital,19895
+Pune,B001,2025-09-01,Field Sales,8859
+Pune,B001,2025-09-01,Email,15401
+Pune,B001,2025-09-01,Conferences,7582
+Pune,B001,2025-10-01,Digital,17512
+Pune,B001,2025-10-01,Field Sales,7553
+Pune,B001,2025-10-01,Email,9464
+Pune,B001,2025-10-01,Conferences,11888
+Pune,B001,2025-11-01,Digital,10560
+Pune,B001,2025-11-01,Field Sales,7552
+Pune,B001,2025-11-01,Email,14615
+Pune,B001,2025-11-01,Conferences,5295
+Pune,B001,2025-12-01,Digital,19753
+Pune,B001,2025-12-01,Field Sales,5781
+Pune,B001,2025-12-01,Email,10008
+Pune,B001,2025-12-01,Conferences,18949
+Pune,B002,2024-01-01,Digital,7326
+Pune,B002,2024-01-01,Field Sales,6094
+Pune,B002,2024-01-01,Email,16159
+Pune,B002,2024-01-01,Conferences,6097
+Pune,B002,2024-02-01,Digital,18494
+Pune,B002,2024-02-01,Field Sales,11768
+Pune,B002,2024-02-01,Email,18040
+Pune,B002,2024-02-01,Conferences,8676
+Pune,B002,2024-03-01,Digital,7117
+Pune,B002,2024-03-01,Field Sales,19441
+Pune,B002,2024-03-01,Email,16433
+Pune,B002,2024-03-01,Conferences,18665
+Pune,B002,2024-04-01,Digital,9798
+Pune,B002,2024-04-01,Field Sales,11071
+Pune,B002,2024-04-01,Email,13658
+Pune,B002,2024-04-01,Conferences,11731
+Pune,B002,2024-05-01,Digital,8640
+Pune,B002,2024-05-01,Field Sales,10627
+Pune,B002,2024-05-01,Email,14131
+Pune,B002,2024-05-01,Conferences,5568
+Pune,B002,2024-06-01,Digital,10039
+Pune,B002,2024-06-01,Field Sales,9392
+Pune,B002,2024-06-01,Email,6054
+Pune,B002,2024-06-01,Conferences,6840
+Pune,B002,2024-07-01,Digital,12435
+Pune,B002,2024-07-01,Field Sales,6535
+Pune,B002,2024-07-01,Email,10173
+Pune,B002,2024-07-01,Conferences,13413
+Pune,B002,2024-08-01,Digital,18108
+Pune,B002,2024-08-01,Field Sales,6481
+Pune,B002,2024-08-01,Email,11520
+Pune,B002,2024-08-01,Conferences,6544
+Pune,B002,2024-09-01,Digital,11429
+Pune,B002,2024-09-01,Field Sales,12208
+Pune,B002,2024-09-01,Email,16989
+Pune,B002,2024-09-01,Conferences,11634
+Pune,B002,2024-10-01,Digital,19033
+Pune,B002,2024-10-01,Field Sales,7064
+Pune,B002,2024-10-01,Email,5797
+Pune,B002,2024-10-01,Conferences,5066
+Pune,B002,2024-11-01,Digital,10351
+Pune,B002,2024-11-01,Field Sales,7894
+Pune,B002,2024-11-01,Email,6373
+Pune,B002,2024-11-01,Conferences,8538
+Pune,B002,2024-12-01,Digital,19625
+Pune,B002,2024-12-01,Field Sales,17004
+Pune,B002,2024-12-01,Email,5278
+Pune,B002,2024-12-01,Conferences,18732
+Pune,B002,2025-01-01,Digital,8079
+Pune,B002,2025-01-01,Field Sales,11089
+Pune,B002,2025-01-01,Email,9914
+Pune,B002,2025-01-01,Conferences,11075
+Pune,B002,2025-02-01,Digital,16411
+Pune,B002,2025-02-01,Field Sales,15687
+Pune,B002,2025-02-01,Email,13911
+Pune,B002,2025-02-01,Conferences,14404
+Pune,B002,2025-03-01,Digital,15913
+Pune,B002,2025-03-01,Field Sales,7762
+Pune,B002,2025-03-01,Email,10935
+Pune,B002,2025-03-01,Conferences,6615
+Pune,B002,2025-04-01,Digital,15563
+Pune,B002,2025-04-01,Field Sales,11564
+Pune,B002,2025-04-01,Email,14559
+Pune,B002,2025-04-01,Conferences,13472
+Pune,B002,2025-05-01,Digital,9104
+Pune,B002,2025-05-01,Field Sales,7080
+Pune,B002,2025-05-01,Email,19595
+Pune,B002,2025-05-01,Conferences,9399
+Pune,B002,2025-06-01,Digital,6643
+Pune,B002,2025-06-01,Field Sales,9589
+Pune,B002,2025-06-01,Email,18537
+Pune,B002,2025-06-01,Conferences,8919
+Pune,B002,2025-07-01,Digital,19802
+Pune,B002,2025-07-01,Field Sales,11911
+Pune,B002,2025-07-01,Email,17928
+Pune,B002,2025-07-01,Conferences,14796
+Pune,B002,2025-08-01,Digital,5659
+Pune,B002,2025-08-01,Field Sales,12641
+Pune,B002,2025-08-01,Email,11254
+Pune,B002,2025-08-01,Conferences,8022
+Pune,B002,2025-09-01,Digital,13250
+Pune,B002,2025-09-01,Field Sales,6544
+Pune,B002,2025-09-01,Email,15475
+Pune,B002,2025-09-01,Conferences,17328
+Pune,B002,2025-10-01,Digital,6388
+Pune,B002,2025-10-01,Field Sales,12190
+Pune,B002,2025-10-01,Email,14827
+Pune,B002,2025-10-01,Conferences,5932
+Pune,B002,2025-11-01,Digital,10840
+Pune,B002,2025-11-01,Field Sales,8872
+Pune,B002,2025-11-01,Email,5588
+Pune,B002,2025-11-01,Conferences,17061
+Pune,B002,2025-12-01,Digital,11670
+Pune,B002,2025-12-01,Field Sales,16276
+Pune,B002,2025-12-01,Email,13806
+Pune,B002,2025-12-01,Conferences,18138
+Pune,B003,2024-01-01,Digital,19956
+Pune,B003,2024-01-01,Field Sales,14031
+Pune,B003,2024-01-01,Email,10282
+Pune,B003,2024-01-01,Conferences,11344
+Pune,B003,2024-02-01,Digital,17381
+Pune,B003,2024-02-01,Field Sales,11399
+Pune,B003,2024-02-01,Email,12796
+Pune,B003,2024-02-01,Conferences,7910
+Pune,B003,2024-03-01,Digital,19851
+Pune,B003,2024-03-01,Field Sales,14762
+Pune,B003,2024-03-01,Email,9953
+Pune,B003,2024-03-01,Conferences,13776
+Pune,B003,2024-04-01,Digital,11017
+Pune,B003,2024-04-01,Field Sales,7323
+Pune,B003,2024-04-01,Email,18122
+Pune,B003,2024-04-01,Conferences,18285
+Pune,B003,2024-05-01,Digital,17524
+Pune,B003,2024-05-01,Field Sales,10527
+Pune,B003,2024-05-01,Email,8846
+Pune,B003,2024-05-01,Conferences,5746
+Pune,B003,2024-06-01,Digital,15973
+Pune,B003,2024-06-01,Field Sales,9918
+Pune,B003,2024-06-01,Email,18384
+Pune,B003,2024-06-01,Conferences,18048
+Pune,B003,2024-07-01,Digital,6922
+Pune,B003,2024-07-01,Field Sales,18755
+Pune,B003,2024-07-01,Email,7104
+Pune,B003,2024-07-01,Conferences,12356
+Pune,B003,2024-08-01,Digital,12109
+Pune,B003,2024-08-01,Field Sales,19346
+Pune,B003,2024-08-01,Email,14860
+Pune,B003,2024-08-01,Conferences,18129
+Pune,B003,2024-09-01,Digital,13937
+Pune,B003,2024-09-01,Field Sales,17379
+Pune,B003,2024-09-01,Email,17782
+Pune,B003,2024-09-01,Conferences,17896
+Pune,B003,2024-10-01,Digital,11174
+Pune,B003,2024-10-01,Field Sales,10728
+Pune,B003,2024-10-01,Email,19773
+Pune,B003,2024-10-01,Conferences,16347
+Pune,B003,2024-11-01,Digital,18760
+Pune,B003,2024-11-01,Field Sales,13660
+Pune,B003,2024-11-01,Email,18936
+Pune,B003,2024-11-01,Conferences,15795
+Pune,B003,2024-12-01,Digital,16139
+Pune,B003,2024-12-01,Field Sales,7666
+Pune,B003,2024-12-01,Email,13503
+Pune,B003,2024-12-01,Conferences,15971
+Pune,B003,2025-01-01,Digital,16415
+Pune,B003,2025-01-01,Field Sales,19364
+Pune,B003,2025-01-01,Email,9904
+Pune,B003,2025-01-01,Conferences,9540
+Pune,B003,2025-02-01,Digital,19543
+Pune,B003,2025-02-01,Field Sales,19793
+Pune,B003,2025-02-01,Email,7698
+Pune,B003,2025-02-01,Conferences,10676
+Pune,B003,2025-03-01,Digital,19222
+Pune,B003,2025-03-01,Field Sales,7996
+Pune,B003,2025-03-01,Email,16748
+Pune,B003,2025-03-01,Conferences,6684
+Pune,B003,2025-04-01,Digital,7674
+Pune,B003,2025-04-01,Field Sales,16775
+Pune,B003,2025-04-01,Email,14112
+Pune,B003,2025-04-01,Conferences,13322
+Pune,B003,2025-05-01,Digital,17849
+Pune,B003,2025-05-01,Field Sales,9607
+Pune,B003,2025-05-01,Email,12549
+Pune,B003,2025-05-01,Conferences,14127
+Pune,B003,2025-06-01,Digital,16098
+Pune,B003,2025-06-01,Field Sales,9981
+Pune,B003,2025-06-01,Email,14505
+Pune,B003,2025-06-01,Conferences,11725
+Pune,B003,2025-07-01,Digital,13129
+Pune,B003,2025-07-01,Field Sales,17940
+Pune,B003,2025-07-01,Email,10905
+Pune,B003,2025-07-01,Conferences,15023
+Pune,B003,2025-08-01,Digital,19130
+Pune,B003,2025-08-01,Field Sales,16436
+Pune,B003,2025-08-01,Email,19831
+Pune,B003,2025-08-01,Conferences,13752
+Pune,B003,2025-09-01,Digital,9229
+Pune,B003,2025-09-01,Field Sales,19871
+Pune,B003,2025-09-01,Email,14669
+Pune,B003,2025-09-01,Conferences,8621
+Pune,B003,2025-10-01,Digital,9758
+Pune,B003,2025-10-01,Field Sales,8934
+Pune,B003,2025-10-01,Email,17504
+Pune,B003,2025-10-01,Conferences,6388
+Pune,B003,2025-11-01,Digital,16099
+Pune,B003,2025-11-01,Field Sales,13310
+Pune,B003,2025-11-01,Email,6102
+Pune,B003,2025-11-01,Conferences,14201
+Pune,B003,2025-12-01,Digital,16298
+Pune,B003,2025-12-01,Field Sales,15890
+Pune,B003,2025-12-01,Email,12928
+Pune,B003,2025-12-01,Conferences,10032
+Pune,B004,2024-01-01,Digital,7457
+Pune,B004,2024-01-01,Field Sales,5183
+Pune,B004,2024-01-01,Email,10393
+Pune,B004,2024-01-01,Conferences,14484
+Pune,B004,2024-02-01,Digital,5564
+Pune,B004,2024-02-01,Field Sales,19981
+Pune,B004,2024-02-01,Email,13789
+Pune,B004,2024-02-01,Conferences,9418
+Pune,B004,2024-03-01,Digital,19432
+Pune,B004,2024-03-01,Field Sales,7759
+Pune,B004,2024-03-01,Email,19364
+Pune,B004,2024-03-01,Conferences,9226
+Pune,B004,2024-04-01,Digital,10696
+Pune,B004,2024-04-01,Field Sales,11381
+Pune,B004,2024-04-01,Email,19923
+Pune,B004,2024-04-01,Conferences,8763
+Pune,B004,2024-05-01,Digital,19594
+Pune,B004,2024-05-01,Field Sales,10204
+Pune,B004,2024-05-01,Email,9278
+Pune,B004,2024-05-01,Conferences,14573
+Pune,B004,2024-06-01,Digital,15406
+Pune,B004,2024-06-01,Field Sales,10175
+Pune,B004,2024-06-01,Email,7011
+Pune,B004,2024-06-01,Conferences,10941
+Pune,B004,2024-07-01,Digital,13106
+Pune,B004,2024-07-01,Field Sales,5600
+Pune,B004,2024-07-01,Email,6179
+Pune,B004,2024-07-01,Conferences,18770
+Pune,B004,2024-08-01,Digital,5537
+Pune,B004,2024-08-01,Field Sales,11103
+Pune,B004,2024-08-01,Email,16459
+Pune,B004,2024-08-01,Conferences,9922
+Pune,B004,2024-09-01,Digital,12422
+Pune,B004,2024-09-01,Field Sales,6297
+Pune,B004,2024-09-01,Email,16917
+Pune,B004,2024-09-01,Conferences,14513
+Pune,B004,2024-10-01,Digital,17775
+Pune,B004,2024-10-01,Field Sales,17958
+Pune,B004,2024-10-01,Email,10262
+Pune,B004,2024-10-01,Conferences,5617
+Pune,B004,2024-11-01,Digital,10195
+Pune,B004,2024-11-01,Field Sales,7179
+Pune,B004,2024-11-01,Email,12999
+Pune,B004,2024-11-01,Conferences,7195
+Pune,B004,2024-12-01,Digital,18829
+Pune,B004,2024-12-01,Field Sales,14034
+Pune,B004,2024-12-01,Email,8795
+Pune,B004,2024-12-01,Conferences,18819
+Pune,B004,2025-01-01,Digital,16546
+Pune,B004,2025-01-01,Field Sales,11566
+Pune,B004,2025-01-01,Email,7197
+Pune,B004,2025-01-01,Conferences,10157
+Pune,B004,2025-02-01,Digital,13760
+Pune,B004,2025-02-01,Field Sales,16488
+Pune,B004,2025-02-01,Email,8929
+Pune,B004,2025-02-01,Conferences,16139
+Pune,B004,2025-03-01,Digital,9242
+Pune,B004,2025-03-01,Field Sales,8701
+Pune,B004,2025-03-01,Email,11705
+Pune,B004,2025-03-01,Conferences,7412
+Pune,B004,2025-04-01,Digital,11070
+Pune,B004,2025-04-01,Field Sales,10367
+Pune,B004,2025-04-01,Email,9200
+Pune,B004,2025-04-01,Conferences,16634
+Pune,B004,2025-05-01,Digital,9976
+Pune,B004,2025-05-01,Field Sales,15426
+Pune,B004,2025-05-01,Email,15805
+Pune,B004,2025-05-01,Conferences,14988
+Pune,B004,2025-06-01,Digital,9040
+Pune,B004,2025-06-01,Field Sales,17442
+Pune,B004,2025-06-01,Email,8548
+Pune,B004,2025-06-01,Conferences,9157
+Pune,B004,2025-07-01,Digital,18125
+Pune,B004,2025-07-01,Field Sales,10095
+Pune,B004,2025-07-01,Email,15455
+Pune,B004,2025-07-01,Conferences,5635
+Pune,B004,2025-08-01,Digital,14215
+Pune,B004,2025-08-01,Field Sales,18032
+Pune,B004,2025-08-01,Email,15631
+Pune,B004,2025-08-01,Conferences,13737
+Pune,B004,2025-09-01,Digital,17736
+Pune,B004,2025-09-01,Field Sales,9472
+Pune,B004,2025-09-01,Email,10652
+Pune,B004,2025-09-01,Conferences,6041
+Pune,B004,2025-10-01,Digital,15476
+Pune,B004,2025-10-01,Field Sales,15851
+Pune,B004,2025-10-01,Email,16271
+Pune,B004,2025-10-01,Conferences,16231
+Pune,B004,2025-11-01,Digital,6910
+Pune,B004,2025-11-01,Field Sales,14993
+Pune,B004,2025-11-01,Email,16450
+Pune,B004,2025-11-01,Conferences,8056
+Pune,B004,2025-12-01,Digital,12147
+Pune,B004,2025-12-01,Field Sales,18699
+Pune,B004,2025-12-01,Email,11222
+Pune,B004,2025-12-01,Conferences,16298
+Pune,B005,2024-01-01,Digital,12955
+Pune,B005,2024-01-01,Field Sales,14867
+Pune,B005,2024-01-01,Email,14398
+Pune,B005,2024-01-01,Conferences,14764
+Pune,B005,2024-02-01,Digital,16691
+Pune,B005,2024-02-01,Field Sales,18566
+Pune,B005,2024-02-01,Email,9435
+Pune,B005,2024-02-01,Conferences,18925
+Pune,B005,2024-03-01,Digital,14418
+Pune,B005,2024-03-01,Field Sales,13935
+Pune,B005,2024-03-01,Email,9916
+Pune,B005,2024-03-01,Conferences,11250
+Pune,B005,2024-04-01,Digital,14775
+Pune,B005,2024-04-01,Field Sales,10456
+Pune,B005,2024-04-01,Email,9309
+Pune,B005,2024-04-01,Conferences,17287
+Pune,B005,2024-05-01,Digital,11231
+Pune,B005,2024-05-01,Field Sales,14669
+Pune,B005,2024-05-01,Email,5467
+Pune,B005,2024-05-01,Conferences,6159
+Pune,B005,2024-06-01,Digital,17723
+Pune,B005,2024-06-01,Field Sales,7132
+Pune,B005,2024-06-01,Email,16937
+Pune,B005,2024-06-01,Conferences,18503
+Pune,B005,2024-07-01,Digital,12221
+Pune,B005,2024-07-01,Field Sales,18268
+Pune,B005,2024-07-01,Email,11408
+Pune,B005,2024-07-01,Conferences,19278
+Pune,B005,2024-08-01,Digital,8556
+Pune,B005,2024-08-01,Field Sales,11418
+Pune,B005,2024-08-01,Email,10834
+Pune,B005,2024-08-01,Conferences,16761
+Pune,B005,2024-09-01,Digital,5655
+Pune,B005,2024-09-01,Field Sales,17424
+Pune,B005,2024-09-01,Email,5351
+Pune,B005,2024-09-01,Conferences,9735
+Pune,B005,2024-10-01,Digital,13941
+Pune,B005,2024-10-01,Field Sales,7180
+Pune,B005,2024-10-01,Email,12352
+Pune,B005,2024-10-01,Conferences,19956
+Pune,B005,2024-11-01,Digital,17348
+Pune,B005,2024-11-01,Field Sales,5453
+Pune,B005,2024-11-01,Email,13877
+Pune,B005,2024-11-01,Conferences,13960
+Pune,B005,2024-12-01,Digital,6023
+Pune,B005,2024-12-01,Field Sales,14753
+Pune,B005,2024-12-01,Email,12815
+Pune,B005,2024-12-01,Conferences,15227
+Pune,B005,2025-01-01,Digital,9462
+Pune,B005,2025-01-01,Field Sales,8834
+Pune,B005,2025-01-01,Email,16040
+Pune,B005,2025-01-01,Conferences,15824
+Pune,B005,2025-02-01,Digital,7425
+Pune,B005,2025-02-01,Field Sales,8246
+Pune,B005,2025-02-01,Email,13795
+Pune,B005,2025-02-01,Conferences,17436
+Pune,B005,2025-03-01,Digital,8027
+Pune,B005,2025-03-01,Field Sales,8286
+Pune,B005,2025-03-01,Email,17117
+Pune,B005,2025-03-01,Conferences,15451
+Pune,B005,2025-04-01,Digital,18535
+Pune,B005,2025-04-01,Field Sales,16751
+Pune,B005,2025-04-01,Email,19300
+Pune,B005,2025-04-01,Conferences,7834
+Pune,B005,2025-05-01,Digital,9079
+Pune,B005,2025-05-01,Field Sales,8570
+Pune,B005,2025-05-01,Email,5831
+Pune,B005,2025-05-01,Conferences,16687
+Pune,B005,2025-06-01,Digital,14926
+Pune,B005,2025-06-01,Field Sales,6290
+Pune,B005,2025-06-01,Email,7972
+Pune,B005,2025-06-01,Conferences,7861
+Pune,B005,2025-07-01,Digital,11044
+Pune,B005,2025-07-01,Field Sales,11833
+Pune,B005,2025-07-01,Email,9335
+Pune,B005,2025-07-01,Conferences,18953
+Pune,B005,2025-08-01,Digital,8191
+Pune,B005,2025-08-01,Field Sales,13428
+Pune,B005,2025-08-01,Email,11570
+Pune,B005,2025-08-01,Conferences,10815
+Pune,B005,2025-09-01,Digital,17387
+Pune,B005,2025-09-01,Field Sales,19676
+Pune,B005,2025-09-01,Email,5088
+Pune,B005,2025-09-01,Conferences,11956
+Pune,B005,2025-10-01,Digital,6787
+Pune,B005,2025-10-01,Field Sales,11506
+Pune,B005,2025-10-01,Email,14256
+Pune,B005,2025-10-01,Conferences,11175
+Pune,B005,2025-11-01,Digital,9636
+Pune,B005,2025-11-01,Field Sales,9683
+Pune,B005,2025-11-01,Email,9498
+Pune,B005,2025-11-01,Conferences,9885
+Pune,B005,2025-12-01,Digital,10610
+Pune,B005,2025-12-01,Field Sales,15318
+Pune,B005,2025-12-01,Email,6440
+Pune,B005,2025-12-01,Conferences,5612
+Delhi NCR,B001,2024-01-01,Digital,12751
+Delhi NCR,B001,2024-01-01,Field Sales,15227
+Delhi NCR,B001,2024-01-01,Email,8881
+Delhi NCR,B001,2024-01-01,Conferences,8018
+Delhi NCR,B001,2024-02-01,Digital,14372
+Delhi NCR,B001,2024-02-01,Field Sales,10763
+Delhi NCR,B001,2024-02-01,Email,16041
+Delhi NCR,B001,2024-02-01,Conferences,7198
+Delhi NCR,B001,2024-03-01,Digital,6816
+Delhi NCR,B001,2024-03-01,Field Sales,13291
+Delhi NCR,B001,2024-03-01,Email,10887
+Delhi NCR,B001,2024-03-01,Conferences,15940
+Delhi NCR,B001,2024-04-01,Digital,12592
+Delhi NCR,B001,2024-04-01,Field Sales,10320
+Delhi NCR,B001,2024-04-01,Email,7395
+Delhi NCR,B001,2024-04-01,Conferences,7451
+Delhi NCR,B001,2024-05-01,Digital,16338
+Delhi NCR,B001,2024-05-01,Field Sales,8397
+Delhi NCR,B001,2024-05-01,Email,12537
+Delhi NCR,B001,2024-05-01,Conferences,17272
+Delhi NCR,B001,2024-06-01,Digital,18468
+Delhi NCR,B001,2024-06-01,Field Sales,9014
+Delhi NCR,B001,2024-06-01,Email,6644
+Delhi NCR,B001,2024-06-01,Conferences,16621
+Delhi NCR,B001,2024-07-01,Digital,15309
+Delhi NCR,B001,2024-07-01,Field Sales,9968
+Delhi NCR,B001,2024-07-01,Email,13904
+Delhi NCR,B001,2024-07-01,Conferences,7831
+Delhi NCR,B001,2024-08-01,Digital,15510
+Delhi NCR,B001,2024-08-01,Field Sales,15910
+Delhi NCR,B001,2024-08-01,Email,9490
+Delhi NCR,B001,2024-08-01,Conferences,12028
+Delhi NCR,B001,2024-09-01,Digital,10011
+Delhi NCR,B001,2024-09-01,Field Sales,5469
+Delhi NCR,B001,2024-09-01,Email,6909
+Delhi NCR,B001,2024-09-01,Conferences,19400
+Delhi NCR,B001,2024-10-01,Digital,11840
+Delhi NCR,B001,2024-10-01,Field Sales,7216
+Delhi NCR,B001,2024-10-01,Email,5664
+Delhi NCR,B001,2024-10-01,Conferences,10301
+Delhi NCR,B001,2024-11-01,Digital,19743
+Delhi NCR,B001,2024-11-01,Field Sales,10772
+Delhi NCR,B001,2024-11-01,Email,19992
+Delhi NCR,B001,2024-11-01,Conferences,12341
+Delhi NCR,B001,2024-12-01,Digital,16460
+Delhi NCR,B001,2024-12-01,Field Sales,16782
+Delhi NCR,B001,2024-12-01,Email,5422
+Delhi NCR,B001,2024-12-01,Conferences,5091
+Delhi NCR,B001,2025-01-01,Digital,18838
+Delhi NCR,B001,2025-01-01,Field Sales,18988
+Delhi NCR,B001,2025-01-01,Email,6989
+Delhi NCR,B001,2025-01-01,Conferences,14690
+Delhi NCR,B001,2025-02-01,Digital,18856
+Delhi NCR,B001,2025-02-01,Field Sales,19260
+Delhi NCR,B001,2025-02-01,Email,9445
+Delhi NCR,B001,2025-02-01,Conferences,17261
+Delhi NCR,B001,2025-03-01,Digital,14695
+Delhi NCR,B001,2025-03-01,Field Sales,18918
+Delhi NCR,B001,2025-03-01,Email,7200
+Delhi NCR,B001,2025-03-01,Conferences,14015
+Delhi NCR,B001,2025-04-01,Digital,5367
+Delhi NCR,B001,2025-04-01,Field Sales,10359
+Delhi NCR,B001,2025-04-01,Email,5171
+Delhi NCR,B001,2025-04-01,Conferences,11644
+Delhi NCR,B001,2025-05-01,Digital,17167
+Delhi NCR,B001,2025-05-01,Field Sales,14871
+Delhi NCR,B001,2025-05-01,Email,9753
+Delhi NCR,B001,2025-05-01,Conferences,11404
+Delhi NCR,B001,2025-06-01,Digital,10512
+Delhi NCR,B001,2025-06-01,Field Sales,15975
+Delhi NCR,B001,2025-06-01,Email,8993
+Delhi NCR,B001,2025-06-01,Conferences,6377
+Delhi NCR,B001,2025-07-01,Digital,12601
+Delhi NCR,B001,2025-07-01,Field Sales,17450
+Delhi NCR,B001,2025-07-01,Email,12157
+Delhi NCR,B001,2025-07-01,Conferences,8063
+Delhi NCR,B001,2025-08-01,Digital,5690
+Delhi NCR,B001,2025-08-01,Field Sales,19160
+Delhi NCR,B001,2025-08-01,Email,16411
+Delhi NCR,B001,2025-08-01,Conferences,7333
+Delhi NCR,B001,2025-09-01,Digital,6109
+Delhi NCR,B001,2025-09-01,Field Sales,6937
+Delhi NCR,B001,2025-09-01,Email,10648
+Delhi NCR,B001,2025-09-01,Conferences,17178
+Delhi NCR,B001,2025-10-01,Digital,7398
+Delhi NCR,B001,2025-10-01,Field Sales,17281
+Delhi NCR,B001,2025-10-01,Email,5028
+Delhi NCR,B001,2025-10-01,Conferences,16082
+Delhi NCR,B001,2025-11-01,Digital,9236
+Delhi NCR,B001,2025-11-01,Field Sales,19408
+Delhi NCR,B001,2025-11-01,Email,12138
+Delhi NCR,B001,2025-11-01,Conferences,9058
+Delhi NCR,B001,2025-12-01,Digital,8644
+Delhi NCR,B001,2025-12-01,Field Sales,17400
+Delhi NCR,B001,2025-12-01,Email,11045
+Delhi NCR,B001,2025-12-01,Conferences,10280
+Delhi NCR,B002,2024-01-01,Digital,16035
+Delhi NCR,B002,2024-01-01,Field Sales,13061
+Delhi NCR,B002,2024-01-01,Email,14958
+Delhi NCR,B002,2024-01-01,Conferences,11684
+Delhi NCR,B002,2024-02-01,Digital,5960
+Delhi NCR,B002,2024-02-01,Field Sales,5087
+Delhi NCR,B002,2024-02-01,Email,5586
+Delhi NCR,B002,2024-02-01,Conferences,13617
+Delhi NCR,B002,2024-03-01,Digital,12704
+Delhi NCR,B002,2024-03-01,Field Sales,16213
+Delhi NCR,B002,2024-03-01,Email,18420
+Delhi NCR,B002,2024-03-01,Conferences,7618
+Delhi NCR,B002,2024-04-01,Digital,19360
+Delhi NCR,B002,2024-04-01,Field Sales,18975
+Delhi NCR,B002,2024-04-01,Email,14239
+Delhi NCR,B002,2024-04-01,Conferences,12956
+Delhi NCR,B002,2024-05-01,Digital,7650
+Delhi NCR,B002,2024-05-01,Field Sales,7673
+Delhi NCR,B002,2024-05-01,Email,5279
+Delhi NCR,B002,2024-05-01,Conferences,14689
+Delhi NCR,B002,2024-06-01,Digital,11497
+Delhi NCR,B002,2024-06-01,Field Sales,7879
+Delhi NCR,B002,2024-06-01,Email,7007
+Delhi NCR,B002,2024-06-01,Conferences,5953
+Delhi NCR,B002,2024-07-01,Digital,14615
+Delhi NCR,B002,2024-07-01,Field Sales,15280
+Delhi NCR,B002,2024-07-01,Email,14475
+Delhi NCR,B002,2024-07-01,Conferences,6660
+Delhi NCR,B002,2024-08-01,Digital,5620
+Delhi NCR,B002,2024-08-01,Field Sales,6593
+Delhi NCR,B002,2024-08-01,Email,16274
+Delhi NCR,B002,2024-08-01,Conferences,16099
+Delhi NCR,B002,2024-09-01,Digital,9422
+Delhi NCR,B002,2024-09-01,Field Sales,5828
+Delhi NCR,B002,2024-09-01,Email,9796
+Delhi NCR,B002,2024-09-01,Conferences,17147
+Delhi NCR,B002,2024-10-01,Digital,7151
+Delhi NCR,B002,2024-10-01,Field Sales,16943
+Delhi NCR,B002,2024-10-01,Email,11950
+Delhi NCR,B002,2024-10-01,Conferences,7121
+Delhi NCR,B002,2024-11-01,Digital,19009
+Delhi NCR,B002,2024-11-01,Field Sales,12776
+Delhi NCR,B002,2024-11-01,Email,15073
+Delhi NCR,B002,2024-11-01,Conferences,6449
+Delhi NCR,B002,2024-12-01,Digital,10575
+Delhi NCR,B002,2024-12-01,Field Sales,14489
+Delhi NCR,B002,2024-12-01,Email,14680
+Delhi NCR,B002,2024-12-01,Conferences,5944
+Delhi NCR,B002,2025-01-01,Digital,14064
+Delhi NCR,B002,2025-01-01,Field Sales,19168
+Delhi NCR,B002,2025-01-01,Email,16796
+Delhi NCR,B002,2025-01-01,Conferences,8116
+Delhi NCR,B002,2025-02-01,Digital,18689
+Delhi NCR,B002,2025-02-01,Field Sales,15244
+Delhi NCR,B002,2025-02-01,Email,5854
+Delhi NCR,B002,2025-02-01,Conferences,6924
+Delhi NCR,B002,2025-03-01,Digital,18819
+Delhi NCR,B002,2025-03-01,Field Sales,8144
+Delhi NCR,B002,2025-03-01,Email,6451
+Delhi NCR,B002,2025-03-01,Conferences,11764
+Delhi NCR,B002,2025-04-01,Digital,12884
+Delhi NCR,B002,2025-04-01,Field Sales,13597
+Delhi NCR,B002,2025-04-01,Email,14883
+Delhi NCR,B002,2025-04-01,Conferences,19983
+Delhi NCR,B002,2025-05-01,Digital,16389
+Delhi NCR,B002,2025-05-01,Field Sales,5388
+Delhi NCR,B002,2025-05-01,Email,6328
+Delhi NCR,B002,2025-05-01,Conferences,5004
+Delhi NCR,B002,2025-06-01,Digital,10928
+Delhi NCR,B002,2025-06-01,Field Sales,10255
+Delhi NCR,B002,2025-06-01,Email,19004
+Delhi NCR,B002,2025-06-01,Conferences,10492
+Delhi NCR,B002,2025-07-01,Digital,5459
+Delhi NCR,B002,2025-07-01,Field Sales,18258
+Delhi NCR,B002,2025-07-01,Email,8904
+Delhi NCR,B002,2025-07-01,Conferences,18689
+Delhi NCR,B002,2025-08-01,Digital,16617
+Delhi NCR,B002,2025-08-01,Field Sales,18208
+Delhi NCR,B002,2025-08-01,Email,17296
+Delhi NCR,B002,2025-08-01,Conferences,7147
+Delhi NCR,B002,2025-09-01,Digital,14393
+Delhi NCR,B002,2025-09-01,Field Sales,11181
+Delhi NCR,B002,2025-09-01,Email,14432
+Delhi NCR,B002,2025-09-01,Conferences,16189
+Delhi NCR,B002,2025-10-01,Digital,12514
+Delhi NCR,B002,2025-10-01,Field Sales,9689
+Delhi NCR,B002,2025-10-01,Email,18745
+Delhi NCR,B002,2025-10-01,Conferences,14949
+Delhi NCR,B002,2025-11-01,Digital,18284
+Delhi NCR,B002,2025-11-01,Field Sales,8557
+Delhi NCR,B002,2025-11-01,Email,17574
+Delhi NCR,B002,2025-11-01,Conferences,9851
+Delhi NCR,B002,2025-12-01,Digital,11907
+Delhi NCR,B002,2025-12-01,Field Sales,17907
+Delhi NCR,B002,2025-12-01,Email,10321
+Delhi NCR,B002,2025-12-01,Conferences,8757
+Delhi NCR,B003,2024-01-01,Digital,18734
+Delhi NCR,B003,2024-01-01,Field Sales,19465
+Delhi NCR,B003,2024-01-01,Email,9666
+Delhi NCR,B003,2024-01-01,Conferences,9594
+Delhi NCR,B003,2024-02-01,Digital,8415
+Delhi NCR,B003,2024-02-01,Field Sales,5352
+Delhi NCR,B003,2024-02-01,Email,13293
+Delhi NCR,B003,2024-02-01,Conferences,8823
+Delhi NCR,B003,2024-03-01,Digital,17737
+Delhi NCR,B003,2024-03-01,Field Sales,7568
+Delhi NCR,B003,2024-03-01,Email,14529
+Delhi NCR,B003,2024-03-01,Conferences,12602
+Delhi NCR,B003,2024-04-01,Digital,14179
+Delhi NCR,B003,2024-04-01,Field Sales,6690
+Delhi NCR,B003,2024-04-01,Email,11998
+Delhi NCR,B003,2024-04-01,Conferences,14391
+Delhi NCR,B003,2024-05-01,Digital,10114
+Delhi NCR,B003,2024-05-01,Field Sales,18124
+Delhi NCR,B003,2024-05-01,Email,12943
+Delhi NCR,B003,2024-05-01,Conferences,10438
+Delhi NCR,B003,2024-06-01,Digital,5462
+Delhi NCR,B003,2024-06-01,Field Sales,7527
+Delhi NCR,B003,2024-06-01,Email,12149
+Delhi NCR,B003,2024-06-01,Conferences,11000
+Delhi NCR,B003,2024-07-01,Digital,18073
+Delhi NCR,B003,2024-07-01,Field Sales,16790
+Delhi NCR,B003,2024-07-01,Email,7384
+Delhi NCR,B003,2024-07-01,Conferences,13872
+Delhi NCR,B003,2024-08-01,Digital,11816
+Delhi NCR,B003,2024-08-01,Field Sales,6517
+Delhi NCR,B003,2024-08-01,Email,14989
+Delhi NCR,B003,2024-08-01,Conferences,13058
+Delhi NCR,B003,2024-09-01,Digital,6311
+Delhi NCR,B003,2024-09-01,Field Sales,12021
+Delhi NCR,B003,2024-09-01,Email,15975
+Delhi NCR,B003,2024-09-01,Conferences,9907
+Delhi NCR,B003,2024-10-01,Digital,10353
+Delhi NCR,B003,2024-10-01,Field Sales,6652
+Delhi NCR,B003,2024-10-01,Email,8065
+Delhi NCR,B003,2024-10-01,Conferences,19717
+Delhi NCR,B003,2024-11-01,Digital,14312
+Delhi NCR,B003,2024-11-01,Field Sales,7640
+Delhi NCR,B003,2024-11-01,Email,12241
+Delhi NCR,B003,2024-11-01,Conferences,7891
+Delhi NCR,B003,2024-12-01,Digital,11641
+Delhi NCR,B003,2024-12-01,Field Sales,7183
+Delhi NCR,B003,2024-12-01,Email,14282
+Delhi NCR,B003,2024-12-01,Conferences,13553
+Delhi NCR,B003,2025-01-01,Digital,14502
+Delhi NCR,B003,2025-01-01,Field Sales,11655
+Delhi NCR,B003,2025-01-01,Email,9289
+Delhi NCR,B003,2025-01-01,Conferences,8743
+Delhi NCR,B003,2025-02-01,Digital,8227
+Delhi NCR,B003,2025-02-01,Field Sales,11441
+Delhi NCR,B003,2025-02-01,Email,11772
+Delhi NCR,B003,2025-02-01,Conferences,15103
+Delhi NCR,B003,2025-03-01,Digital,5786
+Delhi NCR,B003,2025-03-01,Field Sales,9225
+Delhi NCR,B003,2025-03-01,Email,17790
+Delhi NCR,B003,2025-03-01,Conferences,18729
+Delhi NCR,B003,2025-04-01,Digital,18964
+Delhi NCR,B003,2025-04-01,Field Sales,9595
+Delhi NCR,B003,2025-04-01,Email,7057
+Delhi NCR,B003,2025-04-01,Conferences,7972
+Delhi NCR,B003,2025-05-01,Digital,6978
+Delhi NCR,B003,2025-05-01,Field Sales,19319
+Delhi NCR,B003,2025-05-01,Email,18251
+Delhi NCR,B003,2025-05-01,Conferences,17159
+Delhi NCR,B003,2025-06-01,Digital,15947
+Delhi NCR,B003,2025-06-01,Field Sales,10147
+Delhi NCR,B003,2025-06-01,Email,12135
+Delhi NCR,B003,2025-06-01,Conferences,17622
+Delhi NCR,B003,2025-07-01,Digital,17216
+Delhi NCR,B003,2025-07-01,Field Sales,12782
+Delhi NCR,B003,2025-07-01,Email,17564
+Delhi NCR,B003,2025-07-01,Conferences,10201
+Delhi NCR,B003,2025-08-01,Digital,11202
+Delhi NCR,B003,2025-08-01,Field Sales,17595
+Delhi NCR,B003,2025-08-01,Email,10646
+Delhi NCR,B003,2025-08-01,Conferences,16283
+Delhi NCR,B003,2025-09-01,Digital,11799
+Delhi NCR,B003,2025-09-01,Field Sales,9468
+Delhi NCR,B003,2025-09-01,Email,8282
+Delhi NCR,B003,2025-09-01,Conferences,14100
+Delhi NCR,B003,2025-10-01,Digital,12195
+Delhi NCR,B003,2025-10-01,Field Sales,10541
+Delhi NCR,B003,2025-10-01,Email,16148
+Delhi NCR,B003,2025-10-01,Conferences,5015
+Delhi NCR,B003,2025-11-01,Digital,6382
+Delhi NCR,B003,2025-11-01,Field Sales,19428
+Delhi NCR,B003,2025-11-01,Email,14953
+Delhi NCR,B003,2025-11-01,Conferences,13244
+Delhi NCR,B003,2025-12-01,Digital,5221
+Delhi NCR,B003,2025-12-01,Field Sales,13977
+Delhi NCR,B003,2025-12-01,Email,11522
+Delhi NCR,B003,2025-12-01,Conferences,13998
+Delhi NCR,B004,2024-01-01,Digital,5615
+Delhi NCR,B004,2024-01-01,Field Sales,13260
+Delhi NCR,B004,2024-01-01,Email,13668
+Delhi NCR,B004,2024-01-01,Conferences,9351
+Delhi NCR,B004,2024-02-01,Digital,5817
+Delhi NCR,B004,2024-02-01,Field Sales,19574
+Delhi NCR,B004,2024-02-01,Email,15641
+Delhi NCR,B004,2024-02-01,Conferences,14325
+Delhi NCR,B004,2024-03-01,Digital,16507
+Delhi NCR,B004,2024-03-01,Field Sales,15064
+Delhi NCR,B004,2024-03-01,Email,7016
+Delhi NCR,B004,2024-03-01,Conferences,11822
+Delhi NCR,B004,2024-04-01,Digital,18330
+Delhi NCR,B004,2024-04-01,Field Sales,9318
+Delhi NCR,B004,2024-04-01,Email,19584
+Delhi NCR,B004,2024-04-01,Conferences,5965
+Delhi NCR,B004,2024-05-01,Digital,9961
+Delhi NCR,B004,2024-05-01,Field Sales,10253
+Delhi NCR,B004,2024-05-01,Email,14261
+Delhi NCR,B004,2024-05-01,Conferences,7641
+Delhi NCR,B004,2024-06-01,Digital,8437
+Delhi NCR,B004,2024-06-01,Field Sales,14931
+Delhi NCR,B004,2024-06-01,Email,9269
+Delhi NCR,B004,2024-06-01,Conferences,18185
+Delhi NCR,B004,2024-07-01,Digital,18053
+Delhi NCR,B004,2024-07-01,Field Sales,9541
+Delhi NCR,B004,2024-07-01,Email,13399
+Delhi NCR,B004,2024-07-01,Conferences,9993
+Delhi NCR,B004,2024-08-01,Digital,10173
+Delhi NCR,B004,2024-08-01,Field Sales,15056
+Delhi NCR,B004,2024-08-01,Email,9397
+Delhi NCR,B004,2024-08-01,Conferences,7239
+Delhi NCR,B004,2024-09-01,Digital,8886
+Delhi NCR,B004,2024-09-01,Field Sales,18942
+Delhi NCR,B004,2024-09-01,Email,8890
+Delhi NCR,B004,2024-09-01,Conferences,10458
+Delhi NCR,B004,2024-10-01,Digital,14432
+Delhi NCR,B004,2024-10-01,Field Sales,6518
+Delhi NCR,B004,2024-10-01,Email,9027
+Delhi NCR,B004,2024-10-01,Conferences,7620
+Delhi NCR,B004,2024-11-01,Digital,18866
+Delhi NCR,B004,2024-11-01,Field Sales,18992
+Delhi NCR,B004,2024-11-01,Email,16336
+Delhi NCR,B004,2024-11-01,Conferences,8707
+Delhi NCR,B004,2024-12-01,Digital,14246
+Delhi NCR,B004,2024-12-01,Field Sales,14934
+Delhi NCR,B004,2024-12-01,Email,18041
+Delhi NCR,B004,2024-12-01,Conferences,7342
+Delhi NCR,B004,2025-01-01,Digital,16044
+Delhi NCR,B004,2025-01-01,Field Sales,7911
+Delhi NCR,B004,2025-01-01,Email,13530
+Delhi NCR,B004,2025-01-01,Conferences,18189
+Delhi NCR,B004,2025-02-01,Digital,5931
+Delhi NCR,B004,2025-02-01,Field Sales,7220
+Delhi NCR,B004,2025-02-01,Email,17197
+Delhi NCR,B004,2025-02-01,Conferences,5281
+Delhi NCR,B004,2025-03-01,Digital,15277
+Delhi NCR,B004,2025-03-01,Field Sales,12518
+Delhi NCR,B004,2025-03-01,Email,10199
+Delhi NCR,B004,2025-03-01,Conferences,17941
+Delhi NCR,B004,2025-04-01,Digital,17735
+Delhi NCR,B004,2025-04-01,Field Sales,9890
+Delhi NCR,B004,2025-04-01,Email,5066
+Delhi NCR,B004,2025-04-01,Conferences,6922
+Delhi NCR,B004,2025-05-01,Digital,6610
+Delhi NCR,B004,2025-05-01,Field Sales,19734
+Delhi NCR,B004,2025-05-01,Email,13953
+Delhi NCR,B004,2025-05-01,Conferences,15151
+Delhi NCR,B004,2025-06-01,Digital,8463
+Delhi NCR,B004,2025-06-01,Field Sales,17761
+Delhi NCR,B004,2025-06-01,Email,15840
+Delhi NCR,B004,2025-06-01,Conferences,16282
+Delhi NCR,B004,2025-07-01,Digital,12024
+Delhi NCR,B004,2025-07-01,Field Sales,15474
+Delhi NCR,B004,2025-07-01,Email,13161
+Delhi NCR,B004,2025-07-01,Conferences,10768
+Delhi NCR,B004,2025-08-01,Digital,13917
+Delhi NCR,B004,2025-08-01,Field Sales,9865
+Delhi NCR,B004,2025-08-01,Email,19293
+Delhi NCR,B004,2025-08-01,Conferences,15755
+Delhi NCR,B004,2025-09-01,Digital,16085
+Delhi NCR,B004,2025-09-01,Field Sales,15751
+Delhi NCR,B004,2025-09-01,Email,11725
+Delhi NCR,B004,2025-09-01,Conferences,19259
+Delhi NCR,B004,2025-10-01,Digital,8118
+Delhi NCR,B004,2025-10-01,Field Sales,13530
+Delhi NCR,B004,2025-10-01,Email,6041
+Delhi NCR,B004,2025-10-01,Conferences,9419
+Delhi NCR,B004,2025-11-01,Digital,13618
+Delhi NCR,B004,2025-11-01,Field Sales,12343
+Delhi NCR,B004,2025-11-01,Email,19118
+Delhi NCR,B004,2025-11-01,Conferences,14206
+Delhi NCR,B004,2025-12-01,Digital,11172
+Delhi NCR,B004,2025-12-01,Field Sales,11401
+Delhi NCR,B004,2025-12-01,Email,14174
+Delhi NCR,B004,2025-12-01,Conferences,16867
+Delhi NCR,B005,2024-01-01,Digital,9148
+Delhi NCR,B005,2024-01-01,Field Sales,13769
+Delhi NCR,B005,2024-01-01,Email,13621
+Delhi NCR,B005,2024-01-01,Conferences,5141
+Delhi NCR,B005,2024-02-01,Digital,18692
+Delhi NCR,B005,2024-02-01,Field Sales,13548
+Delhi NCR,B005,2024-02-01,Email,8631
+Delhi NCR,B005,2024-02-01,Conferences,14504
+Delhi NCR,B005,2024-03-01,Digital,15167
+Delhi NCR,B005,2024-03-01,Field Sales,18729
+Delhi NCR,B005,2024-03-01,Email,5511
+Delhi NCR,B005,2024-03-01,Conferences,11206
+Delhi NCR,B005,2024-04-01,Digital,7702
+Delhi NCR,B005,2024-04-01,Field Sales,13617
+Delhi NCR,B005,2024-04-01,Email,12524
+Delhi NCR,B005,2024-04-01,Conferences,12125
+Delhi NCR,B005,2024-05-01,Digital,19731
+Delhi NCR,B005,2024-05-01,Field Sales,12975
+Delhi NCR,B005,2024-05-01,Email,11165
+Delhi NCR,B005,2024-05-01,Conferences,6009
+Delhi NCR,B005,2024-06-01,Digital,9344
+Delhi NCR,B005,2024-06-01,Field Sales,18460
+Delhi NCR,B005,2024-06-01,Email,11775
+Delhi NCR,B005,2024-06-01,Conferences,18657
+Delhi NCR,B005,2024-07-01,Digital,12989
+Delhi NCR,B005,2024-07-01,Field Sales,13221
+Delhi NCR,B005,2024-07-01,Email,11448
+Delhi NCR,B005,2024-07-01,Conferences,13348
+Delhi NCR,B005,2024-08-01,Digital,6000
+Delhi NCR,B005,2024-08-01,Field Sales,5863
+Delhi NCR,B005,2024-08-01,Email,12137
+Delhi NCR,B005,2024-08-01,Conferences,13969
+Delhi NCR,B005,2024-09-01,Digital,13263
+Delhi NCR,B005,2024-09-01,Field Sales,11437
+Delhi NCR,B005,2024-09-01,Email,9410
+Delhi NCR,B005,2024-09-01,Conferences,15636
+Delhi NCR,B005,2024-10-01,Digital,14071
+Delhi NCR,B005,2024-10-01,Field Sales,5706
+Delhi NCR,B005,2024-10-01,Email,11786
+Delhi NCR,B005,2024-10-01,Conferences,15664
+Delhi NCR,B005,2024-11-01,Digital,16763
+Delhi NCR,B005,2024-11-01,Field Sales,9303
+Delhi NCR,B005,2024-11-01,Email,18875
+Delhi NCR,B005,2024-11-01,Conferences,14776
+Delhi NCR,B005,2024-12-01,Digital,11565
+Delhi NCR,B005,2024-12-01,Field Sales,14407
+Delhi NCR,B005,2024-12-01,Email,18073
+Delhi NCR,B005,2024-12-01,Conferences,8402
+Delhi NCR,B005,2025-01-01,Digital,7255
+Delhi NCR,B005,2025-01-01,Field Sales,11607
+Delhi NCR,B005,2025-01-01,Email,6258
+Delhi NCR,B005,2025-01-01,Conferences,17535
+Delhi NCR,B005,2025-02-01,Digital,19557
+Delhi NCR,B005,2025-02-01,Field Sales,14084
+Delhi NCR,B005,2025-02-01,Email,19698
+Delhi NCR,B005,2025-02-01,Conferences,6031
+Delhi NCR,B005,2025-03-01,Digital,14488
+Delhi NCR,B005,2025-03-01,Field Sales,11644
+Delhi NCR,B005,2025-03-01,Email,9160
+Delhi NCR,B005,2025-03-01,Conferences,9676
+Delhi NCR,B005,2025-04-01,Digital,13178
+Delhi NCR,B005,2025-04-01,Field Sales,14625
+Delhi NCR,B005,2025-04-01,Email,7460
+Delhi NCR,B005,2025-04-01,Conferences,14219
+Delhi NCR,B005,2025-05-01,Digital,18899
+Delhi NCR,B005,2025-05-01,Field Sales,5155
+Delhi NCR,B005,2025-05-01,Email,18176
+Delhi NCR,B005,2025-05-01,Conferences,14116
+Delhi NCR,B005,2025-06-01,Digital,10133
+Delhi NCR,B005,2025-06-01,Field Sales,16023
+Delhi NCR,B005,2025-06-01,Email,14267
+Delhi NCR,B005,2025-06-01,Conferences,16531
+Delhi NCR,B005,2025-07-01,Digital,6219
+Delhi NCR,B005,2025-07-01,Field Sales,5884
+Delhi NCR,B005,2025-07-01,Email,14630
+Delhi NCR,B005,2025-07-01,Conferences,9555
+Delhi NCR,B005,2025-08-01,Digital,8574
+Delhi NCR,B005,2025-08-01,Field Sales,11319
+Delhi NCR,B005,2025-08-01,Email,15878
+Delhi NCR,B005,2025-08-01,Conferences,7696
+Delhi NCR,B005,2025-09-01,Digital,19598
+Delhi NCR,B005,2025-09-01,Field Sales,11311
+Delhi NCR,B005,2025-09-01,Email,7258
+Delhi NCR,B005,2025-09-01,Conferences,6067
+Delhi NCR,B005,2025-10-01,Digital,17859
+Delhi NCR,B005,2025-10-01,Field Sales,6698
+Delhi NCR,B005,2025-10-01,Email,11284
+Delhi NCR,B005,2025-10-01,Conferences,15031
+Delhi NCR,B005,2025-11-01,Digital,12696
+Delhi NCR,B005,2025-11-01,Field Sales,8938
+Delhi NCR,B005,2025-11-01,Email,6619
+Delhi NCR,B005,2025-11-01,Conferences,15671
+Delhi NCR,B005,2025-12-01,Digital,12354
+Delhi NCR,B005,2025-12-01,Field Sales,5721
+Delhi NCR,B005,2025-12-01,Email,7718
+Delhi NCR,B005,2025-12-01,Conferences,13441
+Kolkata,B001,2024-01-01,Digital,7525
+Kolkata,B001,2024-01-01,Field Sales,10872
+Kolkata,B001,2024-01-01,Email,6867
+Kolkata,B001,2024-01-01,Conferences,16955
+Kolkata,B001,2024-02-01,Digital,14456
+Kolkata,B001,2024-02-01,Field Sales,16760
+Kolkata,B001,2024-02-01,Email,5786
+Kolkata,B001,2024-02-01,Conferences,10633
+Kolkata,B001,2024-03-01,Digital,9014
+Kolkata,B001,2024-03-01,Field Sales,14341
+Kolkata,B001,2024-03-01,Email,17323
+Kolkata,B001,2024-03-01,Conferences,8413
+Kolkata,B001,2024-04-01,Digital,16546
+Kolkata,B001,2024-04-01,Field Sales,13706
+Kolkata,B001,2024-04-01,Email,17361
+Kolkata,B001,2024-04-01,Conferences,6219
+Kolkata,B001,2024-05-01,Digital,19864
+Kolkata,B001,2024-05-01,Field Sales,11519
+Kolkata,B001,2024-05-01,Email,9201
+Kolkata,B001,2024-05-01,Conferences,7741
+Kolkata,B001,2024-06-01,Digital,19774
+Kolkata,B001,2024-06-01,Field Sales,18251
+Kolkata,B001,2024-06-01,Email,6968
+Kolkata,B001,2024-06-01,Conferences,11673
+Kolkata,B001,2024-07-01,Digital,16003
+Kolkata,B001,2024-07-01,Field Sales,13862
+Kolkata,B001,2024-07-01,Email,7835
+Kolkata,B001,2024-07-01,Conferences,10406
+Kolkata,B001,2024-08-01,Digital,10522
+Kolkata,B001,2024-08-01,Field Sales,9331
+Kolkata,B001,2024-08-01,Email,19411
+Kolkata,B001,2024-08-01,Conferences,8043
+Kolkata,B001,2024-09-01,Digital,15599
+Kolkata,B001,2024-09-01,Field Sales,18678
+Kolkata,B001,2024-09-01,Email,16922
+Kolkata,B001,2024-09-01,Conferences,16992
+Kolkata,B001,2024-10-01,Digital,7382
+Kolkata,B001,2024-10-01,Field Sales,6999
+Kolkata,B001,2024-10-01,Email,16744
+Kolkata,B001,2024-10-01,Conferences,16201
+Kolkata,B001,2024-11-01,Digital,16129
+Kolkata,B001,2024-11-01,Field Sales,11278
+Kolkata,B001,2024-11-01,Email,12852
+Kolkata,B001,2024-11-01,Conferences,5230
+Kolkata,B001,2024-12-01,Digital,9365
+Kolkata,B001,2024-12-01,Field Sales,12926
+Kolkata,B001,2024-12-01,Email,6885
+Kolkata,B001,2024-12-01,Conferences,6950
+Kolkata,B001,2025-01-01,Digital,5678
+Kolkata,B001,2025-01-01,Field Sales,8149
+Kolkata,B001,2025-01-01,Email,19894
+Kolkata,B001,2025-01-01,Conferences,15441
+Kolkata,B001,2025-02-01,Digital,19224
+Kolkata,B001,2025-02-01,Field Sales,8857
+Kolkata,B001,2025-02-01,Email,13983
+Kolkata,B001,2025-02-01,Conferences,18379
+Kolkata,B001,2025-03-01,Digital,10280
+Kolkata,B001,2025-03-01,Field Sales,14858
+Kolkata,B001,2025-03-01,Email,15393
+Kolkata,B001,2025-03-01,Conferences,17485
+Kolkata,B001,2025-04-01,Digital,19543
+Kolkata,B001,2025-04-01,Field Sales,14228
+Kolkata,B001,2025-04-01,Email,13738
+Kolkata,B001,2025-04-01,Conferences,18033
+Kolkata,B001,2025-05-01,Digital,15268
+Kolkata,B001,2025-05-01,Field Sales,10425
+Kolkata,B001,2025-05-01,Email,14452
+Kolkata,B001,2025-05-01,Conferences,13237
+Kolkata,B001,2025-06-01,Digital,8431
+Kolkata,B001,2025-06-01,Field Sales,12738
+Kolkata,B001,2025-06-01,Email,14354
+Kolkata,B001,2025-06-01,Conferences,18557
+Kolkata,B001,2025-07-01,Digital,13707
+Kolkata,B001,2025-07-01,Field Sales,7473
+Kolkata,B001,2025-07-01,Email,19815
+Kolkata,B001,2025-07-01,Conferences,13671
+Kolkata,B001,2025-08-01,Digital,9306
+Kolkata,B001,2025-08-01,Field Sales,16317
+Kolkata,B001,2025-08-01,Email,10770
+Kolkata,B001,2025-08-01,Conferences,10551
+Kolkata,B001,2025-09-01,Digital,17592
+Kolkata,B001,2025-09-01,Field Sales,18014
+Kolkata,B001,2025-09-01,Email,12859
+Kolkata,B001,2025-09-01,Conferences,10595
+Kolkata,B001,2025-10-01,Digital,17950
+Kolkata,B001,2025-10-01,Field Sales,7599
+Kolkata,B001,2025-10-01,Email,16208
+Kolkata,B001,2025-10-01,Conferences,13761
+Kolkata,B001,2025-11-01,Digital,17811
+Kolkata,B001,2025-11-01,Field Sales,11308
+Kolkata,B001,2025-11-01,Email,17481
+Kolkata,B001,2025-11-01,Conferences,5227
+Kolkata,B001,2025-12-01,Digital,16374
+Kolkata,B001,2025-12-01,Field Sales,6047
+Kolkata,B001,2025-12-01,Email,14636
+Kolkata,B001,2025-12-01,Conferences,7929
+Kolkata,B002,2024-01-01,Digital,19452
+Kolkata,B002,2024-01-01,Field Sales,16540
+Kolkata,B002,2024-01-01,Email,6569
+Kolkata,B002,2024-01-01,Conferences,18381
+Kolkata,B002,2024-02-01,Digital,8779
+Kolkata,B002,2024-02-01,Field Sales,13185
+Kolkata,B002,2024-02-01,Email,6279
+Kolkata,B002,2024-02-01,Conferences,6583
+Kolkata,B002,2024-03-01,Digital,8619
+Kolkata,B002,2024-03-01,Field Sales,13016
+Kolkata,B002,2024-03-01,Email,13143
+Kolkata,B002,2024-03-01,Conferences,17834
+Kolkata,B002,2024-04-01,Digital,7477
+Kolkata,B002,2024-04-01,Field Sales,16242
+Kolkata,B002,2024-04-01,Email,5088
+Kolkata,B002,2024-04-01,Conferences,9366
+Kolkata,B002,2024-05-01,Digital,7625
+Kolkata,B002,2024-05-01,Field Sales,6858
+Kolkata,B002,2024-05-01,Email,13768
+Kolkata,B002,2024-05-01,Conferences,18511
+Kolkata,B002,2024-06-01,Digital,15005
+Kolkata,B002,2024-06-01,Field Sales,17812
+Kolkata,B002,2024-06-01,Email,13872
+Kolkata,B002,2024-06-01,Conferences,5805
+Kolkata,B002,2024-07-01,Digital,10190
+Kolkata,B002,2024-07-01,Field Sales,17355
+Kolkata,B002,2024-07-01,Email,5663
+Kolkata,B002,2024-07-01,Conferences,6458
+Kolkata,B002,2024-08-01,Digital,17507
+Kolkata,B002,2024-08-01,Field Sales,5949
+Kolkata,B002,2024-08-01,Email,19392
+Kolkata,B002,2024-08-01,Conferences,16379
+Kolkata,B002,2024-09-01,Digital,14977
+Kolkata,B002,2024-09-01,Field Sales,13045
+Kolkata,B002,2024-09-01,Email,6340
+Kolkata,B002,2024-09-01,Conferences,11218
+Kolkata,B002,2024-10-01,Digital,17117
+Kolkata,B002,2024-10-01,Field Sales,18558
+Kolkata,B002,2024-10-01,Email,11705
+Kolkata,B002,2024-10-01,Conferences,17590
+Kolkata,B002,2024-11-01,Digital,16649
+Kolkata,B002,2024-11-01,Field Sales,5864
+Kolkata,B002,2024-11-01,Email,14303
+Kolkata,B002,2024-11-01,Conferences,14241
+Kolkata,B002,2024-12-01,Digital,13143
+Kolkata,B002,2024-12-01,Field Sales,16584
+Kolkata,B002,2024-12-01,Email,18343
+Kolkata,B002,2024-12-01,Conferences,13257
+Kolkata,B002,2025-01-01,Digital,9806
+Kolkata,B002,2025-01-01,Field Sales,19746
+Kolkata,B002,2025-01-01,Email,19455
+Kolkata,B002,2025-01-01,Conferences,15291
+Kolkata,B002,2025-02-01,Digital,14610
+Kolkata,B002,2025-02-01,Field Sales,6562
+Kolkata,B002,2025-02-01,Email,11024
+Kolkata,B002,2025-02-01,Conferences,7974
+Kolkata,B002,2025-03-01,Digital,12723
+Kolkata,B002,2025-03-01,Field Sales,17394
+Kolkata,B002,2025-03-01,Email,8368
+Kolkata,B002,2025-03-01,Conferences,19952
+Kolkata,B002,2025-04-01,Digital,6943
+Kolkata,B002,2025-04-01,Field Sales,6475
+Kolkata,B002,2025-04-01,Email,19618
+Kolkata,B002,2025-04-01,Conferences,6505
+Kolkata,B002,2025-05-01,Digital,16028
+Kolkata,B002,2025-05-01,Field Sales,16451
+Kolkata,B002,2025-05-01,Email,9951
+Kolkata,B002,2025-05-01,Conferences,5965
+Kolkata,B002,2025-06-01,Digital,9627
+Kolkata,B002,2025-06-01,Field Sales,6028
+Kolkata,B002,2025-06-01,Email,15084
+Kolkata,B002,2025-06-01,Conferences,18333
+Kolkata,B002,2025-07-01,Digital,19957
+Kolkata,B002,2025-07-01,Field Sales,17007
+Kolkata,B002,2025-07-01,Email,16620
+Kolkata,B002,2025-07-01,Conferences,18224
+Kolkata,B002,2025-08-01,Digital,16548
+Kolkata,B002,2025-08-01,Field Sales,14758
+Kolkata,B002,2025-08-01,Email,19944
+Kolkata,B002,2025-08-01,Conferences,9838
+Kolkata,B002,2025-09-01,Digital,11191
+Kolkata,B002,2025-09-01,Field Sales,18595
+Kolkata,B002,2025-09-01,Email,9665
+Kolkata,B002,2025-09-01,Conferences,9481
+Kolkata,B002,2025-10-01,Digital,7281
+Kolkata,B002,2025-10-01,Field Sales,9132
+Kolkata,B002,2025-10-01,Email,13905
+Kolkata,B002,2025-10-01,Conferences,18296
+Kolkata,B002,2025-11-01,Digital,7044
+Kolkata,B002,2025-11-01,Field Sales,15213
+Kolkata,B002,2025-11-01,Email,16495
+Kolkata,B002,2025-11-01,Conferences,18435
+Kolkata,B002,2025-12-01,Digital,16251
+Kolkata,B002,2025-12-01,Field Sales,7338
+Kolkata,B002,2025-12-01,Email,12334
+Kolkata,B002,2025-12-01,Conferences,19285
+Kolkata,B003,2024-01-01,Digital,18627
+Kolkata,B003,2024-01-01,Field Sales,14191
+Kolkata,B003,2024-01-01,Email,19448
+Kolkata,B003,2024-01-01,Conferences,15021
+Kolkata,B003,2024-02-01,Digital,5973
+Kolkata,B003,2024-02-01,Field Sales,18711
+Kolkata,B003,2024-02-01,Email,7522
+Kolkata,B003,2024-02-01,Conferences,10711
+Kolkata,B003,2024-03-01,Digital,8571
+Kolkata,B003,2024-03-01,Field Sales,15794
+Kolkata,B003,2024-03-01,Email,5449
+Kolkata,B003,2024-03-01,Conferences,14605
+Kolkata,B003,2024-04-01,Digital,17966
+Kolkata,B003,2024-04-01,Field Sales,16817
+Kolkata,B003,2024-04-01,Email,9605
+Kolkata,B003,2024-04-01,Conferences,18455
+Kolkata,B003,2024-05-01,Digital,10430
+Kolkata,B003,2024-05-01,Field Sales,15201
+Kolkata,B003,2024-05-01,Email,12600
+Kolkata,B003,2024-05-01,Conferences,6014
+Kolkata,B003,2024-06-01,Digital,5044
+Kolkata,B003,2024-06-01,Field Sales,7747
+Kolkata,B003,2024-06-01,Email,19020
+Kolkata,B003,2024-06-01,Conferences,19310
+Kolkata,B003,2024-07-01,Digital,11151
+Kolkata,B003,2024-07-01,Field Sales,19530
+Kolkata,B003,2024-07-01,Email,5741
+Kolkata,B003,2024-07-01,Conferences,19512
+Kolkata,B003,2024-08-01,Digital,8463
+Kolkata,B003,2024-08-01,Field Sales,5552
+Kolkata,B003,2024-08-01,Email,16368
+Kolkata,B003,2024-08-01,Conferences,10737
+Kolkata,B003,2024-09-01,Digital,9385
+Kolkata,B003,2024-09-01,Field Sales,16395
+Kolkata,B003,2024-09-01,Email,9996
+Kolkata,B003,2024-09-01,Conferences,16294
+Kolkata,B003,2024-10-01,Digital,7928
+Kolkata,B003,2024-10-01,Field Sales,6288
+Kolkata,B003,2024-10-01,Email,9874
+Kolkata,B003,2024-10-01,Conferences,14142
+Kolkata,B003,2024-11-01,Digital,8374
+Kolkata,B003,2024-11-01,Field Sales,7143
+Kolkata,B003,2024-11-01,Email,16238
+Kolkata,B003,2024-11-01,Conferences,12398
+Kolkata,B003,2024-12-01,Digital,11472
+Kolkata,B003,2024-12-01,Field Sales,8595
+Kolkata,B003,2024-12-01,Email,5265
+Kolkata,B003,2024-12-01,Conferences,5797
+Kolkata,B003,2025-01-01,Digital,15223
+Kolkata,B003,2025-01-01,Field Sales,6200
+Kolkata,B003,2025-01-01,Email,8704
+Kolkata,B003,2025-01-01,Conferences,18664
+Kolkata,B003,2025-02-01,Digital,10159
+Kolkata,B003,2025-02-01,Field Sales,16170
+Kolkata,B003,2025-02-01,Email,10150
+Kolkata,B003,2025-02-01,Conferences,18978
+Kolkata,B003,2025-03-01,Digital,17328
+Kolkata,B003,2025-03-01,Field Sales,12050
+Kolkata,B003,2025-03-01,Email,15266
+Kolkata,B003,2025-03-01,Conferences,11199
+Kolkata,B003,2025-04-01,Digital,19167
+Kolkata,B003,2025-04-01,Field Sales,10376
+Kolkata,B003,2025-04-01,Email,17547
+Kolkata,B003,2025-04-01,Conferences,14245
+Kolkata,B003,2025-05-01,Digital,14655
+Kolkata,B003,2025-05-01,Field Sales,10273
+Kolkata,B003,2025-05-01,Email,17493
+Kolkata,B003,2025-05-01,Conferences,16194
+Kolkata,B003,2025-06-01,Digital,17230
+Kolkata,B003,2025-06-01,Field Sales,17020
+Kolkata,B003,2025-06-01,Email,7364
+Kolkata,B003,2025-06-01,Conferences,18138
+Kolkata,B003,2025-07-01,Digital,17628
+Kolkata,B003,2025-07-01,Field Sales,8642
+Kolkata,B003,2025-07-01,Email,19725
+Kolkata,B003,2025-07-01,Conferences,12905
+Kolkata,B003,2025-08-01,Digital,9829
+Kolkata,B003,2025-08-01,Field Sales,8351
+Kolkata,B003,2025-08-01,Email,10471
+Kolkata,B003,2025-08-01,Conferences,5563
+Kolkata,B003,2025-09-01,Digital,15361
+Kolkata,B003,2025-09-01,Field Sales,15618
+Kolkata,B003,2025-09-01,Email,15017
+Kolkata,B003,2025-09-01,Conferences,13235
+Kolkata,B003,2025-10-01,Digital,10441
+Kolkata,B003,2025-10-01,Field Sales,15859
+Kolkata,B003,2025-10-01,Email,18071
+Kolkata,B003,2025-10-01,Conferences,6314
+Kolkata,B003,2025-11-01,Digital,10743
+Kolkata,B003,2025-11-01,Field Sales,19933
+Kolkata,B003,2025-11-01,Email,17930
+Kolkata,B003,2025-11-01,Conferences,19916
+Kolkata,B003,2025-12-01,Digital,7749
+Kolkata,B003,2025-12-01,Field Sales,11975
+Kolkata,B003,2025-12-01,Email,6955
+Kolkata,B003,2025-12-01,Conferences,17991
+Kolkata,B004,2024-01-01,Digital,12782
+Kolkata,B004,2024-01-01,Field Sales,8653
+Kolkata,B004,2024-01-01,Email,6354
+Kolkata,B004,2024-01-01,Conferences,16064
+Kolkata,B004,2024-02-01,Digital,17178
+Kolkata,B004,2024-02-01,Field Sales,18189
+Kolkata,B004,2024-02-01,Email,19571
+Kolkata,B004,2024-02-01,Conferences,17220
+Kolkata,B004,2024-03-01,Digital,16795
+Kolkata,B004,2024-03-01,Field Sales,17177
+Kolkata,B004,2024-03-01,Email,19981
+Kolkata,B004,2024-03-01,Conferences,11945
+Kolkata,B004,2024-04-01,Digital,16379
+Kolkata,B004,2024-04-01,Field Sales,17300
+Kolkata,B004,2024-04-01,Email,6744
+Kolkata,B004,2024-04-01,Conferences,15361
+Kolkata,B004,2024-05-01,Digital,10082
+Kolkata,B004,2024-05-01,Field Sales,6986
+Kolkata,B004,2024-05-01,Email,7555
+Kolkata,B004,2024-05-01,Conferences,6712
+Kolkata,B004,2024-06-01,Digital,18467
+Kolkata,B004,2024-06-01,Field Sales,16579
+Kolkata,B004,2024-06-01,Email,6532
+Kolkata,B004,2024-06-01,Conferences,14382
+Kolkata,B004,2024-07-01,Digital,14907
+Kolkata,B004,2024-07-01,Field Sales,12791
+Kolkata,B004,2024-07-01,Email,14092
+Kolkata,B004,2024-07-01,Conferences,18609
+Kolkata,B004,2024-08-01,Digital,12783
+Kolkata,B004,2024-08-01,Field Sales,14894
+Kolkata,B004,2024-08-01,Email,13567
+Kolkata,B004,2024-08-01,Conferences,10942
+Kolkata,B004,2024-09-01,Digital,18363
+Kolkata,B004,2024-09-01,Field Sales,11209
+Kolkata,B004,2024-09-01,Email,17000
+Kolkata,B004,2024-09-01,Conferences,14079
+Kolkata,B004,2024-10-01,Digital,15275
+Kolkata,B004,2024-10-01,Field Sales,16404
+Kolkata,B004,2024-10-01,Email,16039
+Kolkata,B004,2024-10-01,Conferences,13465
+Kolkata,B004,2024-11-01,Digital,14232
+Kolkata,B004,2024-11-01,Field Sales,12631
+Kolkata,B004,2024-11-01,Email,10087
+Kolkata,B004,2024-11-01,Conferences,15904
+Kolkata,B004,2024-12-01,Digital,18184
+Kolkata,B004,2024-12-01,Field Sales,15579
+Kolkata,B004,2024-12-01,Email,16583
+Kolkata,B004,2024-12-01,Conferences,17456
+Kolkata,B004,2025-01-01,Digital,10510
+Kolkata,B004,2025-01-01,Field Sales,5938
+Kolkata,B004,2025-01-01,Email,10063
+Kolkata,B004,2025-01-01,Conferences,16325
+Kolkata,B004,2025-02-01,Digital,17236
+Kolkata,B004,2025-02-01,Field Sales,12706
+Kolkata,B004,2025-02-01,Email,16679
+Kolkata,B004,2025-02-01,Conferences,6120
+Kolkata,B004,2025-03-01,Digital,14662
+Kolkata,B004,2025-03-01,Field Sales,15185
+Kolkata,B004,2025-03-01,Email,12618
+Kolkata,B004,2025-03-01,Conferences,15748
+Kolkata,B004,2025-04-01,Digital,12372
+Kolkata,B004,2025-04-01,Field Sales,12854
+Kolkata,B004,2025-04-01,Email,14060
+Kolkata,B004,2025-04-01,Conferences,16907
+Kolkata,B004,2025-05-01,Digital,8730
+Kolkata,B004,2025-05-01,Field Sales,9504
+Kolkata,B004,2025-05-01,Email,11283
+Kolkata,B004,2025-05-01,Conferences,8028
+Kolkata,B004,2025-06-01,Digital,10013
+Kolkata,B004,2025-06-01,Field Sales,10261
+Kolkata,B004,2025-06-01,Email,9713
+Kolkata,B004,2025-06-01,Conferences,11151
+Kolkata,B004,2025-07-01,Digital,12572
+Kolkata,B004,2025-07-01,Field Sales,15439
+Kolkata,B004,2025-07-01,Email,9544
+Kolkata,B004,2025-07-01,Conferences,17683
+Kolkata,B004,2025-08-01,Digital,12191
+Kolkata,B004,2025-08-01,Field Sales,15814
+Kolkata,B004,2025-08-01,Email,6722
+Kolkata,B004,2025-08-01,Conferences,7609
+Kolkata,B004,2025-09-01,Digital,11803
+Kolkata,B004,2025-09-01,Field Sales,10493
+Kolkata,B004,2025-09-01,Email,12442
+Kolkata,B004,2025-09-01,Conferences,7376
+Kolkata,B004,2025-10-01,Digital,12104
+Kolkata,B004,2025-10-01,Field Sales,15301
+Kolkata,B004,2025-10-01,Email,15927
+Kolkata,B004,2025-10-01,Conferences,8722
+Kolkata,B004,2025-11-01,Digital,10166
+Kolkata,B004,2025-11-01,Field Sales,12881
+Kolkata,B004,2025-11-01,Email,12770
+Kolkata,B004,2025-11-01,Conferences,16878
+Kolkata,B004,2025-12-01,Digital,10854
+Kolkata,B004,2025-12-01,Field Sales,15064
+Kolkata,B004,2025-12-01,Email,18257
+Kolkata,B004,2025-12-01,Conferences,9475
+Kolkata,B005,2024-01-01,Digital,17345
+Kolkata,B005,2024-01-01,Field Sales,9993
+Kolkata,B005,2024-01-01,Email,10016
+Kolkata,B005,2024-01-01,Conferences,14801
+Kolkata,B005,2024-02-01,Digital,14327
+Kolkata,B005,2024-02-01,Field Sales,13242
+Kolkata,B005,2024-02-01,Email,8468
+Kolkata,B005,2024-02-01,Conferences,6445
+Kolkata,B005,2024-03-01,Digital,18635
+Kolkata,B005,2024-03-01,Field Sales,18110
+Kolkata,B005,2024-03-01,Email,18300
+Kolkata,B005,2024-03-01,Conferences,12689
+Kolkata,B005,2024-04-01,Digital,18268
+Kolkata,B005,2024-04-01,Field Sales,12100
+Kolkata,B005,2024-04-01,Email,6132
+Kolkata,B005,2024-04-01,Conferences,7976
+Kolkata,B005,2024-05-01,Digital,9089
+Kolkata,B005,2024-05-01,Field Sales,10655
+Kolkata,B005,2024-05-01,Email,19086
+Kolkata,B005,2024-05-01,Conferences,9992
+Kolkata,B005,2024-06-01,Digital,14189
+Kolkata,B005,2024-06-01,Field Sales,9061
+Kolkata,B005,2024-06-01,Email,14649
+Kolkata,B005,2024-06-01,Conferences,13511
+Kolkata,B005,2024-07-01,Digital,7256
+Kolkata,B005,2024-07-01,Field Sales,11934
+Kolkata,B005,2024-07-01,Email,6581
+Kolkata,B005,2024-07-01,Conferences,18338
+Kolkata,B005,2024-08-01,Digital,15562
+Kolkata,B005,2024-08-01,Field Sales,19121
+Kolkata,B005,2024-08-01,Email,18135
+Kolkata,B005,2024-08-01,Conferences,8292
+Kolkata,B005,2024-09-01,Digital,15609
+Kolkata,B005,2024-09-01,Field Sales,6501
+Kolkata,B005,2024-09-01,Email,19409
+Kolkata,B005,2024-09-01,Conferences,16780
+Kolkata,B005,2024-10-01,Digital,15207
+Kolkata,B005,2024-10-01,Field Sales,19923
+Kolkata,B005,2024-10-01,Email,17704
+Kolkata,B005,2024-10-01,Conferences,17954
+Kolkata,B005,2024-11-01,Digital,6502
+Kolkata,B005,2024-11-01,Field Sales,5355
+Kolkata,B005,2024-11-01,Email,19417
+Kolkata,B005,2024-11-01,Conferences,8769
+Kolkata,B005,2024-12-01,Digital,11396
+Kolkata,B005,2024-12-01,Field Sales,5650
+Kolkata,B005,2024-12-01,Email,14346
+Kolkata,B005,2024-12-01,Conferences,17312
+Kolkata,B005,2025-01-01,Digital,17627
+Kolkata,B005,2025-01-01,Field Sales,13721
+Kolkata,B005,2025-01-01,Email,14920
+Kolkata,B005,2025-01-01,Conferences,12706
+Kolkata,B005,2025-02-01,Digital,11692
+Kolkata,B005,2025-02-01,Field Sales,13317
+Kolkata,B005,2025-02-01,Email,19039
+Kolkata,B005,2025-02-01,Conferences,8787
+Kolkata,B005,2025-03-01,Digital,12053
+Kolkata,B005,2025-03-01,Field Sales,14025
+Kolkata,B005,2025-03-01,Email,13552
+Kolkata,B005,2025-03-01,Conferences,5460
+Kolkata,B005,2025-04-01,Digital,9310
+Kolkata,B005,2025-04-01,Field Sales,14690
+Kolkata,B005,2025-04-01,Email,15412
+Kolkata,B005,2025-04-01,Conferences,16017
+Kolkata,B005,2025-05-01,Digital,19871
+Kolkata,B005,2025-05-01,Field Sales,15096
+Kolkata,B005,2025-05-01,Email,13695
+Kolkata,B005,2025-05-01,Conferences,9982
+Kolkata,B005,2025-06-01,Digital,10556
+Kolkata,B005,2025-06-01,Field Sales,17394
+Kolkata,B005,2025-06-01,Email,12031
+Kolkata,B005,2025-06-01,Conferences,15733
+Kolkata,B005,2025-07-01,Digital,6861
+Kolkata,B005,2025-07-01,Field Sales,6924
+Kolkata,B005,2025-07-01,Email,8232
+Kolkata,B005,2025-07-01,Conferences,7927
+Kolkata,B005,2025-08-01,Digital,14105
+Kolkata,B005,2025-08-01,Field Sales,14557
+Kolkata,B005,2025-08-01,Email,13369
+Kolkata,B005,2025-08-01,Conferences,9341
+Kolkata,B005,2025-09-01,Digital,13650
+Kolkata,B005,2025-09-01,Field Sales,6791
+Kolkata,B005,2025-09-01,Email,12093
+Kolkata,B005,2025-09-01,Conferences,7324
+Kolkata,B005,2025-10-01,Digital,6151
+Kolkata,B005,2025-10-01,Field Sales,7484
+Kolkata,B005,2025-10-01,Email,6667
+Kolkata,B005,2025-10-01,Conferences,12167
+Kolkata,B005,2025-11-01,Digital,13187
+Kolkata,B005,2025-11-01,Field Sales,14111
+Kolkata,B005,2025-11-01,Email,11596
+Kolkata,B005,2025-11-01,Conferences,7646
+Kolkata,B005,2025-12-01,Digital,5313
+Kolkata,B005,2025-12-01,Field Sales,15688
+Kolkata,B005,2025-12-01,Email,19742
+Kolkata,B005,2025-12-01,Conferences,9215
+Ahmedabad,B001,2024-01-01,Digital,8070
+Ahmedabad,B001,2024-01-01,Field Sales,9673
+Ahmedabad,B001,2024-01-01,Email,8216
+Ahmedabad,B001,2024-01-01,Conferences,8352
+Ahmedabad,B001,2024-02-01,Digital,12418
+Ahmedabad,B001,2024-02-01,Field Sales,16778
+Ahmedabad,B001,2024-02-01,Email,15685
+Ahmedabad,B001,2024-02-01,Conferences,19398
+Ahmedabad,B001,2024-03-01,Digital,10360
+Ahmedabad,B001,2024-03-01,Field Sales,12387
+Ahmedabad,B001,2024-03-01,Email,10705
+Ahmedabad,B001,2024-03-01,Conferences,5630
+Ahmedabad,B001,2024-04-01,Digital,10827
+Ahmedabad,B001,2024-04-01,Field Sales,8908
+Ahmedabad,B001,2024-04-01,Email,12181
+Ahmedabad,B001,2024-04-01,Conferences,7370
+Ahmedabad,B001,2024-05-01,Digital,16125
+Ahmedabad,B001,2024-05-01,Field Sales,17642
+Ahmedabad,B001,2024-05-01,Email,19413
+Ahmedabad,B001,2024-05-01,Conferences,6272
+Ahmedabad,B001,2024-06-01,Digital,6764
+Ahmedabad,B001,2024-06-01,Field Sales,19498
+Ahmedabad,B001,2024-06-01,Email,17724
+Ahmedabad,B001,2024-06-01,Conferences,13828
+Ahmedabad,B001,2024-07-01,Digital,9823
+Ahmedabad,B001,2024-07-01,Field Sales,12766
+Ahmedabad,B001,2024-07-01,Email,13035
+Ahmedabad,B001,2024-07-01,Conferences,17711
+Ahmedabad,B001,2024-08-01,Digital,12941
+Ahmedabad,B001,2024-08-01,Field Sales,5413
+Ahmedabad,B001,2024-08-01,Email,15494
+Ahmedabad,B001,2024-08-01,Conferences,16658
+Ahmedabad,B001,2024-09-01,Digital,9471
+Ahmedabad,B001,2024-09-01,Field Sales,6749
+Ahmedabad,B001,2024-09-01,Email,7133
+Ahmedabad,B001,2024-09-01,Conferences,17612
+Ahmedabad,B001,2024-10-01,Digital,11713
+Ahmedabad,B001,2024-10-01,Field Sales,12938
+Ahmedabad,B001,2024-10-01,Email,19410
+Ahmedabad,B001,2024-10-01,Conferences,5917
+Ahmedabad,B001,2024-11-01,Digital,8089
+Ahmedabad,B001,2024-11-01,Field Sales,17499
+Ahmedabad,B001,2024-11-01,Email,13102
+Ahmedabad,B001,2024-11-01,Conferences,5409
+Ahmedabad,B001,2024-12-01,Digital,15544
+Ahmedabad,B001,2024-12-01,Field Sales,7075
+Ahmedabad,B001,2024-12-01,Email,16732
+Ahmedabad,B001,2024-12-01,Conferences,16968
+Ahmedabad,B001,2025-01-01,Digital,17366
+Ahmedabad,B001,2025-01-01,Field Sales,11973
+Ahmedabad,B001,2025-01-01,Email,9017
+Ahmedabad,B001,2025-01-01,Conferences,18221
+Ahmedabad,B001,2025-02-01,Digital,13382
+Ahmedabad,B001,2025-02-01,Field Sales,14532
+Ahmedabad,B001,2025-02-01,Email,7047
+Ahmedabad,B001,2025-02-01,Conferences,14353
+Ahmedabad,B001,2025-03-01,Digital,13701
+Ahmedabad,B001,2025-03-01,Field Sales,9383
+Ahmedabad,B001,2025-03-01,Email,16503
+Ahmedabad,B001,2025-03-01,Conferences,7005
+Ahmedabad,B001,2025-04-01,Digital,15791
+Ahmedabad,B001,2025-04-01,Field Sales,19418
+Ahmedabad,B001,2025-04-01,Email,13509
+Ahmedabad,B001,2025-04-01,Conferences,6572
+Ahmedabad,B001,2025-05-01,Digital,13300
+Ahmedabad,B001,2025-05-01,Field Sales,12935
+Ahmedabad,B001,2025-05-01,Email,13283
+Ahmedabad,B001,2025-05-01,Conferences,9088
+Ahmedabad,B001,2025-06-01,Digital,14391
+Ahmedabad,B001,2025-06-01,Field Sales,8962
+Ahmedabad,B001,2025-06-01,Email,13368
+Ahmedabad,B001,2025-06-01,Conferences,13919
+Ahmedabad,B001,2025-07-01,Digital,14688
+Ahmedabad,B001,2025-07-01,Field Sales,16969
+Ahmedabad,B001,2025-07-01,Email,18238
+Ahmedabad,B001,2025-07-01,Conferences,16658
+Ahmedabad,B001,2025-08-01,Digital,16938
+Ahmedabad,B001,2025-08-01,Field Sales,18032
+Ahmedabad,B001,2025-08-01,Email,8637
+Ahmedabad,B001,2025-08-01,Conferences,9393
+Ahmedabad,B001,2025-09-01,Digital,12996
+Ahmedabad,B001,2025-09-01,Field Sales,11986
+Ahmedabad,B001,2025-09-01,Email,15532
+Ahmedabad,B001,2025-09-01,Conferences,5140
+Ahmedabad,B001,2025-10-01,Digital,7084
+Ahmedabad,B001,2025-10-01,Field Sales,16203
+Ahmedabad,B001,2025-10-01,Email,17330
+Ahmedabad,B001,2025-10-01,Conferences,9535
+Ahmedabad,B001,2025-11-01,Digital,9664
+Ahmedabad,B001,2025-11-01,Field Sales,13422
+Ahmedabad,B001,2025-11-01,Email,12157
+Ahmedabad,B001,2025-11-01,Conferences,7539
+Ahmedabad,B001,2025-12-01,Digital,12507
+Ahmedabad,B001,2025-12-01,Field Sales,17291
+Ahmedabad,B001,2025-12-01,Email,15943
+Ahmedabad,B001,2025-12-01,Conferences,17259
+Ahmedabad,B002,2024-01-01,Digital,14657
+Ahmedabad,B002,2024-01-01,Field Sales,18162
+Ahmedabad,B002,2024-01-01,Email,8747
+Ahmedabad,B002,2024-01-01,Conferences,5689
+Ahmedabad,B002,2024-02-01,Digital,6710
+Ahmedabad,B002,2024-02-01,Field Sales,19887
+Ahmedabad,B002,2024-02-01,Email,14608
+Ahmedabad,B002,2024-02-01,Conferences,8716
+Ahmedabad,B002,2024-03-01,Digital,17812
+Ahmedabad,B002,2024-03-01,Field Sales,9641
+Ahmedabad,B002,2024-03-01,Email,13959
+Ahmedabad,B002,2024-03-01,Conferences,8740
+Ahmedabad,B002,2024-04-01,Digital,6423
+Ahmedabad,B002,2024-04-01,Field Sales,9013
+Ahmedabad,B002,2024-04-01,Email,8422
+Ahmedabad,B002,2024-04-01,Conferences,13290
+Ahmedabad,B002,2024-05-01,Digital,5310
+Ahmedabad,B002,2024-05-01,Field Sales,8597
+Ahmedabad,B002,2024-05-01,Email,13517
+Ahmedabad,B002,2024-05-01,Conferences,10906
+Ahmedabad,B002,2024-06-01,Digital,14539
+Ahmedabad,B002,2024-06-01,Field Sales,14834
+Ahmedabad,B002,2024-06-01,Email,19481
+Ahmedabad,B002,2024-06-01,Conferences,17541
+Ahmedabad,B002,2024-07-01,Digital,8423
+Ahmedabad,B002,2024-07-01,Field Sales,15391
+Ahmedabad,B002,2024-07-01,Email,14409
+Ahmedabad,B002,2024-07-01,Conferences,13915
+Ahmedabad,B002,2024-08-01,Digital,16985
+Ahmedabad,B002,2024-08-01,Field Sales,7216
+Ahmedabad,B002,2024-08-01,Email,10628
+Ahmedabad,B002,2024-08-01,Conferences,17242
+Ahmedabad,B002,2024-09-01,Digital,18383
+Ahmedabad,B002,2024-09-01,Field Sales,5559
+Ahmedabad,B002,2024-09-01,Email,12072
+Ahmedabad,B002,2024-09-01,Conferences,8963
+Ahmedabad,B002,2024-10-01,Digital,7519
+Ahmedabad,B002,2024-10-01,Field Sales,5855
+Ahmedabad,B002,2024-10-01,Email,13071
+Ahmedabad,B002,2024-10-01,Conferences,15012
+Ahmedabad,B002,2024-11-01,Digital,12969
+Ahmedabad,B002,2024-11-01,Field Sales,10525
+Ahmedabad,B002,2024-11-01,Email,16570
+Ahmedabad,B002,2024-11-01,Conferences,14781
+Ahmedabad,B002,2024-12-01,Digital,18627
+Ahmedabad,B002,2024-12-01,Field Sales,10205
+Ahmedabad,B002,2024-12-01,Email,8584
+Ahmedabad,B002,2024-12-01,Conferences,11836
+Ahmedabad,B002,2025-01-01,Digital,12603
+Ahmedabad,B002,2025-01-01,Field Sales,11869
+Ahmedabad,B002,2025-01-01,Email,17486
+Ahmedabad,B002,2025-01-01,Conferences,5683
+Ahmedabad,B002,2025-02-01,Digital,12917
+Ahmedabad,B002,2025-02-01,Field Sales,11453
+Ahmedabad,B002,2025-02-01,Email,8163
+Ahmedabad,B002,2025-02-01,Conferences,14616
+Ahmedabad,B002,2025-03-01,Digital,17020
+Ahmedabad,B002,2025-03-01,Field Sales,13191
+Ahmedabad,B002,2025-03-01,Email,6274
+Ahmedabad,B002,2025-03-01,Conferences,6129
+Ahmedabad,B002,2025-04-01,Digital,11324
+Ahmedabad,B002,2025-04-01,Field Sales,15021
+Ahmedabad,B002,2025-04-01,Email,9702
+Ahmedabad,B002,2025-04-01,Conferences,9633
+Ahmedabad,B002,2025-05-01,Digital,17902
+Ahmedabad,B002,2025-05-01,Field Sales,5216
+Ahmedabad,B002,2025-05-01,Email,6196
+Ahmedabad,B002,2025-05-01,Conferences,7334
+Ahmedabad,B002,2025-06-01,Digital,19754
+Ahmedabad,B002,2025-06-01,Field Sales,12463
+Ahmedabad,B002,2025-06-01,Email,7374
+Ahmedabad,B002,2025-06-01,Conferences,9656
+Ahmedabad,B002,2025-07-01,Digital,19542
+Ahmedabad,B002,2025-07-01,Field Sales,15416
+Ahmedabad,B002,2025-07-01,Email,8355
+Ahmedabad,B002,2025-07-01,Conferences,8610
+Ahmedabad,B002,2025-08-01,Digital,6124
+Ahmedabad,B002,2025-08-01,Field Sales,16592
+Ahmedabad,B002,2025-08-01,Email,7061
+Ahmedabad,B002,2025-08-01,Conferences,9297
+Ahmedabad,B002,2025-09-01,Digital,10225
+Ahmedabad,B002,2025-09-01,Field Sales,14313
+Ahmedabad,B002,2025-09-01,Email,14095
+Ahmedabad,B002,2025-09-01,Conferences,16989
+Ahmedabad,B002,2025-10-01,Digital,9459
+Ahmedabad,B002,2025-10-01,Field Sales,10783
+Ahmedabad,B002,2025-10-01,Email,10829
+Ahmedabad,B002,2025-10-01,Conferences,5702
+Ahmedabad,B002,2025-11-01,Digital,16064
+Ahmedabad,B002,2025-11-01,Field Sales,13032
+Ahmedabad,B002,2025-11-01,Email,12135
+Ahmedabad,B002,2025-11-01,Conferences,19932
+Ahmedabad,B002,2025-12-01,Digital,7682
+Ahmedabad,B002,2025-12-01,Field Sales,19535
+Ahmedabad,B002,2025-12-01,Email,15206
+Ahmedabad,B002,2025-12-01,Conferences,8315
+Ahmedabad,B003,2024-01-01,Digital,15178
+Ahmedabad,B003,2024-01-01,Field Sales,16336
+Ahmedabad,B003,2024-01-01,Email,10437
+Ahmedabad,B003,2024-01-01,Conferences,10174
+Ahmedabad,B003,2024-02-01,Digital,17528
+Ahmedabad,B003,2024-02-01,Field Sales,7404
+Ahmedabad,B003,2024-02-01,Email,5200
+Ahmedabad,B003,2024-02-01,Conferences,14989
+Ahmedabad,B003,2024-03-01,Digital,18599
+Ahmedabad,B003,2024-03-01,Field Sales,12513
+Ahmedabad,B003,2024-03-01,Email,7024
+Ahmedabad,B003,2024-03-01,Conferences,13088
+Ahmedabad,B003,2024-04-01,Digital,8778
+Ahmedabad,B003,2024-04-01,Field Sales,17411
+Ahmedabad,B003,2024-04-01,Email,14182
+Ahmedabad,B003,2024-04-01,Conferences,10048
+Ahmedabad,B003,2024-05-01,Digital,14368
+Ahmedabad,B003,2024-05-01,Field Sales,15007
+Ahmedabad,B003,2024-05-01,Email,15181
+Ahmedabad,B003,2024-05-01,Conferences,10493
+Ahmedabad,B003,2024-06-01,Digital,13560
+Ahmedabad,B003,2024-06-01,Field Sales,5640
+Ahmedabad,B003,2024-06-01,Email,11053
+Ahmedabad,B003,2024-06-01,Conferences,10670
+Ahmedabad,B003,2024-07-01,Digital,13020
+Ahmedabad,B003,2024-07-01,Field Sales,19251
+Ahmedabad,B003,2024-07-01,Email,19304
+Ahmedabad,B003,2024-07-01,Conferences,12249
+Ahmedabad,B003,2024-08-01,Digital,14692
+Ahmedabad,B003,2024-08-01,Field Sales,6623
+Ahmedabad,B003,2024-08-01,Email,12234
+Ahmedabad,B003,2024-08-01,Conferences,15318
+Ahmedabad,B003,2024-09-01,Digital,15242
+Ahmedabad,B003,2024-09-01,Field Sales,19451
+Ahmedabad,B003,2024-09-01,Email,11994
+Ahmedabad,B003,2024-09-01,Conferences,18620
+Ahmedabad,B003,2024-10-01,Digital,19681
+Ahmedabad,B003,2024-10-01,Field Sales,13579
+Ahmedabad,B003,2024-10-01,Email,6372
+Ahmedabad,B003,2024-10-01,Conferences,10644
+Ahmedabad,B003,2024-11-01,Digital,16471
+Ahmedabad,B003,2024-11-01,Field Sales,13710
+Ahmedabad,B003,2024-11-01,Email,19045
+Ahmedabad,B003,2024-11-01,Conferences,17239
+Ahmedabad,B003,2024-12-01,Digital,5948
+Ahmedabad,B003,2024-12-01,Field Sales,17919
+Ahmedabad,B003,2024-12-01,Email,10360
+Ahmedabad,B003,2024-12-01,Conferences,17283
+Ahmedabad,B003,2025-01-01,Digital,12617
+Ahmedabad,B003,2025-01-01,Field Sales,11832
+Ahmedabad,B003,2025-01-01,Email,6086
+Ahmedabad,B003,2025-01-01,Conferences,6782
+Ahmedabad,B003,2025-02-01,Digital,13930
+Ahmedabad,B003,2025-02-01,Field Sales,13538
+Ahmedabad,B003,2025-02-01,Email,13324
+Ahmedabad,B003,2025-02-01,Conferences,7346
+Ahmedabad,B003,2025-03-01,Digital,12649
+Ahmedabad,B003,2025-03-01,Field Sales,5914
+Ahmedabad,B003,2025-03-01,Email,7162
+Ahmedabad,B003,2025-03-01,Conferences,12480
+Ahmedabad,B003,2025-04-01,Digital,14254
+Ahmedabad,B003,2025-04-01,Field Sales,14831
+Ahmedabad,B003,2025-04-01,Email,19730
+Ahmedabad,B003,2025-04-01,Conferences,17813
+Ahmedabad,B003,2025-05-01,Digital,10697
+Ahmedabad,B003,2025-05-01,Field Sales,16743
+Ahmedabad,B003,2025-05-01,Email,6434
+Ahmedabad,B003,2025-05-01,Conferences,17859
+Ahmedabad,B003,2025-06-01,Digital,10800
+Ahmedabad,B003,2025-06-01,Field Sales,16401
+Ahmedabad,B003,2025-06-01,Email,19560
+Ahmedabad,B003,2025-06-01,Conferences,15549
+Ahmedabad,B003,2025-07-01,Digital,18804
+Ahmedabad,B003,2025-07-01,Field Sales,5152
+Ahmedabad,B003,2025-07-01,Email,7558
+Ahmedabad,B003,2025-07-01,Conferences,14392
+Ahmedabad,B003,2025-08-01,Digital,13109
+Ahmedabad,B003,2025-08-01,Field Sales,6807
+Ahmedabad,B003,2025-08-01,Email,15776
+Ahmedabad,B003,2025-08-01,Conferences,5880
+Ahmedabad,B003,2025-09-01,Digital,19862
+Ahmedabad,B003,2025-09-01,Field Sales,7346
+Ahmedabad,B003,2025-09-01,Email,11682
+Ahmedabad,B003,2025-09-01,Conferences,17350
+Ahmedabad,B003,2025-10-01,Digital,12711
+Ahmedabad,B003,2025-10-01,Field Sales,16158
+Ahmedabad,B003,2025-10-01,Email,15555
+Ahmedabad,B003,2025-10-01,Conferences,19232
+Ahmedabad,B003,2025-11-01,Digital,11959
+Ahmedabad,B003,2025-11-01,Field Sales,19685
+Ahmedabad,B003,2025-11-01,Email,12751
+Ahmedabad,B003,2025-11-01,Conferences,18400
+Ahmedabad,B003,2025-12-01,Digital,15990
+Ahmedabad,B003,2025-12-01,Field Sales,6994
+Ahmedabad,B003,2025-12-01,Email,14655
+Ahmedabad,B003,2025-12-01,Conferences,18176
+Ahmedabad,B004,2024-01-01,Digital,6925
+Ahmedabad,B004,2024-01-01,Field Sales,17580
+Ahmedabad,B004,2024-01-01,Email,6581
+Ahmedabad,B004,2024-01-01,Conferences,18067
+Ahmedabad,B004,2024-02-01,Digital,16834
+Ahmedabad,B004,2024-02-01,Field Sales,7275
+Ahmedabad,B004,2024-02-01,Email,15897
+Ahmedabad,B004,2024-02-01,Conferences,6751
+Ahmedabad,B004,2024-03-01,Digital,13521
+Ahmedabad,B004,2024-03-01,Field Sales,18858
+Ahmedabad,B004,2024-03-01,Email,8089
+Ahmedabad,B004,2024-03-01,Conferences,7607
+Ahmedabad,B004,2024-04-01,Digital,11343
+Ahmedabad,B004,2024-04-01,Field Sales,10529
+Ahmedabad,B004,2024-04-01,Email,5727
+Ahmedabad,B004,2024-04-01,Conferences,11840
+Ahmedabad,B004,2024-05-01,Digital,8893
+Ahmedabad,B004,2024-05-01,Field Sales,6866
+Ahmedabad,B004,2024-05-01,Email,9140
+Ahmedabad,B004,2024-05-01,Conferences,5309
+Ahmedabad,B004,2024-06-01,Digital,18726
+Ahmedabad,B004,2024-06-01,Field Sales,19912
+Ahmedabad,B004,2024-06-01,Email,10514
+Ahmedabad,B004,2024-06-01,Conferences,18150
+Ahmedabad,B004,2024-07-01,Digital,11920
+Ahmedabad,B004,2024-07-01,Field Sales,18685
+Ahmedabad,B004,2024-07-01,Email,7597
+Ahmedabad,B004,2024-07-01,Conferences,9268
+Ahmedabad,B004,2024-08-01,Digital,16098
+Ahmedabad,B004,2024-08-01,Field Sales,8301
+Ahmedabad,B004,2024-08-01,Email,17353
+Ahmedabad,B004,2024-08-01,Conferences,11388
+Ahmedabad,B004,2024-09-01,Digital,11058
+Ahmedabad,B004,2024-09-01,Field Sales,11800
+Ahmedabad,B004,2024-09-01,Email,16968
+Ahmedabad,B004,2024-09-01,Conferences,5083
+Ahmedabad,B004,2024-10-01,Digital,16261
+Ahmedabad,B004,2024-10-01,Field Sales,16689
+Ahmedabad,B004,2024-10-01,Email,17318
+Ahmedabad,B004,2024-10-01,Conferences,19951
+Ahmedabad,B004,2024-11-01,Digital,16734
+Ahmedabad,B004,2024-11-01,Field Sales,12930
+Ahmedabad,B004,2024-11-01,Email,11992
+Ahmedabad,B004,2024-11-01,Conferences,10824
+Ahmedabad,B004,2024-12-01,Digital,17408
+Ahmedabad,B004,2024-12-01,Field Sales,10891
+Ahmedabad,B004,2024-12-01,Email,13590
+Ahmedabad,B004,2024-12-01,Conferences,6441
+Ahmedabad,B004,2025-01-01,Digital,9760
+Ahmedabad,B004,2025-01-01,Field Sales,8992
+Ahmedabad,B004,2025-01-01,Email,11525
+Ahmedabad,B004,2025-01-01,Conferences,12532
+Ahmedabad,B004,2025-02-01,Digital,15748
+Ahmedabad,B004,2025-02-01,Field Sales,11478
+Ahmedabad,B004,2025-02-01,Email,7255
+Ahmedabad,B004,2025-02-01,Conferences,13176
+Ahmedabad,B004,2025-03-01,Digital,5820
+Ahmedabad,B004,2025-03-01,Field Sales,17736
+Ahmedabad,B004,2025-03-01,Email,16559
+Ahmedabad,B004,2025-03-01,Conferences,8378
+Ahmedabad,B004,2025-04-01,Digital,8948
+Ahmedabad,B004,2025-04-01,Field Sales,5414
+Ahmedabad,B004,2025-04-01,Email,10466
+Ahmedabad,B004,2025-04-01,Conferences,5573
+Ahmedabad,B004,2025-05-01,Digital,19046
+Ahmedabad,B004,2025-05-01,Field Sales,7012
+Ahmedabad,B004,2025-05-01,Email,14891
+Ahmedabad,B004,2025-05-01,Conferences,13557
+Ahmedabad,B004,2025-06-01,Digital,8553
+Ahmedabad,B004,2025-06-01,Field Sales,17123
+Ahmedabad,B004,2025-06-01,Email,6633
+Ahmedabad,B004,2025-06-01,Conferences,18302
+Ahmedabad,B004,2025-07-01,Digital,16105
+Ahmedabad,B004,2025-07-01,Field Sales,14527
+Ahmedabad,B004,2025-07-01,Email,18195
+Ahmedabad,B004,2025-07-01,Conferences,11047
+Ahmedabad,B004,2025-08-01,Digital,9224
+Ahmedabad,B004,2025-08-01,Field Sales,7317
+Ahmedabad,B004,2025-08-01,Email,18866
+Ahmedabad,B004,2025-08-01,Conferences,11021
+Ahmedabad,B004,2025-09-01,Digital,17441
+Ahmedabad,B004,2025-09-01,Field Sales,9986
+Ahmedabad,B004,2025-09-01,Email,19325
+Ahmedabad,B004,2025-09-01,Conferences,18051
+Ahmedabad,B004,2025-10-01,Digital,9620
+Ahmedabad,B004,2025-10-01,Field Sales,12301
+Ahmedabad,B004,2025-10-01,Email,16910
+Ahmedabad,B004,2025-10-01,Conferences,8393
+Ahmedabad,B004,2025-11-01,Digital,5355
+Ahmedabad,B004,2025-11-01,Field Sales,9332
+Ahmedabad,B004,2025-11-01,Email,13859
+Ahmedabad,B004,2025-11-01,Conferences,7047
+Ahmedabad,B004,2025-12-01,Digital,10001
+Ahmedabad,B004,2025-12-01,Field Sales,18779
+Ahmedabad,B004,2025-12-01,Email,6126
+Ahmedabad,B004,2025-12-01,Conferences,5755
+Ahmedabad,B005,2024-01-01,Digital,11358
+Ahmedabad,B005,2024-01-01,Field Sales,5192
+Ahmedabad,B005,2024-01-01,Email,5417
+Ahmedabad,B005,2024-01-01,Conferences,7745
+Ahmedabad,B005,2024-02-01,Digital,6533
+Ahmedabad,B005,2024-02-01,Field Sales,17163
+Ahmedabad,B005,2024-02-01,Email,6840
+Ahmedabad,B005,2024-02-01,Conferences,12852
+Ahmedabad,B005,2024-03-01,Digital,15579
+Ahmedabad,B005,2024-03-01,Field Sales,14388
+Ahmedabad,B005,2024-03-01,Email,14808
+Ahmedabad,B005,2024-03-01,Conferences,10366
+Ahmedabad,B005,2024-04-01,Digital,18333
+Ahmedabad,B005,2024-04-01,Field Sales,6030
+Ahmedabad,B005,2024-04-01,Email,6609
+Ahmedabad,B005,2024-04-01,Conferences,17843
+Ahmedabad,B005,2024-05-01,Digital,6025
+Ahmedabad,B005,2024-05-01,Field Sales,7878
+Ahmedabad,B005,2024-05-01,Email,7597
+Ahmedabad,B005,2024-05-01,Conferences,5495
+Ahmedabad,B005,2024-06-01,Digital,6755
+Ahmedabad,B005,2024-06-01,Field Sales,13591
+Ahmedabad,B005,2024-06-01,Email,14918
+Ahmedabad,B005,2024-06-01,Conferences,6249
+Ahmedabad,B005,2024-07-01,Digital,19136
+Ahmedabad,B005,2024-07-01,Field Sales,6436
+Ahmedabad,B005,2024-07-01,Email,15305
+Ahmedabad,B005,2024-07-01,Conferences,17006
+Ahmedabad,B005,2024-08-01,Digital,12812
+Ahmedabad,B005,2024-08-01,Field Sales,12374
+Ahmedabad,B005,2024-08-01,Email,6635
+Ahmedabad,B005,2024-08-01,Conferences,8622
+Ahmedabad,B005,2024-09-01,Digital,17759
+Ahmedabad,B005,2024-09-01,Field Sales,10229
+Ahmedabad,B005,2024-09-01,Email,5516
+Ahmedabad,B005,2024-09-01,Conferences,15939
+Ahmedabad,B005,2024-10-01,Digital,15255
+Ahmedabad,B005,2024-10-01,Field Sales,5995
+Ahmedabad,B005,2024-10-01,Email,5766
+Ahmedabad,B005,2024-10-01,Conferences,6747
+Ahmedabad,B005,2024-11-01,Digital,5763
+Ahmedabad,B005,2024-11-01,Field Sales,14244
+Ahmedabad,B005,2024-11-01,Email,6989
+Ahmedabad,B005,2024-11-01,Conferences,14105
+Ahmedabad,B005,2024-12-01,Digital,7642
+Ahmedabad,B005,2024-12-01,Field Sales,19587
+Ahmedabad,B005,2024-12-01,Email,15889
+Ahmedabad,B005,2024-12-01,Conferences,10618
+Ahmedabad,B005,2025-01-01,Digital,11431
+Ahmedabad,B005,2025-01-01,Field Sales,5976
+Ahmedabad,B005,2025-01-01,Email,5823
+Ahmedabad,B005,2025-01-01,Conferences,13063
+Ahmedabad,B005,2025-02-01,Digital,5341
+Ahmedabad,B005,2025-02-01,Field Sales,14575
+Ahmedabad,B005,2025-02-01,Email,10736
+Ahmedabad,B005,2025-02-01,Conferences,7094
+Ahmedabad,B005,2025-03-01,Digital,13035
+Ahmedabad,B005,2025-03-01,Field Sales,13293
+Ahmedabad,B005,2025-03-01,Email,16195
+Ahmedabad,B005,2025-03-01,Conferences,7966
+Ahmedabad,B005,2025-04-01,Digital,13211
+Ahmedabad,B005,2025-04-01,Field Sales,17671
+Ahmedabad,B005,2025-04-01,Email,9050
+Ahmedabad,B005,2025-04-01,Conferences,17528
+Ahmedabad,B005,2025-05-01,Digital,15851
+Ahmedabad,B005,2025-05-01,Field Sales,11444
+Ahmedabad,B005,2025-05-01,Email,18248
+Ahmedabad,B005,2025-05-01,Conferences,19502
+Ahmedabad,B005,2025-06-01,Digital,8552
+Ahmedabad,B005,2025-06-01,Field Sales,19697
+Ahmedabad,B005,2025-06-01,Email,5036
+Ahmedabad,B005,2025-06-01,Conferences,6938
+Ahmedabad,B005,2025-07-01,Digital,5647
+Ahmedabad,B005,2025-07-01,Field Sales,10516
+Ahmedabad,B005,2025-07-01,Email,19055
+Ahmedabad,B005,2025-07-01,Conferences,14005
+Ahmedabad,B005,2025-08-01,Digital,14249
+Ahmedabad,B005,2025-08-01,Field Sales,6272
+Ahmedabad,B005,2025-08-01,Email,12742
+Ahmedabad,B005,2025-08-01,Conferences,10740
+Ahmedabad,B005,2025-09-01,Digital,12191
+Ahmedabad,B005,2025-09-01,Field Sales,8917
+Ahmedabad,B005,2025-09-01,Email,8023
+Ahmedabad,B005,2025-09-01,Conferences,19281
+Ahmedabad,B005,2025-10-01,Digital,13376
+Ahmedabad,B005,2025-10-01,Field Sales,11174
+Ahmedabad,B005,2025-10-01,Email,6107
+Ahmedabad,B005,2025-10-01,Conferences,16440
+Ahmedabad,B005,2025-11-01,Digital,12089
+Ahmedabad,B005,2025-11-01,Field Sales,10800
+Ahmedabad,B005,2025-11-01,Email,15004
+Ahmedabad,B005,2025-11-01,Conferences,6977
+Ahmedabad,B005,2025-12-01,Digital,12998
+Ahmedabad,B005,2025-12-01,Field Sales,17948
+Ahmedabad,B005,2025-12-01,Email,11960
+Ahmedabad,B005,2025-12-01,Conferences,5006
+Jaipur,B001,2024-01-01,Digital,8449
+Jaipur,B001,2024-01-01,Field Sales,5839
+Jaipur,B001,2024-01-01,Email,12503
+Jaipur,B001,2024-01-01,Conferences,10466
+Jaipur,B001,2024-02-01,Digital,6986
+Jaipur,B001,2024-02-01,Field Sales,15304
+Jaipur,B001,2024-02-01,Email,7649
+Jaipur,B001,2024-02-01,Conferences,10125
+Jaipur,B001,2024-03-01,Digital,19816
+Jaipur,B001,2024-03-01,Field Sales,5994
+Jaipur,B001,2024-03-01,Email,8715
+Jaipur,B001,2024-03-01,Conferences,9767
+Jaipur,B001,2024-04-01,Digital,12631
+Jaipur,B001,2024-04-01,Field Sales,8674
+Jaipur,B001,2024-04-01,Email,19551
+Jaipur,B001,2024-04-01,Conferences,5081
+Jaipur,B001,2024-05-01,Digital,19221
+Jaipur,B001,2024-05-01,Field Sales,13022
+Jaipur,B001,2024-05-01,Email,5574
+Jaipur,B001,2024-05-01,Conferences,6749
+Jaipur,B001,2024-06-01,Digital,6545
+Jaipur,B001,2024-06-01,Field Sales,9312
+Jaipur,B001,2024-06-01,Email,9996
+Jaipur,B001,2024-06-01,Conferences,14618
+Jaipur,B001,2024-07-01,Digital,9668
+Jaipur,B001,2024-07-01,Field Sales,15877
+Jaipur,B001,2024-07-01,Email,9407
+Jaipur,B001,2024-07-01,Conferences,8952
+Jaipur,B001,2024-08-01,Digital,9130
+Jaipur,B001,2024-08-01,Field Sales,9938
+Jaipur,B001,2024-08-01,Email,17566
+Jaipur,B001,2024-08-01,Conferences,8703
+Jaipur,B001,2024-09-01,Digital,9099
+Jaipur,B001,2024-09-01,Field Sales,19354
+Jaipur,B001,2024-09-01,Email,14806
+Jaipur,B001,2024-09-01,Conferences,7857
+Jaipur,B001,2024-10-01,Digital,18023
+Jaipur,B001,2024-10-01,Field Sales,7747
+Jaipur,B001,2024-10-01,Email,7431
+Jaipur,B001,2024-10-01,Conferences,11675
+Jaipur,B001,2024-11-01,Digital,15369
+Jaipur,B001,2024-11-01,Field Sales,7839
+Jaipur,B001,2024-11-01,Email,16300
+Jaipur,B001,2024-11-01,Conferences,7350
+Jaipur,B001,2024-12-01,Digital,16727
+Jaipur,B001,2024-12-01,Field Sales,6438
+Jaipur,B001,2024-12-01,Email,11966
+Jaipur,B001,2024-12-01,Conferences,14603
+Jaipur,B001,2025-01-01,Digital,8983
+Jaipur,B001,2025-01-01,Field Sales,14181
+Jaipur,B001,2025-01-01,Email,15330
+Jaipur,B001,2025-01-01,Conferences,14753
+Jaipur,B001,2025-02-01,Digital,10953
+Jaipur,B001,2025-02-01,Field Sales,16600
+Jaipur,B001,2025-02-01,Email,15975
+Jaipur,B001,2025-02-01,Conferences,9895
+Jaipur,B001,2025-03-01,Digital,16002
+Jaipur,B001,2025-03-01,Field Sales,18777
+Jaipur,B001,2025-03-01,Email,17251
+Jaipur,B001,2025-03-01,Conferences,15998
+Jaipur,B001,2025-04-01,Digital,16498
+Jaipur,B001,2025-04-01,Field Sales,17071
+Jaipur,B001,2025-04-01,Email,9337
+Jaipur,B001,2025-04-01,Conferences,15815
+Jaipur,B001,2025-05-01,Digital,7991
+Jaipur,B001,2025-05-01,Field Sales,10377
+Jaipur,B001,2025-05-01,Email,19018
+Jaipur,B001,2025-05-01,Conferences,9245
+Jaipur,B001,2025-06-01,Digital,17655
+Jaipur,B001,2025-06-01,Field Sales,11338
+Jaipur,B001,2025-06-01,Email,8148
+Jaipur,B001,2025-06-01,Conferences,6455
+Jaipur,B001,2025-07-01,Digital,13223
+Jaipur,B001,2025-07-01,Field Sales,11769
+Jaipur,B001,2025-07-01,Email,12670
+Jaipur,B001,2025-07-01,Conferences,5647
+Jaipur,B001,2025-08-01,Digital,9022
+Jaipur,B001,2025-08-01,Field Sales,5059
+Jaipur,B001,2025-08-01,Email,9537
+Jaipur,B001,2025-08-01,Conferences,18973
+Jaipur,B001,2025-09-01,Digital,7284
+Jaipur,B001,2025-09-01,Field Sales,15340
+Jaipur,B001,2025-09-01,Email,5086
+Jaipur,B001,2025-09-01,Conferences,13428
+Jaipur,B001,2025-10-01,Digital,18814
+Jaipur,B001,2025-10-01,Field Sales,10116
+Jaipur,B001,2025-10-01,Email,7957
+Jaipur,B001,2025-10-01,Conferences,13558
+Jaipur,B001,2025-11-01,Digital,9184
+Jaipur,B001,2025-11-01,Field Sales,18374
+Jaipur,B001,2025-11-01,Email,17735
+Jaipur,B001,2025-11-01,Conferences,14786
+Jaipur,B001,2025-12-01,Digital,14586
+Jaipur,B001,2025-12-01,Field Sales,14037
+Jaipur,B001,2025-12-01,Email,16030
+Jaipur,B001,2025-12-01,Conferences,11903
+Jaipur,B002,2024-01-01,Digital,19547
+Jaipur,B002,2024-01-01,Field Sales,10185
+Jaipur,B002,2024-01-01,Email,5134
+Jaipur,B002,2024-01-01,Conferences,15478
+Jaipur,B002,2024-02-01,Digital,14934
+Jaipur,B002,2024-02-01,Field Sales,19715
+Jaipur,B002,2024-02-01,Email,10930
+Jaipur,B002,2024-02-01,Conferences,11371
+Jaipur,B002,2024-03-01,Digital,13430
+Jaipur,B002,2024-03-01,Field Sales,10883
+Jaipur,B002,2024-03-01,Email,16773
+Jaipur,B002,2024-03-01,Conferences,11422
+Jaipur,B002,2024-04-01,Digital,16755
+Jaipur,B002,2024-04-01,Field Sales,11383
+Jaipur,B002,2024-04-01,Email,8376
+Jaipur,B002,2024-04-01,Conferences,19860
+Jaipur,B002,2024-05-01,Digital,12897
+Jaipur,B002,2024-05-01,Field Sales,15602
+Jaipur,B002,2024-05-01,Email,13869
+Jaipur,B002,2024-05-01,Conferences,10388
+Jaipur,B002,2024-06-01,Digital,19583
+Jaipur,B002,2024-06-01,Field Sales,10572
+Jaipur,B002,2024-06-01,Email,19897
+Jaipur,B002,2024-06-01,Conferences,11462
+Jaipur,B002,2024-07-01,Digital,5339
+Jaipur,B002,2024-07-01,Field Sales,5550
+Jaipur,B002,2024-07-01,Email,19605
+Jaipur,B002,2024-07-01,Conferences,12917
+Jaipur,B002,2024-08-01,Digital,10814
+Jaipur,B002,2024-08-01,Field Sales,17171
+Jaipur,B002,2024-08-01,Email,14257
+Jaipur,B002,2024-08-01,Conferences,14909
+Jaipur,B002,2024-09-01,Digital,15282
+Jaipur,B002,2024-09-01,Field Sales,7976
+Jaipur,B002,2024-09-01,Email,6324
+Jaipur,B002,2024-09-01,Conferences,15921
+Jaipur,B002,2024-10-01,Digital,5327
+Jaipur,B002,2024-10-01,Field Sales,15792
+Jaipur,B002,2024-10-01,Email,6949
+Jaipur,B002,2024-10-01,Conferences,8938
+Jaipur,B002,2024-11-01,Digital,15617
+Jaipur,B002,2024-11-01,Field Sales,14343
+Jaipur,B002,2024-11-01,Email,16723
+Jaipur,B002,2024-11-01,Conferences,14164
+Jaipur,B002,2024-12-01,Digital,5717
+Jaipur,B002,2024-12-01,Field Sales,17597
+Jaipur,B002,2024-12-01,Email,8236
+Jaipur,B002,2024-12-01,Conferences,7041
+Jaipur,B002,2025-01-01,Digital,18178
+Jaipur,B002,2025-01-01,Field Sales,7922
+Jaipur,B002,2025-01-01,Email,13041
+Jaipur,B002,2025-01-01,Conferences,12290
+Jaipur,B002,2025-02-01,Digital,16543
+Jaipur,B002,2025-02-01,Field Sales,5662
+Jaipur,B002,2025-02-01,Email,6600
+Jaipur,B002,2025-02-01,Conferences,11234
+Jaipur,B002,2025-03-01,Digital,12099
+Jaipur,B002,2025-03-01,Field Sales,16824
+Jaipur,B002,2025-03-01,Email,14086
+Jaipur,B002,2025-03-01,Conferences,7230
+Jaipur,B002,2025-04-01,Digital,19684
+Jaipur,B002,2025-04-01,Field Sales,11899
+Jaipur,B002,2025-04-01,Email,19469
+Jaipur,B002,2025-04-01,Conferences,19847
+Jaipur,B002,2025-05-01,Digital,5775
+Jaipur,B002,2025-05-01,Field Sales,12589
+Jaipur,B002,2025-05-01,Email,11330
+Jaipur,B002,2025-05-01,Conferences,12475
+Jaipur,B002,2025-06-01,Digital,9649
+Jaipur,B002,2025-06-01,Field Sales,13382
+Jaipur,B002,2025-06-01,Email,12383
+Jaipur,B002,2025-06-01,Conferences,7790
+Jaipur,B002,2025-07-01,Digital,9327
+Jaipur,B002,2025-07-01,Field Sales,7207
+Jaipur,B002,2025-07-01,Email,17654
+Jaipur,B002,2025-07-01,Conferences,15160
+Jaipur,B002,2025-08-01,Digital,10813
+Jaipur,B002,2025-08-01,Field Sales,10936
+Jaipur,B002,2025-08-01,Email,6186
+Jaipur,B002,2025-08-01,Conferences,9348
+Jaipur,B002,2025-09-01,Digital,18867
+Jaipur,B002,2025-09-01,Field Sales,5470
+Jaipur,B002,2025-09-01,Email,7191
+Jaipur,B002,2025-09-01,Conferences,17691
+Jaipur,B002,2025-10-01,Digital,12805
+Jaipur,B002,2025-10-01,Field Sales,5484
+Jaipur,B002,2025-10-01,Email,12346
+Jaipur,B002,2025-10-01,Conferences,16250
+Jaipur,B002,2025-11-01,Digital,10176
+Jaipur,B002,2025-11-01,Field Sales,10730
+Jaipur,B002,2025-11-01,Email,14470
+Jaipur,B002,2025-11-01,Conferences,13980
+Jaipur,B002,2025-12-01,Digital,18544
+Jaipur,B002,2025-12-01,Field Sales,8715
+Jaipur,B002,2025-12-01,Email,9141
+Jaipur,B002,2025-12-01,Conferences,7331
+Jaipur,B003,2024-01-01,Digital,14974
+Jaipur,B003,2024-01-01,Field Sales,13001
+Jaipur,B003,2024-01-01,Email,10204
+Jaipur,B003,2024-01-01,Conferences,15434
+Jaipur,B003,2024-02-01,Digital,10650
+Jaipur,B003,2024-02-01,Field Sales,7932
+Jaipur,B003,2024-02-01,Email,13098
+Jaipur,B003,2024-02-01,Conferences,11545
+Jaipur,B003,2024-03-01,Digital,11081
+Jaipur,B003,2024-03-01,Field Sales,11670
+Jaipur,B003,2024-03-01,Email,18713
+Jaipur,B003,2024-03-01,Conferences,8239
+Jaipur,B003,2024-04-01,Digital,9137
+Jaipur,B003,2024-04-01,Field Sales,13476
+Jaipur,B003,2024-04-01,Email,5700
+Jaipur,B003,2024-04-01,Conferences,7189
+Jaipur,B003,2024-05-01,Digital,13495
+Jaipur,B003,2024-05-01,Field Sales,12646
+Jaipur,B003,2024-05-01,Email,14792
+Jaipur,B003,2024-05-01,Conferences,6701
+Jaipur,B003,2024-06-01,Digital,17808
+Jaipur,B003,2024-06-01,Field Sales,12283
+Jaipur,B003,2024-06-01,Email,7325
+Jaipur,B003,2024-06-01,Conferences,9674
+Jaipur,B003,2024-07-01,Digital,8412
+Jaipur,B003,2024-07-01,Field Sales,11784
+Jaipur,B003,2024-07-01,Email,12041
+Jaipur,B003,2024-07-01,Conferences,11506
+Jaipur,B003,2024-08-01,Digital,11915
+Jaipur,B003,2024-08-01,Field Sales,18619
+Jaipur,B003,2024-08-01,Email,19388
+Jaipur,B003,2024-08-01,Conferences,12349
+Jaipur,B003,2024-09-01,Digital,19446
+Jaipur,B003,2024-09-01,Field Sales,17278
+Jaipur,B003,2024-09-01,Email,17300
+Jaipur,B003,2024-09-01,Conferences,8385
+Jaipur,B003,2024-10-01,Digital,11576
+Jaipur,B003,2024-10-01,Field Sales,10281
+Jaipur,B003,2024-10-01,Email,6446
+Jaipur,B003,2024-10-01,Conferences,6126
+Jaipur,B003,2024-11-01,Digital,14337
+Jaipur,B003,2024-11-01,Field Sales,11311
+Jaipur,B003,2024-11-01,Email,17386
+Jaipur,B003,2024-11-01,Conferences,15031
+Jaipur,B003,2024-12-01,Digital,6277
+Jaipur,B003,2024-12-01,Field Sales,17573
+Jaipur,B003,2024-12-01,Email,12441
+Jaipur,B003,2024-12-01,Conferences,13489
+Jaipur,B003,2025-01-01,Digital,19486
+Jaipur,B003,2025-01-01,Field Sales,14601
+Jaipur,B003,2025-01-01,Email,5334
+Jaipur,B003,2025-01-01,Conferences,7659
+Jaipur,B003,2025-02-01,Digital,11395
+Jaipur,B003,2025-02-01,Field Sales,5558
+Jaipur,B003,2025-02-01,Email,7512
+Jaipur,B003,2025-02-01,Conferences,16876
+Jaipur,B003,2025-03-01,Digital,7141
+Jaipur,B003,2025-03-01,Field Sales,7505
+Jaipur,B003,2025-03-01,Email,12570
+Jaipur,B003,2025-03-01,Conferences,6367
+Jaipur,B003,2025-04-01,Digital,8835
+Jaipur,B003,2025-04-01,Field Sales,19064
+Jaipur,B003,2025-04-01,Email,14472
+Jaipur,B003,2025-04-01,Conferences,19453
+Jaipur,B003,2025-05-01,Digital,10314
+Jaipur,B003,2025-05-01,Field Sales,14244
+Jaipur,B003,2025-05-01,Email,8578
+Jaipur,B003,2025-05-01,Conferences,10679
+Jaipur,B003,2025-06-01,Digital,7620
+Jaipur,B003,2025-06-01,Field Sales,17499
+Jaipur,B003,2025-06-01,Email,7760
+Jaipur,B003,2025-06-01,Conferences,8071
+Jaipur,B003,2025-07-01,Digital,11957
+Jaipur,B003,2025-07-01,Field Sales,11441
+Jaipur,B003,2025-07-01,Email,9707
+Jaipur,B003,2025-07-01,Conferences,10355
+Jaipur,B003,2025-08-01,Digital,9425
+Jaipur,B003,2025-08-01,Field Sales,18691
+Jaipur,B003,2025-08-01,Email,13706
+Jaipur,B003,2025-08-01,Conferences,18797
+Jaipur,B003,2025-09-01,Digital,19803
+Jaipur,B003,2025-09-01,Field Sales,14763
+Jaipur,B003,2025-09-01,Email,17385
+Jaipur,B003,2025-09-01,Conferences,6661
+Jaipur,B003,2025-10-01,Digital,19242
+Jaipur,B003,2025-10-01,Field Sales,12233
+Jaipur,B003,2025-10-01,Email,15702
+Jaipur,B003,2025-10-01,Conferences,8680
+Jaipur,B003,2025-11-01,Digital,6432
+Jaipur,B003,2025-11-01,Field Sales,18274
+Jaipur,B003,2025-11-01,Email,11742
+Jaipur,B003,2025-11-01,Conferences,7076
+Jaipur,B003,2025-12-01,Digital,14877
+Jaipur,B003,2025-12-01,Field Sales,5814
+Jaipur,B003,2025-12-01,Email,11757
+Jaipur,B003,2025-12-01,Conferences,15567
+Jaipur,B004,2024-01-01,Digital,15807
+Jaipur,B004,2024-01-01,Field Sales,11799
+Jaipur,B004,2024-01-01,Email,10549
+Jaipur,B004,2024-01-01,Conferences,17576
+Jaipur,B004,2024-02-01,Digital,7771
+Jaipur,B004,2024-02-01,Field Sales,6119
+Jaipur,B004,2024-02-01,Email,7352
+Jaipur,B004,2024-02-01,Conferences,17016
+Jaipur,B004,2024-03-01,Digital,12049
+Jaipur,B004,2024-03-01,Field Sales,5560
+Jaipur,B004,2024-03-01,Email,7531
+Jaipur,B004,2024-03-01,Conferences,5421
+Jaipur,B004,2024-04-01,Digital,17217
+Jaipur,B004,2024-04-01,Field Sales,11920
+Jaipur,B004,2024-04-01,Email,6020
+Jaipur,B004,2024-04-01,Conferences,8319
+Jaipur,B004,2024-05-01,Digital,14247
+Jaipur,B004,2024-05-01,Field Sales,13906
+Jaipur,B004,2024-05-01,Email,17290
+Jaipur,B004,2024-05-01,Conferences,5387
+Jaipur,B004,2024-06-01,Digital,6041
+Jaipur,B004,2024-06-01,Field Sales,5530
+Jaipur,B004,2024-06-01,Email,10911
+Jaipur,B004,2024-06-01,Conferences,15907
+Jaipur,B004,2024-07-01,Digital,14945
+Jaipur,B004,2024-07-01,Field Sales,8152
+Jaipur,B004,2024-07-01,Email,14859
+Jaipur,B004,2024-07-01,Conferences,14846
+Jaipur,B004,2024-08-01,Digital,7871
+Jaipur,B004,2024-08-01,Field Sales,16249
+Jaipur,B004,2024-08-01,Email,11334
+Jaipur,B004,2024-08-01,Conferences,5890
+Jaipur,B004,2024-09-01,Digital,10859
+Jaipur,B004,2024-09-01,Field Sales,16547
+Jaipur,B004,2024-09-01,Email,15443
+Jaipur,B004,2024-09-01,Conferences,9026
+Jaipur,B004,2024-10-01,Digital,16354
+Jaipur,B004,2024-10-01,Field Sales,10843
+Jaipur,B004,2024-10-01,Email,11904
+Jaipur,B004,2024-10-01,Conferences,6299
+Jaipur,B004,2024-11-01,Digital,19956
+Jaipur,B004,2024-11-01,Field Sales,17580
+Jaipur,B004,2024-11-01,Email,7924
+Jaipur,B004,2024-11-01,Conferences,13411
+Jaipur,B004,2024-12-01,Digital,16706
+Jaipur,B004,2024-12-01,Field Sales,12570
+Jaipur,B004,2024-12-01,Email,8162
+Jaipur,B004,2024-12-01,Conferences,19529
+Jaipur,B004,2025-01-01,Digital,9032
+Jaipur,B004,2025-01-01,Field Sales,10017
+Jaipur,B004,2025-01-01,Email,10574
+Jaipur,B004,2025-01-01,Conferences,18362
+Jaipur,B004,2025-02-01,Digital,12500
+Jaipur,B004,2025-02-01,Field Sales,15796
+Jaipur,B004,2025-02-01,Email,18519
+Jaipur,B004,2025-02-01,Conferences,18928
+Jaipur,B004,2025-03-01,Digital,17847
+Jaipur,B004,2025-03-01,Field Sales,18617
+Jaipur,B004,2025-03-01,Email,19224
+Jaipur,B004,2025-03-01,Conferences,19866
+Jaipur,B004,2025-04-01,Digital,14647
+Jaipur,B004,2025-04-01,Field Sales,6975
+Jaipur,B004,2025-04-01,Email,6699
+Jaipur,B004,2025-04-01,Conferences,16941
+Jaipur,B004,2025-05-01,Digital,9742
+Jaipur,B004,2025-05-01,Field Sales,17068
+Jaipur,B004,2025-05-01,Email,19021
+Jaipur,B004,2025-05-01,Conferences,14666
+Jaipur,B004,2025-06-01,Digital,16465
+Jaipur,B004,2025-06-01,Field Sales,9183
+Jaipur,B004,2025-06-01,Email,11518
+Jaipur,B004,2025-06-01,Conferences,19478
+Jaipur,B004,2025-07-01,Digital,17253
+Jaipur,B004,2025-07-01,Field Sales,8066
+Jaipur,B004,2025-07-01,Email,19045
+Jaipur,B004,2025-07-01,Conferences,12494
+Jaipur,B004,2025-08-01,Digital,17658
+Jaipur,B004,2025-08-01,Field Sales,12822
+Jaipur,B004,2025-08-01,Email,14059
+Jaipur,B004,2025-08-01,Conferences,7427
+Jaipur,B004,2025-09-01,Digital,10080
+Jaipur,B004,2025-09-01,Field Sales,15838
+Jaipur,B004,2025-09-01,Email,17636
+Jaipur,B004,2025-09-01,Conferences,6333
+Jaipur,B004,2025-10-01,Digital,6153
+Jaipur,B004,2025-10-01,Field Sales,15397
+Jaipur,B004,2025-10-01,Email,11706
+Jaipur,B004,2025-10-01,Conferences,17730
+Jaipur,B004,2025-11-01,Digital,6023
+Jaipur,B004,2025-11-01,Field Sales,10241
+Jaipur,B004,2025-11-01,Email,5531
+Jaipur,B004,2025-11-01,Conferences,15642
+Jaipur,B004,2025-12-01,Digital,17868
+Jaipur,B004,2025-12-01,Field Sales,7351
+Jaipur,B004,2025-12-01,Email,9859
+Jaipur,B004,2025-12-01,Conferences,17690
+Jaipur,B005,2024-01-01,Digital,5621
+Jaipur,B005,2024-01-01,Field Sales,19281
+Jaipur,B005,2024-01-01,Email,18305
+Jaipur,B005,2024-01-01,Conferences,7290
+Jaipur,B005,2024-02-01,Digital,7084
+Jaipur,B005,2024-02-01,Field Sales,15378
+Jaipur,B005,2024-02-01,Email,5151
+Jaipur,B005,2024-02-01,Conferences,12587
+Jaipur,B005,2024-03-01,Digital,5988
+Jaipur,B005,2024-03-01,Field Sales,12973
+Jaipur,B005,2024-03-01,Email,10253
+Jaipur,B005,2024-03-01,Conferences,15598
+Jaipur,B005,2024-04-01,Digital,18211
+Jaipur,B005,2024-04-01,Field Sales,12331
+Jaipur,B005,2024-04-01,Email,14627
+Jaipur,B005,2024-04-01,Conferences,14005
+Jaipur,B005,2024-05-01,Digital,19774
+Jaipur,B005,2024-05-01,Field Sales,8463
+Jaipur,B005,2024-05-01,Email,8584
+Jaipur,B005,2024-05-01,Conferences,10677
+Jaipur,B005,2024-06-01,Digital,16051
+Jaipur,B005,2024-06-01,Field Sales,17979
+Jaipur,B005,2024-06-01,Email,9171
+Jaipur,B005,2024-06-01,Conferences,6648
+Jaipur,B005,2024-07-01,Digital,14130
+Jaipur,B005,2024-07-01,Field Sales,13964
+Jaipur,B005,2024-07-01,Email,10621
+Jaipur,B005,2024-07-01,Conferences,7764
+Jaipur,B005,2024-08-01,Digital,17748
+Jaipur,B005,2024-08-01,Field Sales,17698
+Jaipur,B005,2024-08-01,Email,16213
+Jaipur,B005,2024-08-01,Conferences,13686
+Jaipur,B005,2024-09-01,Digital,8921
+Jaipur,B005,2024-09-01,Field Sales,11046
+Jaipur,B005,2024-09-01,Email,6026
+Jaipur,B005,2024-09-01,Conferences,8747
+Jaipur,B005,2024-10-01,Digital,11757
+Jaipur,B005,2024-10-01,Field Sales,11553
+Jaipur,B005,2024-10-01,Email,6205
+Jaipur,B005,2024-10-01,Conferences,19365
+Jaipur,B005,2024-11-01,Digital,9023
+Jaipur,B005,2024-11-01,Field Sales,12638
+Jaipur,B005,2024-11-01,Email,11979
+Jaipur,B005,2024-11-01,Conferences,12042
+Jaipur,B005,2024-12-01,Digital,17676
+Jaipur,B005,2024-12-01,Field Sales,16194
+Jaipur,B005,2024-12-01,Email,18015
+Jaipur,B005,2024-12-01,Conferences,10686
+Jaipur,B005,2025-01-01,Digital,8977
+Jaipur,B005,2025-01-01,Field Sales,11411
+Jaipur,B005,2025-01-01,Email,13422
+Jaipur,B005,2025-01-01,Conferences,10054
+Jaipur,B005,2025-02-01,Digital,11901
+Jaipur,B005,2025-02-01,Field Sales,7263
+Jaipur,B005,2025-02-01,Email,13758
+Jaipur,B005,2025-02-01,Conferences,15707
+Jaipur,B005,2025-03-01,Digital,12907
+Jaipur,B005,2025-03-01,Field Sales,18096
+Jaipur,B005,2025-03-01,Email,19936
+Jaipur,B005,2025-03-01,Conferences,18584
+Jaipur,B005,2025-04-01,Digital,6394
+Jaipur,B005,2025-04-01,Field Sales,18212
+Jaipur,B005,2025-04-01,Email,10005
+Jaipur,B005,2025-04-01,Conferences,11777
+Jaipur,B005,2025-05-01,Digital,11180
+Jaipur,B005,2025-05-01,Field Sales,9261
+Jaipur,B005,2025-05-01,Email,18159
+Jaipur,B005,2025-05-01,Conferences,14569
+Jaipur,B005,2025-06-01,Digital,19505
+Jaipur,B005,2025-06-01,Field Sales,19321
+Jaipur,B005,2025-06-01,Email,11296
+Jaipur,B005,2025-06-01,Conferences,15906
+Jaipur,B005,2025-07-01,Digital,12535
+Jaipur,B005,2025-07-01,Field Sales,12423
+Jaipur,B005,2025-07-01,Email,16095
+Jaipur,B005,2025-07-01,Conferences,15332
+Jaipur,B005,2025-08-01,Digital,18677
+Jaipur,B005,2025-08-01,Field Sales,16588
+Jaipur,B005,2025-08-01,Email,14332
+Jaipur,B005,2025-08-01,Conferences,18789
+Jaipur,B005,2025-09-01,Digital,6535
+Jaipur,B005,2025-09-01,Field Sales,16448
+Jaipur,B005,2025-09-01,Email,10884
+Jaipur,B005,2025-09-01,Conferences,11498
+Jaipur,B005,2025-10-01,Digital,16725
+Jaipur,B005,2025-10-01,Field Sales,9104
+Jaipur,B005,2025-10-01,Email,18255
+Jaipur,B005,2025-10-01,Conferences,12498
+Jaipur,B005,2025-11-01,Digital,10235
+Jaipur,B005,2025-11-01,Field Sales,9922
+Jaipur,B005,2025-11-01,Email,11314
+Jaipur,B005,2025-11-01,Conferences,19142
+Jaipur,B005,2025-12-01,Digital,6539
+Jaipur,B005,2025-12-01,Field Sales,12619
+Jaipur,B005,2025-12-01,Email,17525
+Jaipur,B005,2025-12-01,Conferences,12081
+Kochi,B001,2024-01-01,Digital,13490
+Kochi,B001,2024-01-01,Field Sales,10223
+Kochi,B001,2024-01-01,Email,7043
+Kochi,B001,2024-01-01,Conferences,14591
+Kochi,B001,2024-02-01,Digital,18800
+Kochi,B001,2024-02-01,Field Sales,12801
+Kochi,B001,2024-02-01,Email,11480
+Kochi,B001,2024-02-01,Conferences,6935
+Kochi,B001,2024-03-01,Digital,19171
+Kochi,B001,2024-03-01,Field Sales,18038
+Kochi,B001,2024-03-01,Email,18530
+Kochi,B001,2024-03-01,Conferences,10385
+Kochi,B001,2024-04-01,Digital,14380
+Kochi,B001,2024-04-01,Field Sales,11489
+Kochi,B001,2024-04-01,Email,8520
+Kochi,B001,2024-04-01,Conferences,8085
+Kochi,B001,2024-05-01,Digital,10758
+Kochi,B001,2024-05-01,Field Sales,13301
+Kochi,B001,2024-05-01,Email,6830
+Kochi,B001,2024-05-01,Conferences,15531
+Kochi,B001,2024-06-01,Digital,11866
+Kochi,B001,2024-06-01,Field Sales,18218
+Kochi,B001,2024-06-01,Email,9182
+Kochi,B001,2024-06-01,Conferences,5774
+Kochi,B001,2024-07-01,Digital,9681
+Kochi,B001,2024-07-01,Field Sales,19600
+Kochi,B001,2024-07-01,Email,9830
+Kochi,B001,2024-07-01,Conferences,15557
+Kochi,B001,2024-08-01,Digital,17650
+Kochi,B001,2024-08-01,Field Sales,9264
+Kochi,B001,2024-08-01,Email,14639
+Kochi,B001,2024-08-01,Conferences,8067
+Kochi,B001,2024-09-01,Digital,10433
+Kochi,B001,2024-09-01,Field Sales,9441
+Kochi,B001,2024-09-01,Email,15086
+Kochi,B001,2024-09-01,Conferences,18136
+Kochi,B001,2024-10-01,Digital,8785
+Kochi,B001,2024-10-01,Field Sales,9371
+Kochi,B001,2024-10-01,Email,17314
+Kochi,B001,2024-10-01,Conferences,11942
+Kochi,B001,2024-11-01,Digital,12696
+Kochi,B001,2024-11-01,Field Sales,15586
+Kochi,B001,2024-11-01,Email,7063
+Kochi,B001,2024-11-01,Conferences,18080
+Kochi,B001,2024-12-01,Digital,10478
+Kochi,B001,2024-12-01,Field Sales,14879
+Kochi,B001,2024-12-01,Email,11483
+Kochi,B001,2024-12-01,Conferences,16297
+Kochi,B001,2025-01-01,Digital,14174
+Kochi,B001,2025-01-01,Field Sales,7600
+Kochi,B001,2025-01-01,Email,7817
+Kochi,B001,2025-01-01,Conferences,18161
+Kochi,B001,2025-02-01,Digital,12794
+Kochi,B001,2025-02-01,Field Sales,9136
+Kochi,B001,2025-02-01,Email,7149
+Kochi,B001,2025-02-01,Conferences,6925
+Kochi,B001,2025-03-01,Digital,18799
+Kochi,B001,2025-03-01,Field Sales,19644
+Kochi,B001,2025-03-01,Email,10902
+Kochi,B001,2025-03-01,Conferences,8024
+Kochi,B001,2025-04-01,Digital,11283
+Kochi,B001,2025-04-01,Field Sales,7049
+Kochi,B001,2025-04-01,Email,13245
+Kochi,B001,2025-04-01,Conferences,14390
+Kochi,B001,2025-05-01,Digital,19780
+Kochi,B001,2025-05-01,Field Sales,9783
+Kochi,B001,2025-05-01,Email,7967
+Kochi,B001,2025-05-01,Conferences,7000
+Kochi,B001,2025-06-01,Digital,10657
+Kochi,B001,2025-06-01,Field Sales,14017
+Kochi,B001,2025-06-01,Email,5999
+Kochi,B001,2025-06-01,Conferences,16385
+Kochi,B001,2025-07-01,Digital,11902
+Kochi,B001,2025-07-01,Field Sales,16898
+Kochi,B001,2025-07-01,Email,11954
+Kochi,B001,2025-07-01,Conferences,7332
+Kochi,B001,2025-08-01,Digital,5321
+Kochi,B001,2025-08-01,Field Sales,13353
+Kochi,B001,2025-08-01,Email,13092
+Kochi,B001,2025-08-01,Conferences,17205
+Kochi,B001,2025-09-01,Digital,18159
+Kochi,B001,2025-09-01,Field Sales,7416
+Kochi,B001,2025-09-01,Email,9720
+Kochi,B001,2025-09-01,Conferences,8115
+Kochi,B001,2025-10-01,Digital,6600
+Kochi,B001,2025-10-01,Field Sales,5036
+Kochi,B001,2025-10-01,Email,6234
+Kochi,B001,2025-10-01,Conferences,12870
+Kochi,B001,2025-11-01,Digital,7278
+Kochi,B001,2025-11-01,Field Sales,7920
+Kochi,B001,2025-11-01,Email,6767
+Kochi,B001,2025-11-01,Conferences,15864
+Kochi,B001,2025-12-01,Digital,14535
+Kochi,B001,2025-12-01,Field Sales,19434
+Kochi,B001,2025-12-01,Email,6672
+Kochi,B001,2025-12-01,Conferences,8131
+Kochi,B002,2024-01-01,Digital,11835
+Kochi,B002,2024-01-01,Field Sales,14737
+Kochi,B002,2024-01-01,Email,6951
+Kochi,B002,2024-01-01,Conferences,8177
+Kochi,B002,2024-02-01,Digital,11323
+Kochi,B002,2024-02-01,Field Sales,5270
+Kochi,B002,2024-02-01,Email,10929
+Kochi,B002,2024-02-01,Conferences,16379
+Kochi,B002,2024-03-01,Digital,12900
+Kochi,B002,2024-03-01,Field Sales,11510
+Kochi,B002,2024-03-01,Email,12319
+Kochi,B002,2024-03-01,Conferences,19202
+Kochi,B002,2024-04-01,Digital,12807
+Kochi,B002,2024-04-01,Field Sales,13014
+Kochi,B002,2024-04-01,Email,18963
+Kochi,B002,2024-04-01,Conferences,7362
+Kochi,B002,2024-05-01,Digital,6439
+Kochi,B002,2024-05-01,Field Sales,11747
+Kochi,B002,2024-05-01,Email,9779
+Kochi,B002,2024-05-01,Conferences,8043
+Kochi,B002,2024-06-01,Digital,6792
+Kochi,B002,2024-06-01,Field Sales,18171
+Kochi,B002,2024-06-01,Email,14214
+Kochi,B002,2024-06-01,Conferences,15364
+Kochi,B002,2024-07-01,Digital,6771
+Kochi,B002,2024-07-01,Field Sales,10118
+Kochi,B002,2024-07-01,Email,14313
+Kochi,B002,2024-07-01,Conferences,12917
+Kochi,B002,2024-08-01,Digital,15423
+Kochi,B002,2024-08-01,Field Sales,15042
+Kochi,B002,2024-08-01,Email,11200
+Kochi,B002,2024-08-01,Conferences,16743
+Kochi,B002,2024-09-01,Digital,8894
+Kochi,B002,2024-09-01,Field Sales,6202
+Kochi,B002,2024-09-01,Email,18701
+Kochi,B002,2024-09-01,Conferences,5337
+Kochi,B002,2024-10-01,Digital,9255
+Kochi,B002,2024-10-01,Field Sales,6716
+Kochi,B002,2024-10-01,Email,8477
+Kochi,B002,2024-10-01,Conferences,10925
+Kochi,B002,2024-11-01,Digital,6944
+Kochi,B002,2024-11-01,Field Sales,12001
+Kochi,B002,2024-11-01,Email,18910
+Kochi,B002,2024-11-01,Conferences,7047
+Kochi,B002,2024-12-01,Digital,18899
+Kochi,B002,2024-12-01,Field Sales,11167
+Kochi,B002,2024-12-01,Email,13887
+Kochi,B002,2024-12-01,Conferences,11624
+Kochi,B002,2025-01-01,Digital,9749
+Kochi,B002,2025-01-01,Field Sales,6636
+Kochi,B002,2025-01-01,Email,13900
+Kochi,B002,2025-01-01,Conferences,18750
+Kochi,B002,2025-02-01,Digital,12812
+Kochi,B002,2025-02-01,Field Sales,13987
+Kochi,B002,2025-02-01,Email,14656
+Kochi,B002,2025-02-01,Conferences,10828
+Kochi,B002,2025-03-01,Digital,6809
+Kochi,B002,2025-03-01,Field Sales,12604
+Kochi,B002,2025-03-01,Email,18034
+Kochi,B002,2025-03-01,Conferences,9713
+Kochi,B002,2025-04-01,Digital,18072
+Kochi,B002,2025-04-01,Field Sales,17815
+Kochi,B002,2025-04-01,Email,8672
+Kochi,B002,2025-04-01,Conferences,13625
+Kochi,B002,2025-05-01,Digital,16214
+Kochi,B002,2025-05-01,Field Sales,12423
+Kochi,B002,2025-05-01,Email,15491
+Kochi,B002,2025-05-01,Conferences,18664
+Kochi,B002,2025-06-01,Digital,14409
+Kochi,B002,2025-06-01,Field Sales,17570
+Kochi,B002,2025-06-01,Email,17015
+Kochi,B002,2025-06-01,Conferences,17192
+Kochi,B002,2025-07-01,Digital,17786
+Kochi,B002,2025-07-01,Field Sales,8384
+Kochi,B002,2025-07-01,Email,5275
+Kochi,B002,2025-07-01,Conferences,7296
+Kochi,B002,2025-08-01,Digital,8745
+Kochi,B002,2025-08-01,Field Sales,15352
+Kochi,B002,2025-08-01,Email,12649
+Kochi,B002,2025-08-01,Conferences,12030
+Kochi,B002,2025-09-01,Digital,5136
+Kochi,B002,2025-09-01,Field Sales,15256
+Kochi,B002,2025-09-01,Email,10464
+Kochi,B002,2025-09-01,Conferences,16410
+Kochi,B002,2025-10-01,Digital,6691
+Kochi,B002,2025-10-01,Field Sales,9429
+Kochi,B002,2025-10-01,Email,5820
+Kochi,B002,2025-10-01,Conferences,9270
+Kochi,B002,2025-11-01,Digital,18851
+Kochi,B002,2025-11-01,Field Sales,12362
+Kochi,B002,2025-11-01,Email,11593
+Kochi,B002,2025-11-01,Conferences,9103
+Kochi,B002,2025-12-01,Digital,8973
+Kochi,B002,2025-12-01,Field Sales,15010
+Kochi,B002,2025-12-01,Email,19778
+Kochi,B002,2025-12-01,Conferences,16201
+Kochi,B003,2024-01-01,Digital,16055
+Kochi,B003,2024-01-01,Field Sales,12081
+Kochi,B003,2024-01-01,Email,6479
+Kochi,B003,2024-01-01,Conferences,15857
+Kochi,B003,2024-02-01,Digital,17131
+Kochi,B003,2024-02-01,Field Sales,12657
+Kochi,B003,2024-02-01,Email,6372
+Kochi,B003,2024-02-01,Conferences,15693
+Kochi,B003,2024-03-01,Digital,18816
+Kochi,B003,2024-03-01,Field Sales,8374
+Kochi,B003,2024-03-01,Email,7391
+Kochi,B003,2024-03-01,Conferences,16083
+Kochi,B003,2024-04-01,Digital,9977
+Kochi,B003,2024-04-01,Field Sales,15727
+Kochi,B003,2024-04-01,Email,15548
+Kochi,B003,2024-04-01,Conferences,8999
+Kochi,B003,2024-05-01,Digital,5633
+Kochi,B003,2024-05-01,Field Sales,13340
+Kochi,B003,2024-05-01,Email,11116
+Kochi,B003,2024-05-01,Conferences,17830
+Kochi,B003,2024-06-01,Digital,10370
+Kochi,B003,2024-06-01,Field Sales,8743
+Kochi,B003,2024-06-01,Email,17903
+Kochi,B003,2024-06-01,Conferences,16040
+Kochi,B003,2024-07-01,Digital,14276
+Kochi,B003,2024-07-01,Field Sales,19310
+Kochi,B003,2024-07-01,Email,16745
+Kochi,B003,2024-07-01,Conferences,17994
+Kochi,B003,2024-08-01,Digital,16985
+Kochi,B003,2024-08-01,Field Sales,11023
+Kochi,B003,2024-08-01,Email,5935
+Kochi,B003,2024-08-01,Conferences,14108
+Kochi,B003,2024-09-01,Digital,16474
+Kochi,B003,2024-09-01,Field Sales,19877
+Kochi,B003,2024-09-01,Email,15224
+Kochi,B003,2024-09-01,Conferences,13527
+Kochi,B003,2024-10-01,Digital,13636
+Kochi,B003,2024-10-01,Field Sales,6725
+Kochi,B003,2024-10-01,Email,5110
+Kochi,B003,2024-10-01,Conferences,5681
+Kochi,B003,2024-11-01,Digital,18574
+Kochi,B003,2024-11-01,Field Sales,16855
+Kochi,B003,2024-11-01,Email,8902
+Kochi,B003,2024-11-01,Conferences,11354
+Kochi,B003,2024-12-01,Digital,12254
+Kochi,B003,2024-12-01,Field Sales,8702
+Kochi,B003,2024-12-01,Email,11340
+Kochi,B003,2024-12-01,Conferences,10215
+Kochi,B003,2025-01-01,Digital,15422
+Kochi,B003,2025-01-01,Field Sales,16361
+Kochi,B003,2025-01-01,Email,6476
+Kochi,B003,2025-01-01,Conferences,11979
+Kochi,B003,2025-02-01,Digital,19869
+Kochi,B003,2025-02-01,Field Sales,18028
+Kochi,B003,2025-02-01,Email,16907
+Kochi,B003,2025-02-01,Conferences,16024
+Kochi,B003,2025-03-01,Digital,5064
+Kochi,B003,2025-03-01,Field Sales,19611
+Kochi,B003,2025-03-01,Email,16028
+Kochi,B003,2025-03-01,Conferences,18328
+Kochi,B003,2025-04-01,Digital,18634
+Kochi,B003,2025-04-01,Field Sales,8818
+Kochi,B003,2025-04-01,Email,5207
+Kochi,B003,2025-04-01,Conferences,14886
+Kochi,B003,2025-05-01,Digital,11885
+Kochi,B003,2025-05-01,Field Sales,5308
+Kochi,B003,2025-05-01,Email,9062
+Kochi,B003,2025-05-01,Conferences,19867
+Kochi,B003,2025-06-01,Digital,10450
+Kochi,B003,2025-06-01,Field Sales,8915
+Kochi,B003,2025-06-01,Email,14818
+Kochi,B003,2025-06-01,Conferences,14972
+Kochi,B003,2025-07-01,Digital,9981
+Kochi,B003,2025-07-01,Field Sales,17738
+Kochi,B003,2025-07-01,Email,13705
+Kochi,B003,2025-07-01,Conferences,7407
+Kochi,B003,2025-08-01,Digital,9875
+Kochi,B003,2025-08-01,Field Sales,17719
+Kochi,B003,2025-08-01,Email,6340
+Kochi,B003,2025-08-01,Conferences,5183
+Kochi,B003,2025-09-01,Digital,14848
+Kochi,B003,2025-09-01,Field Sales,11630
+Kochi,B003,2025-09-01,Email,8792
+Kochi,B003,2025-09-01,Conferences,12081
+Kochi,B003,2025-10-01,Digital,7753
+Kochi,B003,2025-10-01,Field Sales,10611
+Kochi,B003,2025-10-01,Email,8508
+Kochi,B003,2025-10-01,Conferences,13796
+Kochi,B003,2025-11-01,Digital,15105
+Kochi,B003,2025-11-01,Field Sales,18723
+Kochi,B003,2025-11-01,Email,6016
+Kochi,B003,2025-11-01,Conferences,9905
+Kochi,B003,2025-12-01,Digital,8966
+Kochi,B003,2025-12-01,Field Sales,13689
+Kochi,B003,2025-12-01,Email,12997
+Kochi,B003,2025-12-01,Conferences,18162
+Kochi,B004,2024-01-01,Digital,18786
+Kochi,B004,2024-01-01,Field Sales,16595
+Kochi,B004,2024-01-01,Email,7983
+Kochi,B004,2024-01-01,Conferences,5611
+Kochi,B004,2024-02-01,Digital,18488
+Kochi,B004,2024-02-01,Field Sales,19142
+Kochi,B004,2024-02-01,Email,8756
+Kochi,B004,2024-02-01,Conferences,5699
+Kochi,B004,2024-03-01,Digital,15209
+Kochi,B004,2024-03-01,Field Sales,13831
+Kochi,B004,2024-03-01,Email,18333
+Kochi,B004,2024-03-01,Conferences,13630
+Kochi,B004,2024-04-01,Digital,16405
+Kochi,B004,2024-04-01,Field Sales,16796
+Kochi,B004,2024-04-01,Email,5146
+Kochi,B004,2024-04-01,Conferences,7226
+Kochi,B004,2024-05-01,Digital,16700
+Kochi,B004,2024-05-01,Field Sales,7690
+Kochi,B004,2024-05-01,Email,8092
+Kochi,B004,2024-05-01,Conferences,16282
+Kochi,B004,2024-06-01,Digital,8067
+Kochi,B004,2024-06-01,Field Sales,7242
+Kochi,B004,2024-06-01,Email,5202
+Kochi,B004,2024-06-01,Conferences,12042
+Kochi,B004,2024-07-01,Digital,14552
+Kochi,B004,2024-07-01,Field Sales,15975
+Kochi,B004,2024-07-01,Email,18584
+Kochi,B004,2024-07-01,Conferences,14769
+Kochi,B004,2024-08-01,Digital,16347
+Kochi,B004,2024-08-01,Field Sales,8159
+Kochi,B004,2024-08-01,Email,10106
+Kochi,B004,2024-08-01,Conferences,9559
+Kochi,B004,2024-09-01,Digital,5975
+Kochi,B004,2024-09-01,Field Sales,19535
+Kochi,B004,2024-09-01,Email,8619
+Kochi,B004,2024-09-01,Conferences,11730
+Kochi,B004,2024-10-01,Digital,10354
+Kochi,B004,2024-10-01,Field Sales,5666
+Kochi,B004,2024-10-01,Email,18551
+Kochi,B004,2024-10-01,Conferences,8293
+Kochi,B004,2024-11-01,Digital,6506
+Kochi,B004,2024-11-01,Field Sales,10136
+Kochi,B004,2024-11-01,Email,7156
+Kochi,B004,2024-11-01,Conferences,19993
+Kochi,B004,2024-12-01,Digital,7835
+Kochi,B004,2024-12-01,Field Sales,9540
+Kochi,B004,2024-12-01,Email,9068
+Kochi,B004,2024-12-01,Conferences,5395
+Kochi,B004,2025-01-01,Digital,5193
+Kochi,B004,2025-01-01,Field Sales,12694
+Kochi,B004,2025-01-01,Email,8491
+Kochi,B004,2025-01-01,Conferences,6254
+Kochi,B004,2025-02-01,Digital,9370
+Kochi,B004,2025-02-01,Field Sales,9111
+Kochi,B004,2025-02-01,Email,11361
+Kochi,B004,2025-02-01,Conferences,19886
+Kochi,B004,2025-03-01,Digital,9603
+Kochi,B004,2025-03-01,Field Sales,15570
+Kochi,B004,2025-03-01,Email,16528
+Kochi,B004,2025-03-01,Conferences,5760
+Kochi,B004,2025-04-01,Digital,12520
+Kochi,B004,2025-04-01,Field Sales,11730
+Kochi,B004,2025-04-01,Email,12615
+Kochi,B004,2025-04-01,Conferences,7574
+Kochi,B004,2025-05-01,Digital,11976
+Kochi,B004,2025-05-01,Field Sales,6844
+Kochi,B004,2025-05-01,Email,19188
+Kochi,B004,2025-05-01,Conferences,13806
+Kochi,B004,2025-06-01,Digital,5517
+Kochi,B004,2025-06-01,Field Sales,12585
+Kochi,B004,2025-06-01,Email,18895
+Kochi,B004,2025-06-01,Conferences,16143
+Kochi,B004,2025-07-01,Digital,9094
+Kochi,B004,2025-07-01,Field Sales,18385
+Kochi,B004,2025-07-01,Email,7783
+Kochi,B004,2025-07-01,Conferences,8700
+Kochi,B004,2025-08-01,Digital,7325
+Kochi,B004,2025-08-01,Field Sales,18845
+Kochi,B004,2025-08-01,Email,15754
+Kochi,B004,2025-08-01,Conferences,12770
+Kochi,B004,2025-09-01,Digital,15019
+Kochi,B004,2025-09-01,Field Sales,8882
+Kochi,B004,2025-09-01,Email,6059
+Kochi,B004,2025-09-01,Conferences,17687
+Kochi,B004,2025-10-01,Digital,19464
+Kochi,B004,2025-10-01,Field Sales,5532
+Kochi,B004,2025-10-01,Email,5775
+Kochi,B004,2025-10-01,Conferences,13393
+Kochi,B004,2025-11-01,Digital,5645
+Kochi,B004,2025-11-01,Field Sales,15825
+Kochi,B004,2025-11-01,Email,19181
+Kochi,B004,2025-11-01,Conferences,9199
+Kochi,B004,2025-12-01,Digital,9415
+Kochi,B004,2025-12-01,Field Sales,17953
+Kochi,B004,2025-12-01,Email,10343
+Kochi,B004,2025-12-01,Conferences,8604
+Kochi,B005,2024-01-01,Digital,6264
+Kochi,B005,2024-01-01,Field Sales,17598
+Kochi,B005,2024-01-01,Email,18889
+Kochi,B005,2024-01-01,Conferences,6178
+Kochi,B005,2024-02-01,Digital,17045
+Kochi,B005,2024-02-01,Field Sales,7399
+Kochi,B005,2024-02-01,Email,7083
+Kochi,B005,2024-02-01,Conferences,10715
+Kochi,B005,2024-03-01,Digital,11550
+Kochi,B005,2024-03-01,Field Sales,17811
+Kochi,B005,2024-03-01,Email,15496
+Kochi,B005,2024-03-01,Conferences,7168
+Kochi,B005,2024-04-01,Digital,13761
+Kochi,B005,2024-04-01,Field Sales,18132
+Kochi,B005,2024-04-01,Email,14932
+Kochi,B005,2024-04-01,Conferences,8446
+Kochi,B005,2024-05-01,Digital,6932
+Kochi,B005,2024-05-01,Field Sales,11788
+Kochi,B005,2024-05-01,Email,12083
+Kochi,B005,2024-05-01,Conferences,10291
+Kochi,B005,2024-06-01,Digital,6639
+Kochi,B005,2024-06-01,Field Sales,6772
+Kochi,B005,2024-06-01,Email,12935
+Kochi,B005,2024-06-01,Conferences,19165
+Kochi,B005,2024-07-01,Digital,13969
+Kochi,B005,2024-07-01,Field Sales,11573
+Kochi,B005,2024-07-01,Email,18970
+Kochi,B005,2024-07-01,Conferences,15355
+Kochi,B005,2024-08-01,Digital,15769
+Kochi,B005,2024-08-01,Field Sales,13629
+Kochi,B005,2024-08-01,Email,16444
+Kochi,B005,2024-08-01,Conferences,12526
+Kochi,B005,2024-09-01,Digital,14331
+Kochi,B005,2024-09-01,Field Sales,14249
+Kochi,B005,2024-09-01,Email,16290
+Kochi,B005,2024-09-01,Conferences,18476
+Kochi,B005,2024-10-01,Digital,9414
+Kochi,B005,2024-10-01,Field Sales,15490
+Kochi,B005,2024-10-01,Email,5474
+Kochi,B005,2024-10-01,Conferences,12987
+Kochi,B005,2024-11-01,Digital,18481
+Kochi,B005,2024-11-01,Field Sales,14678
+Kochi,B005,2024-11-01,Email,9015
+Kochi,B005,2024-11-01,Conferences,14096
+Kochi,B005,2024-12-01,Digital,10366
+Kochi,B005,2024-12-01,Field Sales,11497
+Kochi,B005,2024-12-01,Email,8421
+Kochi,B005,2024-12-01,Conferences,14372
+Kochi,B005,2025-01-01,Digital,7975
+Kochi,B005,2025-01-01,Field Sales,11653
+Kochi,B005,2025-01-01,Email,19089
+Kochi,B005,2025-01-01,Conferences,16364
+Kochi,B005,2025-02-01,Digital,11215
+Kochi,B005,2025-02-01,Field Sales,19534
+Kochi,B005,2025-02-01,Email,5209
+Kochi,B005,2025-02-01,Conferences,19398
+Kochi,B005,2025-03-01,Digital,10282
+Kochi,B005,2025-03-01,Field Sales,17311
+Kochi,B005,2025-03-01,Email,19213
+Kochi,B005,2025-03-01,Conferences,14026
+Kochi,B005,2025-04-01,Digital,14158
+Kochi,B005,2025-04-01,Field Sales,16240
+Kochi,B005,2025-04-01,Email,8596
+Kochi,B005,2025-04-01,Conferences,7670
+Kochi,B005,2025-05-01,Digital,10155
+Kochi,B005,2025-05-01,Field Sales,12185
+Kochi,B005,2025-05-01,Email,16143
+Kochi,B005,2025-05-01,Conferences,8859
+Kochi,B005,2025-06-01,Digital,13472
+Kochi,B005,2025-06-01,Field Sales,5052
+Kochi,B005,2025-06-01,Email,5463
+Kochi,B005,2025-06-01,Conferences,19502
+Kochi,B005,2025-07-01,Digital,17755
+Kochi,B005,2025-07-01,Field Sales,17958
+Kochi,B005,2025-07-01,Email,9931
+Kochi,B005,2025-07-01,Conferences,12705
+Kochi,B005,2025-08-01,Digital,15121
+Kochi,B005,2025-08-01,Field Sales,8812
+Kochi,B005,2025-08-01,Email,16167
+Kochi,B005,2025-08-01,Conferences,15395
+Kochi,B005,2025-09-01,Digital,11109
+Kochi,B005,2025-09-01,Field Sales,11522
+Kochi,B005,2025-09-01,Email,9610
+Kochi,B005,2025-09-01,Conferences,17051
+Kochi,B005,2025-10-01,Digital,19804
+Kochi,B005,2025-10-01,Field Sales,19993
+Kochi,B005,2025-10-01,Email,16571
+Kochi,B005,2025-10-01,Conferences,10236
+Kochi,B005,2025-11-01,Digital,16716
+Kochi,B005,2025-11-01,Field Sales,8666
+Kochi,B005,2025-11-01,Email,18449
+Kochi,B005,2025-11-01,Conferences,9011
+Kochi,B005,2025-12-01,Digital,11043
+Kochi,B005,2025-12-01,Field Sales,6400
+Kochi,B005,2025-12-01,Email,6220
+Kochi,B005,2025-12-01,Conferences,10911
